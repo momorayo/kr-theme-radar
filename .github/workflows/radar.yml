@@ -1,0 +1,85 @@
+name: KR Theme Radar
+
+on:
+  workflow_dispatch:
+    inputs:
+      scopes:
+        description: "분석 범위"
+        required: true
+        default: "T10,T30,T50"
+        type: choice
+        options:
+          - "T10"
+          - "T10,T30"
+          - "T10,T30,T50"
+          - "T50"
+  schedule:
+    # 평일 KST 09:05~15:05, 30분 간격 (UTC 00:05~06:05)
+    - cron: "5,35 0-5 * * 1-5"
+    - cron: "5 6 * * 1-5"
+
+concurrency:
+  group: kr-theme-radar-production
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: python -m pip install --upgrade pip requests
+
+      - name: Run Toss radar
+        env:
+          TOSS_CLIENT_ID: ${{ secrets.TOSS_CLIENT_ID }}
+          TOSS_CLIENT_SECRET: ${{ secrets.TOSS_CLIENT_SECRET }}
+          TOSS_RATE_MIN_INTERVAL_SECONDS: "0.25"
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            SCOPES="${{ inputs.scopes }}"
+          else
+            SCOPES="T10,T30,T50"
+          fi
+          python scripts/run_github_radar.py "$SCOPES"
+
+      - name: Commit latest data and sector cache
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs data/processed/theme_performance data/processed/toss_quotes data/raw/toss/p2_sector_rankings
+          git add -f data/cache/toss_sector_stocks
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update Toss theme radar data"
+            git push
+          else
+            echo "No data changes to commit."
+          fi
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

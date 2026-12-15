@@ -1,0 +1,129 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T16:24:36+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "281",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "281",
+    "thema_nm": "미디어_디지털방송전환",
+    "stk_num": "7",
+    "flu_sig": "2",
+    "flu_rt": "+0.17",
+    "rising_stk_num": "5",
+    "fall_stk_num": "1",
+    "dt_prft_rt": "+11.24",
+    "main_stk": "KT, LG유플러스"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 7,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 7,
+  "rows": [
+    {
+      "stk_cd": "030200",
+      "stk_nm": "KT",
+      "cur_prc": "+46150",
+      "flu_sig": "2",
+      "pred_pre": "+800",
+      "flu_rt": "+1.76",
+      "acc_trde_qty": "507342",
+      "sel_bid": "+46150",
+      "sel_req": "92",
+      "buy_bid": "+46100",
+      "buy_req": "17",
+      "dt_prft_rt_n": "+1.76"
+    },
+    {
+      "stk_cd": "032640",
+      "stk_nm": "LG유플러스",
+      "cur_prc": "+15980",
+      "flu_sig": "2",
+      "pred_pre": "+60",
+      "flu_rt": "+0.38",
+      "acc_trde_qty": "1099756",
+      "sel_bid": "+15980",
+      "sel_req": "36",
+      "buy_bid": "+15970",
+      "buy_req": "148",
+      "dt_prft_rt_n": "+1.40"
+    },
+    {
+      "stk_cd": "003240",
+      "stk_nm": "태광산업",
+      "cur_prc": "+1058000",
+      "flu_sig": "2",
+      "pred_pre": "+3000",
+      "flu_rt": "+0.28",
+      "acc_trde_qty": "3598",
+      "sel_bid": "+1064000",
+      "sel_req": "2",
+      "buy_bid": "+1059000",
+      "buy_req": "2",
+      "dt_prft_rt_n": "+7.63"
+    },
+    {
+      "stk_cd": "126560",
+      "stk_nm": "현대퓨처넷",
+      "cur_prc": "+3380",
+      "flu_sig": "2",
+      "pred_pre": "+5",
+      "flu_rt": "+0.15",
+      "acc_trde_qty": "64501",
+      "sel_bid": "+3380",
+      "sel_req": "500",
+      "buy_bid": "-3370",
+      "buy_req": "1",
+      "dt_prft_rt_n": "+3.36"
+    },
+    {
+      "stk_cd": "053210",
+      "stk_nm": "스카이라이프",
+      "cur_prc": "+3880",
+      "flu_sig": "2",
+      "pred_pre": "+5",
+      "flu_rt": "+0.13",
+      "acc_trde_qty": "28356",
+      "sel_bid": "+3890",
+      "sel_req": "10",
+      "buy_bid": "-3870",
+      "buy_req": "1",
+      "dt_prft_rt_n": "+1.31"
+    },
+    {
+      "stk_cd": "122450",
+      "stk_nm": "KX",
+      "cur_prc": "2520",
+      "flu_sig": "3",
+      "pred_pre": "0",
+      "flu_rt": "0.00",
+      "acc_trde_qty": "39654",
+      "sel_bid": "+2530",
+      "sel_req": "10",
+      "buy_bid": "-2415",
+      "buy_req": "4",
+      "dt_prft_rt_n": "+0.80"
+    },
+    {
+      "stk_cd": "037560",
+      "stk_nm": "LG헬로비전",
+      "cur_prc": "-1359",
+      "flu_sig": "5",
+      "pred_pre": "-19",
+      "flu_rt": "-1.38",
+      "acc_trde_qty": "55687",
+      "sel_bid": "-1356",
+      "sel_req": "428",
+      "buy_bid": "-1352",
+      "buy_req": "2",
+      "dt_prft_rt_n": "-0.22"
+    }
+  ]
+}

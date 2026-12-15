@@ -1,0 +1,87 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:56+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "840",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "840",
+    "thema_nm": "환경산업",
+    "stk_num": "4",
+    "flu_sig": "5",
+    "flu_rt": "-0.04",
+    "rising_stk_num": "0",
+    "fall_stk_num": "1",
+    "dt_prft_rt": "+2.38",
+    "main_stk": "KC코트렐, KC그린홀딩스"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 4,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 4,
+  "rows": [
+    {
+      "stk_cd": "119650",
+      "stk_nm": "KC코트렐",
+      "cur_prc": "918",
+      "flu_sig": "3",
+      "pred_pre": "0",
+      "flu_rt": "0.00",
+      "acc_trde_qty": "0",
+      "sel_bid": "0",
+      "sel_req": "0",
+      "buy_bid": "0",
+      "buy_req": "0",
+      "dt_prft_rt_n": "0.00"
+    },
+    {
+      "stk_cd": "009440",
+      "stk_nm": "KC그린홀딩스",
+      "cur_prc": "756",
+      "flu_sig": "3",
+      "pred_pre": "0",
+      "flu_rt": "0.00",
+      "acc_trde_qty": "0",
+      "sel_bid": "0",
+      "sel_req": "0",
+      "buy_bid": "0",
+      "buy_req": "0",
+      "dt_prft_rt_n": "0.00"
+    },
+    {
+      "stk_cd": "043910",
+      "stk_nm": "자연과환경",
+      "cur_prc": "2495",
+      "flu_sig": "3",
+      "pred_pre": "0",
+      "flu_rt": "0.00",
+      "acc_trde_qty": "4214",
+      "sel_bid": "2495",
+      "sel_req": "500",
+      "buy_bid": "-2475",
+      "buy_req": "203",
+      "dt_prft_rt_n": "-1.77"
+    },
+    {
+      "stk_cd": "060150",
+      "stk_nm": "인선이엔티",
+      "cur_prc": "-2940",
+      "flu_sig": "5",
+      "pred_pre": "-5",
+      "flu_rt": "-0.17",
+      "acc_trde_qty": "5297",
+      "sel_bid": "-2940",
+      "sel_req": "388",
+      "buy_bid": "-2935",
+      "buy_req": "171",
+      "dt_prft_rt_n": "-0.17"
+    }
+  ]
+}

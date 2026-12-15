@@ -1,0 +1,157 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:46+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "370",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "370",
+    "thema_nm": "신약개발/기술수출",
+    "stk_num": "9",
+    "flu_sig": "2",
+    "flu_rt": "+0.80",
+    "rising_stk_num": "6",
+    "fall_stk_num": "3",
+    "dt_prft_rt": "+7.20",
+    "main_stk": "한미약품, 헬릭스미스"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 9,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 9,
+  "rows": [
+    {
+      "stk_cd": "128940",
+      "stk_nm": "한미약품",
+      "cur_prc": "+462000",
+      "flu_sig": "2",
+      "pred_pre": "+14000",
+      "flu_rt": "+3.13",
+      "acc_trde_qty": "56754",
+      "sel_bid": "+462500",
+      "sel_req": "12",
+      "buy_bid": "+461500",
+      "buy_req": "12",
+      "dt_prft_rt_n": "-3.65"
+    },
+    {
+      "stk_cd": "060590",
+      "stk_nm": "씨티씨바이오",
+      "cur_prc": "+2840",
+      "flu_sig": "2",
+      "pred_pre": "+70",
+      "flu_rt": "+2.53",
+      "acc_trde_qty": "22334",
+      "sel_bid": "+2840",
+      "sel_req": "229",
+      "buy_bid": "+2835",
+      "buy_req": "752",
+      "dt_prft_rt_n": "+3.09"
+    },
+    {
+      "stk_cd": "084990",
+      "stk_nm": "헬릭스미스",
+      "cur_prc": "+3130",
+      "flu_sig": "2",
+      "pred_pre": "+70",
+      "flu_rt": "+2.29",
+      "acc_trde_qty": "31196",
+      "sel_bid": "+3140",
+      "sel_req": "6",
+      "buy_bid": "+3130",
+      "buy_req": "1172",
+      "dt_prft_rt_n": "+3.13"
+    },
+    {
+      "stk_cd": "065650",
+      "stk_nm": "하이퍼코퍼레이션",
+      "cur_prc": "+1518",
+      "flu_sig": "2",
+      "pred_pre": "+27",
+      "flu_rt": "+1.81",
+      "acc_trde_qty": "13020",
+      "sel_bid": "+1531",
+      "sel_req": "2",
+      "buy_bid": "+1518",
+      "buy_req": "2",
+      "dt_prft_rt_n": "-1.11"
+    },
+    {
+      "stk_cd": "140410",
+      "stk_nm": "메지온",
+      "cur_prc": "+64200",
+      "flu_sig": "2",
+      "pred_pre": "+900",
+      "flu_rt": "+1.42",
+      "acc_trde_qty": "74582",
+      "sel_bid": "+64200",
+      "sel_req": "3138",
+      "buy_bid": "+63900",
+      "buy_req": "39",
+      "dt_prft_rt_n": "+2.72"
+    },
+    {
+      "stk_cd": "000100",
+      "stk_nm": "유한양행",
+      "cur_prc": "+79100",
+      "flu_sig": "2",
+      "pred_pre": "+200",
+      "flu_rt": "+0.25",
+      "acc_trde_qty": "107141",
+      "sel_bid": "+79200",
+      "sel_req": "1625",
+      "buy_bid": "+79100",
+      "buy_req": "275",
+      "dt_prft_rt_n": "+1.80"
+    },
+    {
+      "stk_cd": "006280",
+      "stk_nm": "녹십자",
+      "cur_prc": "-125700",
+      "flu_sig": "5",
+      "pred_pre": "-800",
+      "flu_rt": "-0.63",
+      "acc_trde_qty": "7378",
+      "sel_bid": "-125800",
+      "sel_req": "112",
+      "buy_bid": "-125700",
+      "buy_req": "5",
+      "dt_prft_rt_n": "+0.80"
+    },
+    {
+      "stk_cd": "000640",
+      "stk_nm": "동아제약",
+      "cur_prc": "-104800",
+      "flu_sig": "5",
+      "pred_pre": "-1100",
+      "flu_rt": "-1.04",
+      "acc_trde_qty": "7388",
+      "sel_bid": "-105500",
+      "sel_req": "16",
+      "buy_bid": "-104800",
+      "buy_req": "22",
+      "dt_prft_rt_n": "+2.75"
+    },
+    {
+      "stk_cd": "078160",
+      "stk_nm": "메디포스트",
+      "cur_prc": "-10260",
+      "flu_sig": "5",
+      "pred_pre": "-290",
+      "flu_rt": "-2.75",
+      "acc_trde_qty": "33261",
+      "sel_bid": "-10300",
+      "sel_req": "37",
+      "buy_bid": "-10270",
+      "buy_req": "14",
+      "dt_prft_rt_n": "-2.84"
+    }
+  ]
+}

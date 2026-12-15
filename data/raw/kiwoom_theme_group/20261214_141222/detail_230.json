@@ -1,0 +1,59 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-14T14:12:41+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "230",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "230",
+    "thema_nm": "운송_항공",
+    "stk_num": "2",
+    "flu_sig": "2",
+    "flu_rt": "+2.48",
+    "rising_stk_num": "1",
+    "fall_stk_num": "0",
+    "dt_prft_rt": "+3.11",
+    "main_stk": "대한항공, 아시아나항공"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 2,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 2,
+  "rows": [
+    {
+      "stk_cd": "003490",
+      "stk_nm": "대한항공",
+      "cur_prc": "+32850",
+      "flu_sig": "2",
+      "pred_pre": "+1550",
+      "flu_rt": "+4.95",
+      "acc_trde_qty": "4710288",
+      "sel_bid": "+32850",
+      "sel_req": "71",
+      "buy_bid": "+32800",
+      "buy_req": "7769",
+      "dt_prft_rt_n": "+3.79"
+    },
+    {
+      "stk_cd": "020560",
+      "stk_nm": "아시아나항공",
+      "cur_prc": "8550",
+      "flu_sig": "3",
+      "pred_pre": "0",
+      "flu_rt": "0.00",
+      "acc_trde_qty": "0",
+      "sel_bid": "0",
+      "sel_req": "0",
+      "buy_bid": "0",
+      "buy_req": "0",
+      "dt_prft_rt_n": "-0.35"
+    }
+  ]
+}

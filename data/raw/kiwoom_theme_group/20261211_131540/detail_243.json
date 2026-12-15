@@ -1,0 +1,59 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-11T13:15:47+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "243",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "243",
+    "thema_nm": "자동차_차량용 반도체",
+    "stk_num": "2",
+    "flu_sig": "2",
+    "flu_rt": "+0.17",
+    "rising_stk_num": "1",
+    "fall_stk_num": "1",
+    "dt_prft_rt": "+10.74",
+    "main_stk": "HL홀딩스, 현대모비스"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 2,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 2,
+  "rows": [
+    {
+      "stk_cd": "060980",
+      "stk_nm": "HL홀딩스",
+      "cur_prc": "+35550",
+      "flu_sig": "2",
+      "pred_pre": "+300",
+      "flu_rt": "+0.85",
+      "acc_trde_qty": "9884",
+      "sel_bid": "+35600",
+      "sel_req": "16",
+      "buy_bid": "+35550",
+      "buy_req": "7",
+      "dt_prft_rt_n": "-0.84"
+    },
+    {
+      "stk_cd": "012330",
+      "stk_nm": "현대모비스",
+      "cur_prc": "-379500",
+      "flu_sig": "5",
+      "pred_pre": "-2500",
+      "flu_rt": "-0.65",
+      "acc_trde_qty": "395480",
+      "sel_bid": "-380000",
+      "sel_req": "158",
+      "buy_bid": "-379500",
+      "buy_req": "192",
+      "dt_prft_rt_n": "+0.40"
+    }
+  ]
+}

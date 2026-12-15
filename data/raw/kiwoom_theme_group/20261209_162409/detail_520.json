@@ -1,0 +1,129 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T16:24:25+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "520",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "520",
+    "thema_nm": "태블릿 PC",
+    "stk_num": "7",
+    "flu_sig": "2",
+    "flu_rt": "+0.98",
+    "rising_stk_num": "3",
+    "fall_stk_num": "3",
+    "dt_prft_rt": "+15.30",
+    "main_stk": "KH바텍, 인터플렉스"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 7,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 7,
+  "rows": [
+    {
+      "stk_cd": "060720",
+      "stk_nm": "KH바텍",
+      "cur_prc": "+17180",
+      "flu_sig": "2",
+      "pred_pre": "+1480",
+      "flu_rt": "+9.43",
+      "acc_trde_qty": "6257993",
+      "sel_bid": "+17200",
+      "sel_req": "210",
+      "buy_bid": "+17180",
+      "buy_req": "96",
+      "dt_prft_rt_n": "+13.62"
+    },
+    {
+      "stk_cd": "051370",
+      "stk_nm": "인터플렉스",
+      "cur_prc": "+5650",
+      "flu_sig": "2",
+      "pred_pre": "+80",
+      "flu_rt": "+1.44",
+      "acc_trde_qty": "44262",
+      "sel_bid": "+5680",
+      "sel_req": "490",
+      "buy_bid": "+5650",
+      "buy_req": "5",
+      "dt_prft_rt_n": "+5.21"
+    },
+    {
+      "stk_cd": "008060",
+      "stk_nm": "대덕",
+      "cur_prc": "+13820",
+      "flu_sig": "2",
+      "pred_pre": "+70",
+      "flu_rt": "+0.51",
+      "acc_trde_qty": "26581",
+      "sel_bid": "-13710",
+      "sel_req": "1",
+      "buy_bid": "-13680",
+      "buy_req": "5",
+      "dt_prft_rt_n": "+2.29"
+    },
+    {
+      "stk_cd": "020760",
+      "stk_nm": "일진디스플",
+      "cur_prc": "902",
+      "flu_sig": "3",
+      "pred_pre": "0",
+      "flu_rt": "0.00",
+      "acc_trde_qty": "0",
+      "sel_bid": "0",
+      "sel_req": "0",
+      "buy_bid": "0",
+      "buy_req": "0",
+      "dt_prft_rt_n": "0.00"
+    },
+    {
+      "stk_cd": "091700",
+      "stk_nm": "파트론",
+      "cur_prc": "-3730",
+      "flu_sig": "5",
+      "pred_pre": "-5",
+      "flu_rt": "-0.13",
+      "acc_trde_qty": "117053",
+      "sel_bid": "-3730",
+      "sel_req": "3244",
+      "buy_bid": "-3725",
+      "buy_req": "10",
+      "dt_prft_rt_n": "+1.08"
+    },
+    {
+      "stk_cd": "045970",
+      "stk_nm": "코아시아",
+      "cur_prc": "-3405",
+      "flu_sig": "5",
+      "pred_pre": "-50",
+      "flu_rt": "-1.45",
+      "acc_trde_qty": "25040",
+      "sel_bid": "-3415",
+      "sel_req": "56",
+      "buy_bid": "-3400",
+      "buy_req": "100",
+      "dt_prft_rt_n": "0.00"
+    },
+    {
+      "stk_cd": "041520",
+      "stk_nm": "이엘씨",
+      "cur_prc": "-13050",
+      "flu_sig": "5",
+      "pred_pre": "-410",
+      "flu_rt": "-3.05",
+      "acc_trde_qty": "38551",
+      "sel_bid": "-13050",
+      "sel_req": "249",
+      "buy_bid": "-13000",
+      "buy_req": "156",
+      "dt_prft_rt_n": "-1.29"
+    }
+  ]
+}

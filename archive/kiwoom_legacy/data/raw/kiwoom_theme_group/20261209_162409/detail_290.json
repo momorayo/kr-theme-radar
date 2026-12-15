@@ -1,0 +1,101 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T16:24:55+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "290",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "290",
+    "thema_nm": "백화점",
+    "stk_num": "5",
+    "flu_sig": "2",
+    "flu_rt": "+0.66",
+    "rising_stk_num": "2",
+    "fall_stk_num": "3",
+    "dt_prft_rt": "+1.63",
+    "main_stk": "대구백화점, 광주신세계"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 5,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 5,
+  "rows": [
+    {
+      "stk_cd": "006370",
+      "stk_nm": "대구백화점",
+      "cur_prc": "+2705",
+      "flu_sig": "2",
+      "pred_pre": "+315",
+      "flu_rt": "+13.18",
+      "acc_trde_qty": "167582",
+      "sel_bid": "+2725",
+      "sel_req": "2",
+      "buy_bid": "+2710",
+      "buy_req": "25",
+      "dt_prft_rt_n": "+10.18"
+    },
+    {
+      "stk_cd": "037710",
+      "stk_nm": "광주신세계",
+      "cur_prc": "-36350",
+      "flu_sig": "5",
+      "pred_pre": "-150",
+      "flu_rt": "-0.41",
+      "acc_trde_qty": "7846",
+      "sel_bid": "-36400",
+      "sel_req": "10",
+      "buy_bid": "-36150",
+      "buy_req": "6",
+      "dt_prft_rt_n": "+1.39"
+    },
+    {
+      "stk_cd": "004170",
+      "stk_nm": "신세계",
+      "cur_prc": "-268500",
+      "flu_sig": "5",
+      "pred_pre": "-7000",
+      "flu_rt": "-2.54",
+      "acc_trde_qty": "68525",
+      "sel_bid": "-269000",
+      "sel_req": "1",
+      "buy_bid": "-268500",
+      "buy_req": "5",
+      "dt_prft_rt_n": "+3.27"
+    },
+    {
+      "stk_cd": "023530",
+      "stk_nm": "롯데쇼핑",
+      "cur_prc": "-82500",
+      "flu_sig": "5",
+      "pred_pre": "-2400",
+      "flu_rt": "-2.83",
+      "acc_trde_qty": "85023",
+      "sel_bid": "-82700",
+      "sel_req": "2",
+      "buy_bid": "-82500",
+      "buy_req": "1",
+      "dt_prft_rt_n": "+1.10"
+    },
+    {
+      "stk_cd": "069960",
+      "stk_nm": "현대백화점",
+      "cur_prc": "-82000",
+      "flu_sig": "5",
+      "pred_pre": "-4100",
+      "flu_rt": "-4.76",
+      "acc_trde_qty": "132714",
+      "sel_bid": "-82000",
+      "sel_req": "93",
+      "buy_bid": "-81900",
+      "buy_req": "116",
+      "dt_prft_rt_n": "-2.84"
+    }
+  ]
+}

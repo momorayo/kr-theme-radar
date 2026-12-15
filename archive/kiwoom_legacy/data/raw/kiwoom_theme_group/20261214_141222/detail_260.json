@@ -1,0 +1,101 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-14T14:13:06+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "260",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "260",
+    "thema_nm": "카지노",
+    "stk_num": "5",
+    "flu_sig": "2",
+    "flu_rt": "+0.39",
+    "rising_stk_num": "4",
+    "fall_stk_num": "1",
+    "dt_prft_rt": "-3.83",
+    "main_stk": "강원랜드, GKL"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 5,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 5,
+  "rows": [
+    {
+      "stk_cd": "035250",
+      "stk_nm": "강원랜드",
+      "cur_prc": "+13930",
+      "flu_sig": "2",
+      "pred_pre": "+130",
+      "flu_rt": "+0.94",
+      "acc_trde_qty": "433843",
+      "sel_bid": "+13930",
+      "sel_req": "190",
+      "buy_bid": "+13920",
+      "buy_req": "438",
+      "dt_prft_rt_n": "+1.16"
+    },
+    {
+      "stk_cd": "052330",
+      "stk_nm": "코텍",
+      "cur_prc": "+9250",
+      "flu_sig": "2",
+      "pred_pre": "+50",
+      "flu_rt": "+0.54",
+      "acc_trde_qty": "5986",
+      "sel_bid": "+9290",
+      "sel_req": "127",
+      "buy_bid": "+9240",
+      "buy_req": "113",
+      "dt_prft_rt_n": "-2.73"
+    },
+    {
+      "stk_cd": "114090",
+      "stk_nm": "GKL",
+      "cur_prc": "+6900",
+      "flu_sig": "2",
+      "pred_pre": "+30",
+      "flu_rt": "+0.44",
+      "acc_trde_qty": "84267",
+      "sel_bid": "+6910",
+      "sel_req": "581",
+      "buy_bid": "+6900",
+      "buy_req": "647",
+      "dt_prft_rt_n": "-1.43"
+    },
+    {
+      "stk_cd": "034230",
+      "stk_nm": "파라다이스",
+      "cur_prc": "+9600",
+      "flu_sig": "2",
+      "pred_pre": "+30",
+      "flu_rt": "+0.31",
+      "acc_trde_qty": "232129",
+      "sel_bid": "+9600",
+      "sel_req": "1587",
+      "buy_bid": "+9590",
+      "buy_req": "437",
+      "dt_prft_rt_n": "-2.04"
+    },
+    {
+      "stk_cd": "051360",
+      "stk_nm": "토비스",
+      "cur_prc": "-10800",
+      "flu_sig": "5",
+      "pred_pre": "-30",
+      "flu_rt": "-0.28",
+      "acc_trde_qty": "7792",
+      "sel_bid": "-10820",
+      "sel_req": "18",
+      "buy_bid": "-10800",
+      "buy_req": "5",
+      "dt_prft_rt_n": "-2.70"
+    }
+  ]
+}

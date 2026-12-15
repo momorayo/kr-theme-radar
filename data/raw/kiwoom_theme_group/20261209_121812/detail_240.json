@@ -1,0 +1,115 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:39+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "240",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "240",
+    "thema_nm": "자동차_차량경량화 수혜",
+    "stk_num": "6",
+    "flu_sig": "2",
+    "flu_rt": "+1.53",
+    "rising_stk_num": "4",
+    "fall_stk_num": "2",
+    "dt_prft_rt": "+10.74",
+    "main_stk": "화신, HDC현대EP"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 6,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 6,
+  "rows": [
+    {
+      "stk_cd": "010690",
+      "stk_nm": "화신",
+      "cur_prc": "+6680",
+      "flu_sig": "2",
+      "pred_pre": "+290",
+      "flu_rt": "+4.54",
+      "acc_trde_qty": "139450",
+      "sel_bid": "+6690",
+      "sel_req": "52",
+      "buy_bid": "+6670",
+      "buy_req": "304",
+      "dt_prft_rt_n": "+5.36"
+    },
+    {
+      "stk_cd": "089470",
+      "stk_nm": "HDC현대EP",
+      "cur_prc": "+3350",
+      "flu_sig": "2",
+      "pred_pre": "+65",
+      "flu_rt": "+1.98",
+      "acc_trde_qty": "19993",
+      "sel_bid": "+3355",
+      "sel_req": "110",
+      "buy_bid": "+3350",
+      "buy_req": "462",
+      "dt_prft_rt_n": "+4.36"
+    },
+    {
+      "stk_cd": "126600",
+      "stk_nm": "BGF에코머티리얼즈",
+      "cur_prc": "+2785",
+      "flu_sig": "2",
+      "pred_pre": "+50",
+      "flu_rt": "+1.83",
+      "acc_trde_qty": "29084",
+      "sel_bid": "+2790",
+      "sel_req": "1187",
+      "buy_bid": "+2785",
+      "buy_req": "15",
+      "dt_prft_rt_n": "+2.58"
+    },
+    {
+      "stk_cd": "015750",
+      "stk_nm": "성우하이텍",
+      "cur_prc": "+5430",
+      "flu_sig": "2",
+      "pred_pre": "+80",
+      "flu_rt": "+1.50",
+      "acc_trde_qty": "135034",
+      "sel_bid": "+5430",
+      "sel_req": "1280",
+      "buy_bid": "+5420",
+      "buy_req": "226",
+      "dt_prft_rt_n": "+5.03"
+    },
+    {
+      "stk_cd": "038110",
+      "stk_nm": "에코플라스틱",
+      "cur_prc": "-1679",
+      "flu_sig": "5",
+      "pred_pre": "-1",
+      "flu_rt": "-0.06",
+      "acc_trde_qty": "20398",
+      "sel_bid": "-1679",
+      "sel_req": "545",
+      "buy_bid": "-1678",
+      "buy_req": "34",
+      "dt_prft_rt_n": "+3.20"
+    },
+    {
+      "stk_cd": "018500",
+      "stk_nm": "동원모빌리티",
+      "cur_prc": "-1318",
+      "flu_sig": "5",
+      "pred_pre": "-8",
+      "flu_rt": "-0.60",
+      "acc_trde_qty": "4179",
+      "sel_bid": "-1323",
+      "sel_req": "33",
+      "buy_bid": "-1317",
+      "buy_req": "1",
+      "dt_prft_rt_n": "-0.83"
+    }
+  ]
+}

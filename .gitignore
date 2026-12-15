@@ -1,0 +1,23 @@
+30279526_appkey.txt
+30279526_secretkey.txt
+
+30279526_appkey.txt
+30279526_secretkey.txt
+
+# Project 3
+.env
+data/project3/*.db
+data/project3/*.db-wal
+data/project3/*.db-shm
+data/cache/
+__pycache__/
+*.pyc
+
+# Toss shared rate limiter runtime state (credentials/market data excluded)
+data/runtime/
+
+# GitHub runner runtime / secrets
+.env
+.env.*
+!.env.example
+data/runtime/

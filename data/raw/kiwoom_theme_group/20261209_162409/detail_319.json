@@ -1,0 +1,87 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T16:24:41+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "319",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "319",
+    "thema_nm": "건강식품",
+    "stk_num": "4",
+    "flu_sig": "2",
+    "flu_rt": "+0.53",
+    "rising_stk_num": "2",
+    "fall_stk_num": "2",
+    "dt_prft_rt": "+8.40",
+    "main_stk": "서흥, 대상"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 4,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 4,
+  "rows": [
+    {
+      "stk_cd": "008490",
+      "stk_nm": "서흥",
+      "cur_prc": "+16480",
+      "flu_sig": "2",
+      "pred_pre": "+380",
+      "flu_rt": "+2.36",
+      "acc_trde_qty": "19710",
+      "sel_bid": "+16490",
+      "sel_req": "20",
+      "buy_bid": "+16410",
+      "buy_req": "92",
+      "dt_prft_rt_n": "+4.70"
+    },
+    {
+      "stk_cd": "001680",
+      "stk_nm": "대상",
+      "cur_prc": "+16570",
+      "flu_sig": "2",
+      "pred_pre": "+240",
+      "flu_rt": "+1.47",
+      "acc_trde_qty": "68262",
+      "sel_bid": "+16610",
+      "sel_req": "15",
+      "buy_bid": "+16500",
+      "buy_req": "1",
+      "dt_prft_rt_n": "+2.28"
+    },
+    {
+      "stk_cd": "065170",
+      "stk_nm": "비엘팜텍",
+      "cur_prc": "-1491",
+      "flu_sig": "5",
+      "pred_pre": "-6",
+      "flu_rt": "-0.40",
+      "acc_trde_qty": "169244",
+      "sel_bid": "+1500",
+      "sel_req": "1",
+      "buy_bid": "-1491",
+      "buy_req": "1316",
+      "dt_prft_rt_n": "+7.65"
+    },
+    {
+      "stk_cd": "049960",
+      "stk_nm": "쎌바이오텍",
+      "cur_prc": "-13650",
+      "flu_sig": "5",
+      "pred_pre": "-180",
+      "flu_rt": "-1.30",
+      "acc_trde_qty": "6158",
+      "sel_bid": "-13650",
+      "sel_req": "7",
+      "buy_bid": "-13530",
+      "buy_req": "2",
+      "dt_prft_rt_n": "-1.09"
+    }
+  ]
+}

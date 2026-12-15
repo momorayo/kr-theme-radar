@@ -1,0 +1,129 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T16:24:54+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "285",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "285",
+    "thema_nm": "컨텐츠_한류",
+    "stk_num": "7",
+    "flu_sig": "2",
+    "flu_rt": "+0.96",
+    "rising_stk_num": "5",
+    "fall_stk_num": "2",
+    "dt_prft_rt": "+2.32",
+    "main_stk": "NEW, 큐브엔터"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 7,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 7,
+  "rows": [
+    {
+      "stk_cd": "160550",
+      "stk_nm": "NEW",
+      "cur_prc": "+1260",
+      "flu_sig": "2",
+      "pred_pre": "+70",
+      "flu_rt": "+5.88",
+      "acc_trde_qty": "135372",
+      "sel_bid": "+1277",
+      "sel_req": "62",
+      "buy_bid": "+1259",
+      "buy_req": "1",
+      "dt_prft_rt_n": "+13.92"
+    },
+    {
+      "stk_cd": "182360",
+      "stk_nm": "큐브엔터",
+      "cur_prc": "+7270",
+      "flu_sig": "2",
+      "pred_pre": "+180",
+      "flu_rt": "+2.54",
+      "acc_trde_qty": "8078",
+      "sel_bid": "+7190",
+      "sel_req": "5",
+      "buy_bid": "-7070",
+      "buy_req": "12",
+      "dt_prft_rt_n": "+3.71"
+    },
+    {
+      "stk_cd": "054780",
+      "stk_nm": "키이스트",
+      "cur_prc": "+1478",
+      "flu_sig": "2",
+      "pred_pre": "+8",
+      "flu_rt": "+0.54",
+      "acc_trde_qty": "12758",
+      "sel_bid": "+1488",
+      "sel_req": "157",
+      "buy_bid": "-1440",
+      "buy_req": "265",
+      "dt_prft_rt_n": "-1.53"
+    },
+    {
+      "stk_cd": "122870",
+      "stk_nm": "와이지엔터테인먼트",
+      "cur_prc": "+47100",
+      "flu_sig": "2",
+      "pred_pre": "+100",
+      "flu_rt": "+0.21",
+      "acc_trde_qty": "57816",
+      "sel_bid": "+47100",
+      "sel_req": "195",
+      "buy_bid": "47000",
+      "buy_req": "36",
+      "dt_prft_rt_n": "-1.77"
+    },
+    {
+      "stk_cd": "041510",
+      "stk_nm": "에스엠",
+      "cur_prc": "+88300",
+      "flu_sig": "2",
+      "pred_pre": "+100",
+      "flu_rt": "+0.11",
+      "acc_trde_qty": "81976",
+      "sel_bid": "+88400",
+      "sel_req": "1",
+      "buy_bid": "88200",
+      "buy_req": "7",
+      "dt_prft_rt_n": "-2.00"
+    },
+    {
+      "stk_cd": "035900",
+      "stk_nm": "JYP Ent.",
+      "cur_prc": "-47050",
+      "flu_sig": "5",
+      "pred_pre": "-450",
+      "flu_rt": "-0.95",
+      "acc_trde_qty": "166273",
+      "sel_bid": "-47150",
+      "sel_req": "31",
+      "buy_bid": "-47050",
+      "buy_req": "10",
+      "dt_prft_rt_n": "-2.08"
+    },
+    {
+      "stk_cd": "173940",
+      "stk_nm": "에프엔씨엔터",
+      "cur_prc": "-2115",
+      "flu_sig": "5",
+      "pred_pre": "-35",
+      "flu_rt": "-1.63",
+      "acc_trde_qty": "2507",
+      "sel_bid": "-2130",
+      "sel_req": "2",
+      "buy_bid": "-2095",
+      "buy_req": "1",
+      "dt_prft_rt_n": "-2.98"
+    }
+  ]
+}

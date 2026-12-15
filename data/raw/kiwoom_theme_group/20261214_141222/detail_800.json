@@ -1,0 +1,115 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-14T14:12:53+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "800",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "800",
+    "thema_nm": "온실가스배출저감",
+    "stk_num": "6",
+    "flu_sig": "2",
+    "flu_rt": "+1.72",
+    "rising_stk_num": "5",
+    "fall_stk_num": "0",
+    "dt_prft_rt": "+0.51",
+    "main_stk": "에코프로, 후성"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 6,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 6,
+  "rows": [
+    {
+      "stk_cd": "086520",
+      "stk_nm": "에코프로",
+      "cur_prc": "+72800",
+      "flu_sig": "2",
+      "pred_pre": "+2800",
+      "flu_rt": "+4.00",
+      "acc_trde_qty": "285978",
+      "sel_bid": "+72800",
+      "sel_req": "252",
+      "buy_bid": "+72700",
+      "buy_req": "440",
+      "dt_prft_rt_n": "-2.41"
+    },
+    {
+      "stk_cd": "093370",
+      "stk_nm": "후성",
+      "cur_prc": "+9430",
+      "flu_sig": "2",
+      "pred_pre": "+270",
+      "flu_rt": "+2.95",
+      "acc_trde_qty": "538002",
+      "sel_bid": "+9430",
+      "sel_req": "171",
+      "buy_bid": "+9420",
+      "buy_req": "292",
+      "dt_prft_rt_n": "-1.46"
+    },
+    {
+      "stk_cd": "034020",
+      "stk_nm": "두산에너빌리티",
+      "cur_prc": "+48600",
+      "flu_sig": "2",
+      "pred_pre": "+850",
+      "flu_rt": "+1.78",
+      "acc_trde_qty": "951465",
+      "sel_bid": "+48600",
+      "sel_req": "452",
+      "buy_bid": "+48550",
+      "buy_req": "1229",
+      "dt_prft_rt_n": "-2.70"
+    },
+    {
+      "stk_cd": "001120",
+      "stk_nm": "LX인터내셔널",
+      "cur_prc": "+35500",
+      "flu_sig": "2",
+      "pred_pre": "+450",
+      "flu_rt": "+1.28",
+      "acc_trde_qty": "239152",
+      "sel_bid": "+35550",
+      "sel_req": "59",
+      "buy_bid": "+35500",
+      "buy_req": "545",
+      "dt_prft_rt_n": "-0.42"
+    },
+    {
+      "stk_cd": "069260",
+      "stk_nm": "TKG휴켐스",
+      "cur_prc": "+10710",
+      "flu_sig": "2",
+      "pred_pre": "+30",
+      "flu_rt": "+0.28",
+      "acc_trde_qty": "134810",
+      "sel_bid": "+10710",
+      "sel_req": "241",
+      "buy_bid": "+10690",
+      "buy_req": "156",
+      "dt_prft_rt_n": "-4.29"
+    },
+    {
+      "stk_cd": "119650",
+      "stk_nm": "KC코트렐",
+      "cur_prc": "918",
+      "flu_sig": "3",
+      "pred_pre": "0",
+      "flu_rt": "0.00",
+      "acc_trde_qty": "0",
+      "sel_bid": "0",
+      "sel_req": "0",
+      "buy_bid": "0",
+      "buy_req": "0",
+      "dt_prft_rt_n": "0.00"
+    }
+  ]
+}

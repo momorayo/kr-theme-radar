@@ -1,0 +1,143 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-11T13:16:15+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "557",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "557",
+    "thema_nm": "반도체_시스템반도체",
+    "stk_num": "8",
+    "flu_sig": "5",
+    "flu_rt": "-3.83",
+    "rising_stk_num": "1",
+    "fall_stk_num": "7",
+    "dt_prft_rt": "+1.37",
+    "main_stk": "SFA반도체, 아이에이"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 8,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 8,
+  "rows": [
+    {
+      "stk_cd": "036540",
+      "stk_nm": "SFA반도체",
+      "cur_prc": "+8440",
+      "flu_sig": "2",
+      "pred_pre": "+180",
+      "flu_rt": "+2.18",
+      "acc_trde_qty": "2562469",
+      "sel_bid": "+8450",
+      "sel_req": "2532",
+      "buy_bid": "+8440",
+      "buy_req": "1968",
+      "dt_prft_rt_n": "+5.24"
+    },
+    {
+      "stk_cd": "038880",
+      "stk_nm": "아이에이",
+      "cur_prc": "-2755",
+      "flu_sig": "5",
+      "pred_pre": "-25",
+      "flu_rt": "-0.90",
+      "acc_trde_qty": "2887",
+      "sel_bid": "-2745",
+      "sel_req": "40",
+      "buy_bid": "-2730",
+      "buy_req": "1",
+      "dt_prft_rt_n": "+1.66"
+    },
+    {
+      "stk_cd": "033170",
+      "stk_nm": "시그네틱스",
+      "cur_prc": "-2225",
+      "flu_sig": "5",
+      "pred_pre": "-80",
+      "flu_rt": "-3.47",
+      "acc_trde_qty": "19972",
+      "sel_bid": "-2225",
+      "sel_req": "355",
+      "buy_bid": "-2220",
+      "buy_req": "152",
+      "dt_prft_rt_n": "+1.60"
+    },
+    {
+      "stk_cd": "098460",
+      "stk_nm": "고영",
+      "cur_prc": "-23800",
+      "flu_sig": "5",
+      "pred_pre": "-950",
+      "flu_rt": "-3.84",
+      "acc_trde_qty": "428681",
+      "sel_bid": "-23850",
+      "sel_req": "458",
+      "buy_bid": "-23800",
+      "buy_req": "2810",
+      "dt_prft_rt_n": "+1.93"
+    },
+    {
+      "stk_cd": "108320",
+      "stk_nm": "LX세미콘",
+      "cur_prc": "-23000",
+      "flu_sig": "5",
+      "pred_pre": "-1100",
+      "flu_rt": "-4.56",
+      "acc_trde_qty": "33510",
+      "sel_bid": "-23100",
+      "sel_req": "240",
+      "buy_bid": "-23000",
+      "buy_req": "197",
+      "dt_prft_rt_n": "-4.56"
+    },
+    {
+      "stk_cd": "000990",
+      "stk_nm": "DB하이텍",
+      "cur_prc": "-75700",
+      "flu_sig": "5",
+      "pred_pre": "-4200",
+      "flu_rt": "-5.26",
+      "acc_trde_qty": "103847",
+      "sel_bid": "-76000",
+      "sel_req": "188",
+      "buy_bid": "-75700",
+      "buy_req": "36",
+      "dt_prft_rt_n": "-1.17"
+    },
+    {
+      "stk_cd": "033640",
+      "stk_nm": "네패스",
+      "cur_prc": "-17250",
+      "flu_sig": "5",
+      "pred_pre": "-1140",
+      "flu_rt": "-6.20",
+      "acc_trde_qty": "39221",
+      "sel_bid": "-17260",
+      "sel_req": "33",
+      "buy_bid": "-17240",
+      "buy_req": "155",
+      "dt_prft_rt_n": "-3.85"
+    },
+    {
+      "stk_cd": "067310",
+      "stk_nm": "하나마이크론",
+      "cur_prc": "-21400",
+      "flu_sig": "5",
+      "pred_pre": "-2050",
+      "flu_rt": "-8.74",
+      "acc_trde_qty": "937045",
+      "sel_bid": "-21400",
+      "sel_req": "4328",
+      "buy_bid": "-21350",
+      "buy_req": "6194",
+      "dt_prft_rt_n": "-7.16"
+    }
+  ]
+}

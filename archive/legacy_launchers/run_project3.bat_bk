@@ -1,0 +1,29 @@
+@echo off
+setlocal
+pushd "%~dp0"
+if errorlevel 1 goto path_error
+echo ========================================
+echo KR Theme Catalyst Analyzer - Project 3
+echo ========================================
+where python >nul 2>nul
+if errorlevel 1 goto python_error
+python -m pip install -r requirements.txt
+if errorlevel 1 goto install_error
+python scripts\server.py
+if errorlevel 1 goto server_error
+goto finish
+:path_error
+echo [ERROR] Could not enter the Project 3 folder.
+goto finish
+:python_error
+echo [ERROR] Python was not found. Install Python 3.12 and add it to PATH.
+goto finish
+:install_error
+echo [ERROR] Dependency installation failed. Check your internet connection and Python pip.
+goto finish
+:server_error
+echo [ERROR] Project 3 server stopped with an error.
+:finish
+ popd
+pause
+endlocal

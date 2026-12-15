@@ -1,0 +1,101 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-11T13:16:25+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "261",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "261",
+    "thema_nm": "여행",
+    "stk_num": "5",
+    "flu_sig": "5",
+    "flu_rt": "-1.93",
+    "rising_stk_num": "0",
+    "fall_stk_num": "5",
+    "dt_prft_rt": "-2.51",
+    "main_stk": "레드캡투어, 세중"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 5,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 5,
+  "rows": [
+    {
+      "stk_cd": "038390",
+      "stk_nm": "레드캡투어",
+      "cur_prc": "-9940",
+      "flu_sig": "5",
+      "pred_pre": "-30",
+      "flu_rt": "-0.30",
+      "acc_trde_qty": "2906",
+      "sel_bid": "-9940",
+      "sel_req": "5",
+      "buy_bid": "-9920",
+      "buy_req": "6",
+      "dt_prft_rt_n": "+0.30"
+    },
+    {
+      "stk_cd": "039310",
+      "stk_nm": "세중",
+      "cur_prc": "-1128",
+      "flu_sig": "5",
+      "pred_pre": "-10",
+      "flu_rt": "-0.88",
+      "acc_trde_qty": "2724",
+      "sel_bid": "-1128",
+      "sel_req": "3",
+      "buy_bid": "-1119",
+      "buy_req": "8",
+      "dt_prft_rt_n": "-0.79"
+    },
+    {
+      "stk_cd": "039130",
+      "stk_nm": "하나투어",
+      "cur_prc": "-31050",
+      "flu_sig": "5",
+      "pred_pre": "-600",
+      "flu_rt": "-1.90",
+      "acc_trde_qty": "15364",
+      "sel_bid": "-31100",
+      "sel_req": "36",
+      "buy_bid": "-31050",
+      "buy_req": "39",
+      "dt_prft_rt_n": "-1.74"
+    },
+    {
+      "stk_cd": "094850",
+      "stk_nm": "참좋은여행",
+      "cur_prc": "-3725",
+      "flu_sig": "5",
+      "pred_pre": "-90",
+      "flu_rt": "-2.36",
+      "acc_trde_qty": "27316",
+      "sel_bid": "-3730",
+      "sel_req": "318",
+      "buy_bid": "-3720",
+      "buy_req": "794",
+      "dt_prft_rt_n": "-2.61"
+    },
+    {
+      "stk_cd": "080160",
+      "stk_nm": "모두투어",
+      "cur_prc": "-9440",
+      "flu_sig": "5",
+      "pred_pre": "-460",
+      "flu_rt": "-4.65",
+      "acc_trde_qty": "48385",
+      "sel_bid": "-9450",
+      "sel_req": "1",
+      "buy_bid": "-9430",
+      "buy_req": "493",
+      "dt_prft_rt_n": "-5.88"
+    }
+  ]
+}

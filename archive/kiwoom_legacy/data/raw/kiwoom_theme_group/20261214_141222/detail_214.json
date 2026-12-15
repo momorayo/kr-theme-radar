@@ -1,0 +1,115 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-14T14:12:46+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "214",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "214",
+    "thema_nm": "우주항공",
+    "stk_num": "6",
+    "flu_sig": "2",
+    "flu_rt": "+3.41",
+    "rising_stk_num": "6",
+    "fall_stk_num": "0",
+    "dt_prft_rt": "+2.26",
+    "main_stk": "쎄트렉아이, 비츠로테크"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 6,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 6,
+  "rows": [
+    {
+      "stk_cd": "099320",
+      "stk_nm": "쎄트렉아이",
+      "cur_prc": "+95200",
+      "flu_sig": "2",
+      "pred_pre": "+9400",
+      "flu_rt": "+10.96",
+      "acc_trde_qty": "153575",
+      "sel_bid": "+95200",
+      "sel_req": "29",
+      "buy_bid": "+95000",
+      "buy_req": "36",
+      "dt_prft_rt_n": "+10.44"
+    },
+    {
+      "stk_cd": "042370",
+      "stk_nm": "비츠로테크",
+      "cur_prc": "+9140",
+      "flu_sig": "2",
+      "pred_pre": "+360",
+      "flu_rt": "+4.10",
+      "acc_trde_qty": "155694",
+      "sel_bid": "+9150",
+      "sel_req": "183",
+      "buy_bid": "+9110",
+      "buy_req": "34",
+      "dt_prft_rt_n": "+0.11"
+    },
+    {
+      "stk_cd": "078350",
+      "stk_nm": "한양디지텍",
+      "cur_prc": "+19820",
+      "flu_sig": "2",
+      "pred_pre": "+720",
+      "flu_rt": "+3.77",
+      "acc_trde_qty": "70552",
+      "sel_bid": "+19830",
+      "sel_req": "13",
+      "buy_bid": "+19810",
+      "buy_req": "26",
+      "dt_prft_rt_n": "-2.36"
+    },
+    {
+      "stk_cd": "045100",
+      "stk_nm": "한양이엔지",
+      "cur_prc": "+25550",
+      "flu_sig": "2",
+      "pred_pre": "+200",
+      "flu_rt": "+0.79",
+      "acc_trde_qty": "7242",
+      "sel_bid": "+25600",
+      "sel_req": "91",
+      "buy_bid": "+25500",
+      "buy_req": "554",
+      "dt_prft_rt_n": "-1.16"
+    },
+    {
+      "stk_cd": "010820",
+      "stk_nm": "퍼스텍",
+      "cur_prc": "+4410",
+      "flu_sig": "2",
+      "pred_pre": "+30",
+      "flu_rt": "+0.68",
+      "acc_trde_qty": "195684",
+      "sel_bid": "+4415",
+      "sel_req": "1146",
+      "buy_bid": "+4400",
+      "buy_req": "774",
+      "dt_prft_rt_n": "+1.50"
+    },
+    {
+      "stk_cd": "047810",
+      "stk_nm": "한국항공우주",
+      "cur_prc": "+101600",
+      "flu_sig": "2",
+      "pred_pre": "+100",
+      "flu_rt": "+0.10",
+      "acc_trde_qty": "121905",
+      "sel_bid": "+101600",
+      "sel_req": "260",
+      "buy_bid": "101500",
+      "buy_req": "366",
+      "dt_prft_rt_n": "-4.33"
+    }
+  ]
+}

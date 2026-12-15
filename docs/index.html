@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KR Theme Radar</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#131d30;--line:#293750;--text:#edf3ff;--muted:#9aabc5;--blue:#70a7ff;--green:#45d6a0;--red:#ff7d8d}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 Arial,"Malgun Gothic",sans-serif}
+main{max-width:1250px;margin:auto;padding:24px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+h1{margin:0;font-size:26px}.muted{color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0}
+.card,.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:15px}.value{font-size:23px;font-weight:800;margin-top:5px}
+button{background:#243653;color:var(--text);border:1px solid #3a5278;padding:9px 15px;border-radius:8px;cursor:pointer}button.active{background:var(--blue);color:#071326}
+.tabs{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}.panel{padding:0;overflow:hidden}.head{padding:15px;border-bottom:1px solid var(--line)}
+table{width:100%;border-collapse:collapse;min-width:700px}th,td{padding:10px;border-bottom:1px solid #25334a;text-align:right;white-space:nowrap}th{color:var(--muted)}td:nth-child(2),th:nth-child(2){text-align:left}
+.scroll{overflow:auto}.positive{color:var(--green)}.negative{color:var(--red)}.status{margin-top:14px;padding:12px;border:1px solid var(--line);border-radius:10px;color:var(--muted)}
+@media(max-width:750px){main{padding:14px}.cards{grid-template-columns:repeat(2,1fr)}}
+</style></head><body><main>
+<div class="top"><div><div class="muted">TOSS INVEST · AUTOMATED MARKET RADAR</div><h1>KR Theme Radar</h1><div class="muted">토스 공식 섹터 순위 기반 테마 및 구성 종목 모니터링</div></div><button onclick="load()">새로고침</button></div>
+<section class="cards">
+<div class="card"><div class="muted">최신 실행 시각</div><div class="value" id="updated">—</div></div>
+<div class="card"><div class="muted">분석 테마</div><div class="value" id="themes">—</div></div>
+<div class="card"><div class="muted">고유 종목</div><div class="value" id="stocks">—</div></div>
+<div class="card"><div class="muted">시세 수신</div><div class="value" id="quotes">—</div></div>
+</section>
+<div class="tabs"><button class="active" data-scope="T10">T10</button><button data-scope="T30">T30</button><button data-scope="T50">T50</button></div>
+<section class="panel"><div class="head"><b id="heading">T10 테마 순위</b><div class="muted" id="detail">데이터 로딩 중</div></div>
+<div class="scroll"><table><thead><tr><th>순위</th><th>테마</th><th>등락률</th><th>거래대금</th><th>구성 종목</th><th>시세 수신</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<div class="status" id="status">결과를 불러오는 중입니다.</div>
+</main><script>
+let current="T10", cache={};
+const fmt=n=>n==null?"—":Number(n).toLocaleString("ko-KR");
+const pct=n=>n==null?"—":(n>=0?"+":"")+Number(n).toFixed(2)+"%";
+async function load(){
+ try{
+  const latest=await (await fetch("./data/latest.json?"+Date.now())).json();
+  document.getElementById("updated").textContent=new Date(latest.generated_at).toLocaleString("ko-KR");
+  const scopes=Object.keys(latest.scopes||{});
+  window.latestSummary=latest;
+  updateKpis();
+  cache={}; for(const k of scopes) cache[k]=await (await fetch("./data/"+k.toLowerCase()+".json?"+Date.now())).json();
+  render();document.getElementById("status").textContent="자동 분석 데이터 정상 로드 · 최신 실행 "+latest.generated_at;
+ }catch(e){document.getElementById("status").textContent="데이터를 불러오지 못했습니다: "+e.message}
+}
+function updateKpis(){
+ const x=(window.latestSummary?.scopes||{})[current];
+ document.getElementById("themes").textContent=fmt(x?.theme_count);
+ document.getElementById("stocks").textContent=fmt(x?.unique_stock_count);
+ document.getElementById("quotes").textContent=x?`${fmt(x.quote_success_count)} / ${fmt(x.unique_stock_count)}`:"—";
+}
+function render(){
+ updateKpis();
+ const d=cache[current];document.getElementById("heading").textContent=current+" 테마 순위";
+ if(!d){document.getElementById("rows").innerHTML="";document.getElementById("detail").textContent="아직 이 범위의 결과가 없습니다.";return}
+ document.getElementById("detail").textContent=`기준 ${d.generated_at} · 테마 ${d.theme_count}개 · 고유 종목 ${d.unique_stock_count}개`;
+ document.getElementById("rows").innerHTML=d.themes.map(x=>`<tr><td>${x.source_rank}</td><td>${x.name}</td><td class="${(x.mean_return||0)>0?'positive':(x.mean_return||0)<0?'negative':''}">${pct(x.mean_return)}</td><td>${fmt(x.trading_amount)}</td><td>${fmt(x.member_count)}</td><td>${fmt(x.valid_count)} / ${fmt(x.member_count)}</td></tr>`).join("");
+ document.querySelectorAll("[data-scope]").forEach(b=>b.classList.toggle("active",b.dataset.scope===current));
+}
+document.querySelectorAll("[data-scope]").forEach(b=>b.onclick=()=>{current=b.dataset.scope;render()});
+load();
+</script></body></html>

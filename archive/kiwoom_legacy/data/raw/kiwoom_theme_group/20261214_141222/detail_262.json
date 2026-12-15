@@ -1,0 +1,59 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-14T14:13:08+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "262",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "262",
+    "thema_nm": "전기자전거",
+    "stk_num": "2",
+    "flu_sig": "5",
+    "flu_rt": "-0.50",
+    "rising_stk_num": "1",
+    "fall_stk_num": "1",
+    "dt_prft_rt": "-5.64",
+    "main_stk": "삼천리자전거, 알톤"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 2,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 2,
+  "rows": [
+    {
+      "stk_cd": "024950",
+      "stk_nm": "삼천리자전거",
+      "cur_prc": "+4530",
+      "flu_sig": "2",
+      "pred_pre": "+25",
+      "flu_rt": "+0.55",
+      "acc_trde_qty": "2559",
+      "sel_bid": "+4535",
+      "sel_req": "2",
+      "buy_bid": "+4530",
+      "buy_req": "110",
+      "dt_prft_rt_n": "-1.63"
+    },
+    {
+      "stk_cd": "123750",
+      "stk_nm": "알톤",
+      "cur_prc": "-1467",
+      "flu_sig": "5",
+      "pred_pre": "-23",
+      "flu_rt": "-1.54",
+      "acc_trde_qty": "2704",
+      "sel_bid": "-1476",
+      "sel_req": "1",
+      "buy_bid": "-1468",
+      "buy_req": "1",
+      "dt_prft_rt_n": "-3.10"
+    }
+  ]
+}

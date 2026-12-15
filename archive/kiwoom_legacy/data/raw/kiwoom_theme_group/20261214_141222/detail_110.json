@@ -1,0 +1,129 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-14T14:12:33+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "110",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "110",
+    "thema_nm": "원자력_기자재",
+    "stk_num": "7",
+    "flu_sig": "2",
+    "flu_rt": "+3.09",
+    "rising_stk_num": "7",
+    "fall_stk_num": "0",
+    "dt_prft_rt": "+5.62",
+    "main_stk": "SNT에너지, 태광"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 7,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 7,
+  "rows": [
+    {
+      "stk_cd": "100840",
+      "stk_nm": "SNT에너지",
+      "cur_prc": "+26100",
+      "flu_sig": "2",
+      "pred_pre": "+1050",
+      "flu_rt": "+4.19",
+      "acc_trde_qty": "98663",
+      "sel_bid": "+26150",
+      "sel_req": "2",
+      "buy_bid": "+26100",
+      "buy_req": "202",
+      "dt_prft_rt_n": "-0.38"
+    },
+    {
+      "stk_cd": "023160",
+      "stk_nm": "태광",
+      "cur_prc": "+24000",
+      "flu_sig": "2",
+      "pred_pre": "+950",
+      "flu_rt": "+4.12",
+      "acc_trde_qty": "42633",
+      "sel_bid": "+24050",
+      "sel_req": "42",
+      "buy_bid": "+24000",
+      "buy_req": "107",
+      "dt_prft_rt_n": "+3.23"
+    },
+    {
+      "stk_cd": "083650",
+      "stk_nm": "비에이치아이",
+      "cur_prc": "+38400",
+      "flu_sig": "2",
+      "pred_pre": "+1450",
+      "flu_rt": "+3.92",
+      "acc_trde_qty": "148223",
+      "sel_bid": "+38400",
+      "sel_req": "1056",
+      "buy_bid": "+38350",
+      "buy_req": "59",
+      "dt_prft_rt_n": "+2.54"
+    },
+    {
+      "stk_cd": "044490",
+      "stk_nm": "태웅",
+      "cur_prc": "+19140",
+      "flu_sig": "2",
+      "pred_pre": "+690",
+      "flu_rt": "+3.74",
+      "acc_trde_qty": "33255",
+      "sel_bid": "+19140",
+      "sel_req": "51",
+      "buy_bid": "+19130",
+      "buy_req": "22",
+      "dt_prft_rt_n": "-1.44"
+    },
+    {
+      "stk_cd": "014620",
+      "stk_nm": "성광벤드",
+      "cur_prc": "+21650",
+      "flu_sig": "2",
+      "pred_pre": "+500",
+      "flu_rt": "+2.36",
+      "acc_trde_qty": "39828",
+      "sel_bid": "+21850",
+      "sel_req": "75",
+      "buy_bid": "+21650",
+      "buy_req": "120",
+      "dt_prft_rt_n": "+2.12"
+    },
+    {
+      "stk_cd": "034020",
+      "stk_nm": "두산에너빌리티",
+      "cur_prc": "+48650",
+      "flu_sig": "2",
+      "pred_pre": "+900",
+      "flu_rt": "+1.88",
+      "acc_trde_qty": "948641",
+      "sel_bid": "+48700",
+      "sel_req": "10567",
+      "buy_bid": "+48650",
+      "buy_req": "1064",
+      "dt_prft_rt_n": "-2.60"
+    },
+    {
+      "stk_cd": "013030",
+      "stk_nm": "하이록코리아",
+      "cur_prc": "+31700",
+      "flu_sig": "2",
+      "pred_pre": "+300",
+      "flu_rt": "+0.96",
+      "acc_trde_qty": "4933",
+      "sel_bid": "+31800",
+      "sel_req": "1",
+      "buy_bid": "+31700",
+      "buy_req": "39",
+      "dt_prft_rt_n": "-0.31"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+P3 v0.4.0 PATCH INSTALL
+
+1) Stop the P3 server (close the existing P3 console window).
+2) Extract this ZIP into the KR Theme Radar project root, preserving folder paths.
+3) Allow overwrite of the included P3 source/UI/test files.
+4) Do NOT delete or overwrite .env, data/project3/catalyst.db, data/cache/dart_corp_codes.json,
+   P1/P2 folders, launchers, or the external theme_keyword_dictionary.json.
+5) Start P3 using the existing run_project3.bat launcher.
+6) Open http://127.0.0.1:8767/api/health and confirm intelligence_core_version is 0.4.0.
+7) In P3, press "P1 데이터 동기화" once, then select a theme and press "당일 상승 원인 분석".
+
+The database migration is additive and runs automatically. Existing article history and DART data are retained.
+Test command from the project root:
+  python -m unittest discover -s project3/tests -v
+
+Actual Naver/OpenDART calls use the existing local .env credentials. No credentials are included.

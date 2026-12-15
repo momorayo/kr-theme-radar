@@ -1,0 +1,101 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-14T14:12:47+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "830",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "830",
+    "thema_nm": "Cheap-Chic_저가실용품",
+    "stk_num": "5",
+    "flu_sig": "2",
+    "flu_rt": "+0.99",
+    "rising_stk_num": "3",
+    "fall_stk_num": "2",
+    "dt_prft_rt": "+1.70",
+    "main_stk": "에이블씨엔씨, 한국콜마"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 5,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 5,
+  "rows": [
+    {
+      "stk_cd": "161890",
+      "stk_nm": "한국콜마",
+      "cur_prc": "+140000",
+      "flu_sig": "2",
+      "pred_pre": "+3700",
+      "flu_rt": "+2.71",
+      "acc_trde_qty": "69439",
+      "sel_bid": "+140000",
+      "sel_req": "51",
+      "buy_bid": "+139700",
+      "buy_req": "25",
+      "dt_prft_rt_n": "-0.28"
+    },
+    {
+      "stk_cd": "078520",
+      "stk_nm": "에이블씨엔씨",
+      "cur_prc": "+8840",
+      "flu_sig": "2",
+      "pred_pre": "+230",
+      "flu_rt": "+2.67",
+      "acc_trde_qty": "13854",
+      "sel_bid": "+8830",
+      "sel_req": "44",
+      "buy_bid": "+8770",
+      "buy_req": "61",
+      "dt_prft_rt_n": "-0.34"
+    },
+    {
+      "stk_cd": "002790",
+      "stk_nm": "아모레퍼시픽홀딩스",
+      "cur_prc": "+29500",
+      "flu_sig": "2",
+      "pred_pre": "+400",
+      "flu_rt": "+1.37",
+      "acc_trde_qty": "71182",
+      "sel_bid": "+29600",
+      "sel_req": "186",
+      "buy_bid": "+29500",
+      "buy_req": "238",
+      "dt_prft_rt_n": "+1.72"
+    },
+    {
+      "stk_cd": "026040",
+      "stk_nm": "제이에스티나",
+      "cur_prc": "-1720",
+      "flu_sig": "5",
+      "pred_pre": "-3",
+      "flu_rt": "-0.17",
+      "acc_trde_qty": "50158",
+      "sel_bid": "+1724",
+      "sel_req": "48",
+      "buy_bid": "-1719",
+      "buy_req": "36",
+      "dt_prft_rt_n": "+1.12"
+    },
+    {
+      "stk_cd": "044820",
+      "stk_nm": "코스맥스비티아이",
+      "cur_prc": "-28050",
+      "flu_sig": "5",
+      "pred_pre": "-350",
+      "flu_rt": "-1.23",
+      "acc_trde_qty": "11690",
+      "sel_bid": "-28100",
+      "sel_req": "49",
+      "buy_bid": "-27950",
+      "buy_req": "72",
+      "dt_prft_rt_n": "-1.06"
+    }
+  ]
+}

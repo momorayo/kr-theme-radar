@@ -1,0 +1,171 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:45+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "313",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "313",
+    "thema_nm": "배합사료",
+    "stk_num": "10",
+    "flu_sig": "5",
+    "flu_rt": "-0.02",
+    "rising_stk_num": "6",
+    "fall_stk_num": "3",
+    "dt_prft_rt": "+7.72",
+    "main_stk": "선진, 한일사료"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 10,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 10,
+  "rows": [
+    {
+      "stk_cd": "136490",
+      "stk_nm": "선진",
+      "cur_prc": "+8530",
+      "flu_sig": "2",
+      "pred_pre": "+170",
+      "flu_rt": "+2.03",
+      "acc_trde_qty": "75173",
+      "sel_bid": "+8550",
+      "sel_req": "296",
+      "buy_bid": "+8510",
+      "buy_req": "107",
+      "dt_prft_rt_n": "+6.63"
+    },
+    {
+      "stk_cd": "005860",
+      "stk_nm": "한일사료",
+      "cur_prc": "+2065",
+      "flu_sig": "2",
+      "pred_pre": "+10",
+      "flu_rt": "+0.49",
+      "acc_trde_qty": "45219",
+      "sel_bid": "+2065",
+      "sel_req": "514",
+      "buy_bid": "2055",
+      "buy_req": "2037",
+      "dt_prft_rt_n": "+0.49"
+    },
+    {
+      "stk_cd": "025880",
+      "stk_nm": "케이씨피드",
+      "cur_prc": "+2300",
+      "flu_sig": "2",
+      "pred_pre": "+10",
+      "flu_rt": "+0.44",
+      "acc_trde_qty": "7411",
+      "sel_bid": "+2305",
+      "sel_req": "2184",
+      "buy_bid": "+2300",
+      "buy_req": "1972",
+      "dt_prft_rt_n": "+0.22"
+    },
+    {
+      "stk_cd": "097950",
+      "stk_nm": "CJ제일제당",
+      "cur_prc": "+192000",
+      "flu_sig": "2",
+      "pred_pre": "+400",
+      "flu_rt": "+0.21",
+      "acc_trde_qty": "24002",
+      "sel_bid": "+192200",
+      "sel_req": "151",
+      "buy_bid": "+192000",
+      "buy_req": "291",
+      "dt_prft_rt_n": "-0.16"
+    },
+    {
+      "stk_cd": "002140",
+      "stk_nm": "고려산업",
+      "cur_prc": "+1729",
+      "flu_sig": "2",
+      "pred_pre": "+2",
+      "flu_rt": "+0.12",
+      "acc_trde_qty": "7746",
+      "sel_bid": "+1729",
+      "sel_req": "347",
+      "buy_bid": "-1721",
+      "buy_req": "49",
+      "dt_prft_rt_n": "+1.05"
+    },
+    {
+      "stk_cd": "027710",
+      "stk_nm": "팜스토리",
+      "cur_prc": "+1120",
+      "flu_sig": "2",
+      "pred_pre": "+1",
+      "flu_rt": "+0.09",
+      "acc_trde_qty": "185753",
+      "sel_bid": "+1121",
+      "sel_req": "2119",
+      "buy_bid": "+1120",
+      "buy_req": "52",
+      "dt_prft_rt_n": "+1.82"
+    },
+    {
+      "stk_cd": "001790",
+      "stk_nm": "대한제당",
+      "cur_prc": "2880",
+      "flu_sig": "3",
+      "pred_pre": "0",
+      "flu_rt": "0.00",
+      "acc_trde_qty": "26942",
+      "sel_bid": "2880",
+      "sel_req": "3757",
+      "buy_bid": "-2875",
+      "buy_req": "539",
+      "dt_prft_rt_n": "+1.23"
+    },
+    {
+      "stk_cd": "035810",
+      "stk_nm": "이지홀딩스",
+      "cur_prc": "-4750",
+      "flu_sig": "5",
+      "pred_pre": "-5",
+      "flu_rt": "-0.11",
+      "acc_trde_qty": "47002",
+      "sel_bid": "+4765",
+      "sel_req": "186",
+      "buy_bid": "-4750",
+      "buy_req": "71",
+      "dt_prft_rt_n": "+2.81"
+    },
+    {
+      "stk_cd": "036580",
+      "stk_nm": "팜스코",
+      "cur_prc": "-2265",
+      "flu_sig": "5",
+      "pred_pre": "-20",
+      "flu_rt": "-0.88",
+      "acc_trde_qty": "23364",
+      "sel_bid": "-2270",
+      "sel_req": "226",
+      "buy_bid": "-2265",
+      "buy_req": "574",
+      "dt_prft_rt_n": "-0.44"
+    },
+    {
+      "stk_cd": "006980",
+      "stk_nm": "우성",
+      "cur_prc": "-19030",
+      "flu_sig": "5",
+      "pred_pre": "-520",
+      "flu_rt": "-2.66",
+      "acc_trde_qty": "145",
+      "sel_bid": "-19150",
+      "sel_req": "34",
+      "buy_bid": "-19060",
+      "buy_req": "4",
+      "dt_prft_rt_n": "-2.41"
+    }
+  ]
+}

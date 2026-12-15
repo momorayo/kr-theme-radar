@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Theme Catalyst Analyzer · P3</title>
+<style>
+:root{font-family:Inter,"Malgun Gothic",sans-serif;color:#182230;background:#f4f6fa}
+*{box-sizing:border-box}body{margin:0}.wrap{max-width:1440px;margin:auto;padding:24px}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:20px}
+h1{font-size:25px;margin:0 0 6px}.muted{color:#667085;font-size:13px}
+button,input{font:inherit}button{border:0;border-radius:9px;padding:10px 14px;background:#1d4ed8;color:#fff;cursor:pointer}
+button.secondary{background:#e8edf5;color:#243247}button:disabled{opacity:.5;cursor:wait}
+.layout{display:grid;grid-template-columns:340px 1fr;gap:18px}
+.panel{background:white;border:1px solid #e3e8ef;border-radius:14px;padding:16px;min-width:0}
+.search-row{display:flex;gap:7px;align-items:center;margin:10px 0}.search-row .search{flex:1;min-width:0;margin:0}.search-row button{white-space:nowrap}.search{width:100%;padding:11px;border:1px solid #d0d5dd;border-radius:9px;margin:10px 0}
+.theme-list{max-height:72vh;overflow:auto}.theme{padding:11px;border-bottom:1px solid #eef1f5;cursor:pointer;border-radius:8px}
+.theme:hover,.theme.active{background:#eef4ff}.theme-head{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:14px;font-weight:700}.theme-rate{font-variant-numeric:tabular-nums;white-space:nowrap}.theme small{display:block;color:#667085;margin-top:4px}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}
+.kpi{background:#f7f9fc;border-radius:10px;padding:12px}.kpi strong{display:block;font-size:20px;margin-top:4px}
+.status{display:inline-block;padding:5px 9px;border-radius:20px;background:#fff3d6;color:#925f00;font-size:12px}
+.article{padding:14px 0;border-bottom:1px solid #edf0f4}.article h3{font-size:15px;margin:0 0 6px}.article a{color:#1d4ed8;text-decoration:none}.article p{font-size:13px;color:#596579;line-height:1.5;margin:6px 0}
+.meta{font-size:11px;color:#8791a2}.tag{display:inline-block;background:#eef2f7;border-radius:5px;padding:3px 6px;font-size:11px;margin:3px 3px 0 0}
+.notice{background:#fff8e8;border:1px solid #f5dfaa;padding:12px;border-radius:9px;font-size:13px;line-height:1.5;margin:12px 0}
+.empty{padding:40px;text-align:center;color:#7a8494}.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+@media(max-width:800px){.layout{grid-template-columns:1fr}.theme-list{max-height:280px}.kpis{grid-template-columns:1fr 1fr}}
+</style></head>
+<body><div class="wrap">
+<header><div><h1>Theme Catalyst Analyzer</h1><div class="muted">PROJECT 3 · 테마 상승 원인 분석 · 로컬 데이터</div></div>
+<div class="toolbar"><button class="secondary" onclick="syncData()">P1 데이터 동기화</button><button onclick="refreshThemes()">새로고침</button></div></header>
+<div class="notice">P3는 P1의 당일 등락률로 테마 상승 폭을 먼저 판별합니다. 한 종목 주도면 해당 기업 1곳, 다수 종목 동반 상승이면 상승률 상위 최대 3곳만 검색합니다. 뉴스·공시는 한국시간 당일 게시분만 사용하며, 공통 표현은 상승 원인 후보이지 인과관계 확정이 아닙니다.</div>
+<div class="layout"><section class="panel"><b>테마 목록</b><div class="search-row"><input class="search" id="search" placeholder="테마명·테마코드·회사명 검색" onkeydown="if(event.key==='Enter'){applySearch()}"><button type="button" onclick="applySearch()">검색</button></div><div class="theme-list" id="themes"><div class="empty">데이터를 불러오는 중...</div></div></section>
+<section class="panel"><div id="detail"><div class="empty">왼쪽에서 테마를 선택하세요.</div></div></section></div>
+</div>
+<script>
+let themes=[], selected="", appliedQuery="";
+async function loadHealth(){try{const h=await api("/api/health");console.info("P3 상태",h)}catch(e){console.warn(e.message)}}
+async function api(url,opts){const r=await fetch(url,opts);const j=await r.json();if(!r.ok)throw new Error(j.message||"요청 실패");return j}
+async function refreshThemes(){try{themes=(await api("/api/themes")).themes;renderThemes()}catch(e){alert(e.message)}}
+function applySearch(){appliedQuery=document.getElementById("search").value.trim().toLowerCase();renderThemes()}
+function renderThemes(){const q=appliedQuery;const box=document.getElementById("themes");const rows=themes.filter(t=>t.theme_name.toLowerCase().includes(q)||t.theme_code.toLowerCase().includes(q)||(t.members||[]).some(m=>(m.stock_name||"").toLowerCase().includes(q)||(m.stock_code||"").toLowerCase().includes(q)));box.innerHTML=rows.map(t=>{const v=t.avg_daily_change_pct;const rate=v==null?'등락률 없음':`${Number(v)>0?'+':''}${Number(v).toFixed(2)}%`;const color=v==null?'#667085':Number(v)>0?'#16834a':Number(v)<0?'#c0392b':'#667085';return `<div class="theme ${selected===t.theme_code?'active':''}" data-code="${esc(t.theme_code)}"><div class="theme-head"><span>${esc(t.theme_name)}</span><span class="theme-rate" style="color:${color}">${rate}</span></div><small>종목 ${t.member_count} · 관련자료 ${t.article_count}</small></div>`}).join("")||'<div class="empty">테마가 없습니다.</div>'}
+document.getElementById("themes").addEventListener("click",e=>{const row=e.target.closest(".theme[data-code]");if(row)selectTheme(row.dataset.code)})
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+async function syncData(){try{const r=await api("/api/sync");alert(r.message||`동기화 완료 · ${r.rows}행`);await refreshThemes()}catch(e){alert(e.message)}}
+async function selectTheme(code){selected=code;renderThemes();await loadDetail()}
+async function loadDetail(){const d=await api("/api/theme?code="+encodeURIComponent(selected));const t=d.theme;if(!t){document.getElementById("detail").innerHTML='<div class="empty">테마 데이터가 없습니다.</div>';return}
+const articles=d.articles||[];document.getElementById("detail").innerHTML=`
+<div class="toolbar" style="justify-content:space-between"><div><h2 style="margin:0 0 5px">${esc(t.theme_name)}</h2><span class="muted">테마 코드 ${esc(t.theme_code)}</span></div><button id="collect" onclick="collectNews()">당일 상승 원인 분석</button></div>
+<div class="kpis"><div class="kpi"><span class="muted">구성 종목</span><strong>${d.members.length}</strong></div><div class="kpi"><span class="muted">당일 상승 종목</span><strong>${d.movement_preview?.rising_count??0} / ${d.movement_preview?.valid_count??d.members.length}</strong></div><div class="kpi"><span class="muted">당일 수집 기사</span><strong>${articles.length}</strong></div></div>
+<div class="notice"><b>${esc(d.daily_analysis?.movement?.classification_label||d.movement_preview?.classification_label||"당일 상승 분포 미확인")}</b><br>${esc(d.daily_analysis?.movement?.reason||d.movement_preview?.reason||d.cause_explanation)}<br>${esc(d.daily_analysis?.news_analysis?.explanation||"뉴스 분석 전입니다. 버튼을 눌러 당일 선정 기업의 기사만 검색하세요.")}</div>
+${movementDiagnostics(d.daily_analysis?.movement||d.movement_preview)}
+<h3>구성 종목 · 당일 등락률</h3><div>${[...d.members].sort((a,b)=>(Number(b.daily_change_pct??-Infinity)-Number(a.daily_change_pct??-Infinity))).map(m=>`<span class="tag">${esc(m.stock_name)} (${esc(m.stock_code)}) ${m.daily_change_pct==null?"등락률 미확인":`${Number(m.daily_change_pct)>0?"+":""}${Number(m.daily_change_pct).toFixed(2)}%`}</span>`).join("")}</div>
+${(d.daily_analysis?.news_analysis?.shared_drivers||[]).length?`<h3>공통 원인 후보</h3>${d.daily_analysis.news_analysis.shared_drivers.map(g=>`<div class="notice"><b>${esc(g.driver)}</b> · ${g.company_count}개 기업 공통<div class="meta">${g.articles.map(a=>esc(a.company+": "+a.title)).join(" · ")}</div></div>`).join("")}`:""}
+<h3 style="margin-top:22px">당일 선정 기업 뉴스·공시</h3><div id="articles">${articles.map(articleHtml).join("")||'<div class="empty">당일 선정 기업의 뉴스·공시가 없습니다. 위 버튼으로 검색하거나, 당일 상승 분포를 확인하세요.</div>'}</div>`}
+function fmtPct(v){return v==null?"미확인":`${Number(v)>0?"+":""}${Number(v).toFixed(2)}%`}function fmtNum(v,d=2){return v==null?"미확인":Number(v).toFixed(d)}
+function movementDiagnostics(m){if(!m)return "";const checks=m.decision_checks||{};const yes=v=>v?"충족":"미충족";const metricRows=[
+["유효 구성 종목",`${m.valid_count??0} / ${m.member_count??0}`],
+["상승 종목",`${m.rising_count??0}개 (${m.rising_ratio==null?"미확인":(m.rising_ratio*100).toFixed(1)+"%"})`],
+["전체 평균 등락률",fmtPct(m.mean_change_pct)],
+["전체 중앙값",fmtPct(m.median_change_pct)],
+["상승 종목 평균",fmtPct(m.positive_mean_change_pct)],
+["상승률 1위",`${esc(m.top1_stock_name||"미확인")} ${fmtPct(m.top1_change_pct)}`],
+["1위 상승 비중",m.top1_positive_share==null?"미확인":(m.top1_positive_share*100).toFixed(2)+"%"],
+["상승 집중도 지니계수",fmtNum(m.positive_return_gini,4)],
+["1위 제외 후 중앙값",fmtPct(m.ex_top1_median_change_pct)]];
+return `<section class="notice" style="background:#f7f9fc;border-color:#d9e2ef"><b>판정 근거 · 상승 분포 진단</b><div class="muted" style="margin:5px 0 8px">분석 수치와 실제 판정 조건을 함께 표시합니다.</div><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:5px 14px">${metricRows.map(([k,v])=>`<div style="font-size:12px"><span class="muted">${k}</span><br><b>${v}</b></div>`).join("")}</div><hr style="border:0;border-top:1px solid #e1e7ef;margin:10px 0"><b style="font-size:12px">판정 조건 확인</b><div style="font-size:12px;line-height:1.8;margin-top:4px">상승 종목 과반 및 중앙값 양수: <b>${yes(checks.majority_rising)}</b><br>1위 상승 비중 기준(≥ ${(Number(checks.top1_share_threshold??0.6)*100).toFixed(0)}%): <b>${checks.top1_share_high?"집중 기준 충족":"집중 기준 미충족"}</b><br>지니계수 기준(≥ ${Number(checks.positive_return_gini_threshold??0.55).toFixed(2)}): <b>${checks.positive_return_gini_high?"집중 기준 충족":"집중 기준 미충족"}</b><br>1위 제외 후 중앙값 양수: <b>${yes(checks.ex_top1_median_positive)}</b><br>테마 전반 상승 조건 전체 충족: <b>${yes(checks.theme_wide_conditions_met)}</b></div><div class="meta" style="margin-top:7px">${esc(m.metric_note||"")}</div></section>`}
+function articleHtml(a){const x=a.analysis||{};const cats=(x.categories||[]).map(c=>c.category).join(" · ");const href=/^https?:\/\//i.test(a.url||"")?a.url:"#";const lanes=(x.search_scopes||[]).map(v=>v==="THEME"?"테마 직접 검색":v==="COMPANY"?"기업 개별 검색":v==="DART"?"공시 검색":v).join(" · ");const queries=(x.search_queries||[]).join(", ");return `<div class="article"><h3><a href="${esc(href)}" target="_blank" rel="noopener">${esc(a.title)}</a></h3><div class="meta">${esc(a.provider)} · ${esc(a.source_type)} · ${esc(lanes||"검색 경로 미상")} · 검색어 ${esc(queries||"-")} · 발표시각 ${esc(a.published_at||"미확인")} · 관련도 ${esc(x.relevance||a.relevance||"미평가")}</div><p>${esc(a.description||"")}</p>${cats?`<span class="tag">${esc(cats)}</span>`:""}${(x.matched_stocks||[]).map(s=>`<span class="tag">${esc(s)} 언급</span>`).join("")}${x.intelligence_event?`<div class="notice" style="margin:8px 0"><b>구조화 이벤트 후보</b> · ${esc(x.intelligence_event.event_type)} · 근거 ${esc(x.intelligence_event.evidence_audit?.verdict||"확인 필요")}<div class="meta">방향성 미평가 · 신뢰도/서프라이즈 미보정 · 예상수익률 아님</div>${(x.intelligence_event.evidence_audit?.issues||[]).map(v=>`<div class="meta">${esc(v)}</div>`).join("")}</div>`:""}${(x.related_documents||[]).length?`<div class="meta">함께 볼 자료: ${(x.related_documents||[]).map(r=>esc(r.title||"관련 자료")).join(" · ")} (BM25 문맥 검색, 인과관계 근거 아님)</div>`:""}<div class="meta">${esc(x.reason_note||"")}</div></div>`}
+async function collectNews(){const b=document.getElementById("collect");b.disabled=true;b.textContent="당일 뉴스 분석 중...";try{const r=await api("/api/collect?code="+encodeURIComponent(selected),{method:"POST"});if(!r.ok)throw new Error(r.message);await loadHealth();refreshThemes();await loadDetail();let msg=`검색 결과 ${r.fetched}건 · 신규 저장 ${r.new_saved}건 · 상태 ${r.status||"확인 필요"}`;if(r.errors?.length)msg+="\\n일부 오류: "+r.errors.join("\\n");alert(msg)}catch(e){alert(e.message)}finally{const btn=document.getElementById("collect");if(btn){btn.disabled=false;btn.textContent="당일 상승 원인 분석"}}}
+loadHealth();refreshThemes();
+</script></body></html>

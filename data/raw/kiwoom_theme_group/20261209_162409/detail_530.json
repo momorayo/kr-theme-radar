@@ -1,0 +1,73 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T16:24:29+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "530",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "530",
+    "thema_nm": "셋톱박스",
+    "stk_num": "3",
+    "flu_sig": "5",
+    "flu_rt": "-0.21",
+    "rising_stk_num": "1",
+    "fall_stk_num": "2",
+    "dt_prft_rt": "+13.59",
+    "main_stk": "가온그룹, 홈캐스트"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 3,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 3,
+  "rows": [
+    {
+      "stk_cd": "078890",
+      "stk_nm": "가온그룹",
+      "cur_prc": "+3690",
+      "flu_sig": "2",
+      "pred_pre": "+55",
+      "flu_rt": "+1.51",
+      "acc_trde_qty": "32198",
+      "sel_bid": "+3680",
+      "sel_req": "162",
+      "buy_bid": "-3605",
+      "buy_req": "24",
+      "dt_prft_rt_n": "+3.80"
+    },
+    {
+      "stk_cd": "064240",
+      "stk_nm": "홈캐스트",
+      "cur_prc": "-1938",
+      "flu_sig": "5",
+      "pred_pre": "-6",
+      "flu_rt": "-0.31",
+      "acc_trde_qty": "23930",
+      "sel_bid": "+1954",
+      "sel_req": "8",
+      "buy_bid": "-1890",
+      "buy_req": "5000",
+      "dt_prft_rt_n": "-1.72"
+    },
+    {
+      "stk_cd": "115160",
+      "stk_nm": "휴맥스",
+      "cur_prc": "-4285",
+      "flu_sig": "5",
+      "pred_pre": "-80",
+      "flu_rt": "-1.83",
+      "acc_trde_qty": "948",
+      "sel_bid": "+4385",
+      "sel_req": "200",
+      "buy_bid": "-4290",
+      "buy_req": "6",
+      "dt_prft_rt_n": "-4.03"
+    }
+  ]
+}

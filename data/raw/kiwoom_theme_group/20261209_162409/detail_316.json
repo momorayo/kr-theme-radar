@@ -1,0 +1,73 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T16:24:55+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "316",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "316",
+    "thema_nm": "라면",
+    "stk_num": "3",
+    "flu_sig": "2",
+    "flu_rt": "+1.20",
+    "rising_stk_num": "3",
+    "fall_stk_num": "0",
+    "dt_prft_rt": "+1.93",
+    "main_stk": "삼양식품, 농심"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 3,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 3,
+  "rows": [
+    {
+      "stk_cd": "003230",
+      "stk_nm": "삼양식품",
+      "cur_prc": "+1234000",
+      "flu_sig": "2",
+      "pred_pre": "+19000",
+      "flu_rt": "+1.56",
+      "acc_trde_qty": "29749",
+      "sel_bid": "+1234000",
+      "sel_req": "12",
+      "buy_bid": "+1233000",
+      "buy_req": "16",
+      "dt_prft_rt_n": "-1.67"
+    },
+    {
+      "stk_cd": "004370",
+      "stk_nm": "농심",
+      "cur_prc": "+361000",
+      "flu_sig": "2",
+      "pred_pre": "+4500",
+      "flu_rt": "+1.26",
+      "acc_trde_qty": "13676",
+      "sel_bid": "+362500",
+      "sel_req": "12",
+      "buy_bid": "+361000",
+      "buy_req": "2",
+      "dt_prft_rt_n": "+1.26"
+    },
+    {
+      "stk_cd": "007310",
+      "stk_nm": "오뚜기",
+      "cur_prc": "+308000",
+      "flu_sig": "2",
+      "pred_pre": "+2000",
+      "flu_rt": "+0.65",
+      "acc_trde_qty": "3261",
+      "sel_bid": "+310000",
+      "sel_req": "1",
+      "buy_bid": "+306500",
+      "buy_req": "10",
+      "dt_prft_rt_n": "+1.15"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-14T14:13:06+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "102",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "102",
+    "thema_nm": "태양광_부품/소재/장비",
+    "stk_num": "5",
+    "flu_sig": "2",
+    "flu_rt": "+3.18",
+    "rising_stk_num": "4",
+    "fall_stk_num": "0",
+    "dt_prft_rt": "-3.84",
+    "main_stk": "대주전자재료, 일진파워"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 5,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 5,
+  "rows": [
+    {
+      "stk_cd": "078600",
+      "stk_nm": "대주전자재료",
+      "cur_prc": "+110100",
+      "flu_sig": "2",
+      "pred_pre": "+8200",
+      "flu_rt": "+8.05",
+      "acc_trde_qty": "202939",
+      "sel_bid": "+110200",
+      "sel_req": "42",
+      "buy_bid": "+110100",
+      "buy_req": "129",
+      "dt_prft_rt_n": "+7.00"
+    },
+    {
+      "stk_cd": "094820",
+      "stk_nm": "일진파워",
+      "cur_prc": "+9810",
+      "flu_sig": "2",
+      "pred_pre": "+270",
+      "flu_rt": "+2.83",
+      "acc_trde_qty": "49165",
+      "sel_bid": "+9820",
+      "sel_req": "78",
+      "buy_bid": "+9810",
+      "buy_req": "35",
+      "dt_prft_rt_n": "-1.21"
+    },
+    {
+      "stk_cd": "036930",
+      "stk_nm": "주성엔지니어링",
+      "cur_prc": "+140500",
+      "flu_sig": "2",
+      "pred_pre": "+3400",
+      "flu_rt": "+2.48",
+      "acc_trde_qty": "570002",
+      "sel_bid": "+140600",
+      "sel_req": "467",
+      "buy_bid": "+140500",
+      "buy_req": "139",
+      "dt_prft_rt_n": "-7.32"
+    },
+    {
+      "stk_cd": "011790",
+      "stk_nm": "SKC",
+      "cur_prc": "+68200",
+      "flu_sig": "2",
+      "pred_pre": "+1400",
+      "flu_rt": "+2.10",
+      "acc_trde_qty": "77270",
+      "sel_bid": "+68200",
+      "sel_req": "26",
+      "buy_bid": "+68100",
+      "buy_req": "441",
+      "dt_prft_rt_n": "-7.46"
+    },
+    {
+      "stk_cd": "064760",
+      "stk_nm": "티씨케이",
+      "cur_prc": "+166800",
+      "flu_sig": "2",
+      "pred_pre": "+200",
+      "flu_rt": "+0.12",
+      "acc_trde_qty": "26450",
+      "sel_bid": "+166800",
+      "sel_req": "1",
+      "buy_bid": "+166700",
+      "buy_req": "26",
+      "dt_prft_rt_n": "-6.29"
+    }
+  ]
+}

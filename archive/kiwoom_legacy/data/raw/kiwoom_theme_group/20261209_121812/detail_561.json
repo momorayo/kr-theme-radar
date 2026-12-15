@@ -1,0 +1,87 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:20+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "561",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "561",
+    "thema_nm": "LCD_소재",
+    "stk_num": "4",
+    "flu_sig": "5",
+    "flu_rt": "-1.31",
+    "rising_stk_num": "1",
+    "fall_stk_num": "3",
+    "dt_prft_rt": "+18.70",
+    "main_stk": "이엔에프테크놀로지, 네패스"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 4,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 4,
+  "rows": [
+    {
+      "stk_cd": "102710",
+      "stk_nm": "이엔에프테크놀로지",
+      "cur_prc": "+47050",
+      "flu_sig": "2",
+      "pred_pre": "+200",
+      "flu_rt": "+0.43",
+      "acc_trde_qty": "28381",
+      "sel_bid": "+47100",
+      "sel_req": "95",
+      "buy_bid": "+47000",
+      "buy_req": "12",
+      "dt_prft_rt_n": "+6.45"
+    },
+    {
+      "stk_cd": "033640",
+      "stk_nm": "네패스",
+      "cur_prc": "-18080",
+      "flu_sig": "5",
+      "pred_pre": "-90",
+      "flu_rt": "-0.50",
+      "acc_trde_qty": "20681",
+      "sel_bid": "-18080",
+      "sel_req": "25",
+      "buy_bid": "-18040",
+      "buy_req": "29",
+      "dt_prft_rt_n": "+1.92"
+    },
+    {
+      "stk_cd": "036830",
+      "stk_nm": "솔브레인홀딩스",
+      "cur_prc": "-36900",
+      "flu_sig": "5",
+      "pred_pre": "-800",
+      "flu_rt": "-2.12",
+      "acc_trde_qty": "18806",
+      "sel_bid": "-36900",
+      "sel_req": "202",
+      "buy_bid": "-36750",
+      "buy_req": "7",
+      "dt_prft_rt_n": "+9.01"
+    },
+    {
+      "stk_cd": "005290",
+      "stk_nm": "동진쎄미켐",
+      "cur_prc": "-35900",
+      "flu_sig": "5",
+      "pred_pre": "-1100",
+      "flu_rt": "-2.97",
+      "acc_trde_qty": "95315",
+      "sel_bid": "-35950",
+      "sel_req": "13",
+      "buy_bid": "-35900",
+      "buy_req": "93",
+      "dt_prft_rt_n": "+0.28"
+    }
+  ]
+}

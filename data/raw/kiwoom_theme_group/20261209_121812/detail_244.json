@@ -1,0 +1,87 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:50+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "244",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "244",
+    "thema_nm": "타이어",
+    "stk_num": "4",
+    "flu_sig": "2",
+    "flu_rt": "+1.45",
+    "rising_stk_num": "3",
+    "fall_stk_num": "1",
+    "dt_prft_rt": "+5.75",
+    "main_stk": "한국타이어앤테크놀로지, 금호타이어"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 4,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 4,
+  "rows": [
+    {
+      "stk_cd": "161390",
+      "stk_nm": "한국타이어앤테크놀로지",
+      "cur_prc": "+62400",
+      "flu_sig": "2",
+      "pred_pre": "+2700",
+      "flu_rt": "+4.52",
+      "acc_trde_qty": "163654",
+      "sel_bid": "+62400",
+      "sel_req": "202",
+      "buy_bid": "+62300",
+      "buy_req": "569",
+      "dt_prft_rt_n": "+7.77"
+    },
+    {
+      "stk_cd": "073240",
+      "stk_nm": "금호타이어",
+      "cur_prc": "+5230",
+      "flu_sig": "2",
+      "pred_pre": "+140",
+      "flu_rt": "+2.75",
+      "acc_trde_qty": "376174",
+      "sel_bid": "+5240",
+      "sel_req": "2043",
+      "buy_bid": "+5230",
+      "buy_req": "2506",
+      "dt_prft_rt_n": "+3.56"
+    },
+    {
+      "stk_cd": "002350",
+      "stk_nm": "넥센타이어",
+      "cur_prc": "5370",
+      "flu_sig": "3",
+      "pred_pre": "0",
+      "flu_rt": "0.00",
+      "acc_trde_qty": "95983",
+      "sel_bid": "+5390",
+      "sel_req": "430",
+      "buy_bid": "5370",
+      "buy_req": "320",
+      "dt_prft_rt_n": "+0.37"
+    },
+    {
+      "stk_cd": "007340",
+      "stk_nm": "DN오토모티브",
+      "cur_prc": "-43400",
+      "flu_sig": "5",
+      "pred_pre": "-700",
+      "flu_rt": "-1.59",
+      "acc_trde_qty": "34444",
+      "sel_bid": "-43400",
+      "sel_req": "150",
+      "buy_bid": "-43350",
+      "buy_req": "108",
+      "dt_prft_rt_n": "-0.57"
+    }
+  ]
+}

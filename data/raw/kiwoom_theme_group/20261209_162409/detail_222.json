@@ -1,0 +1,87 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T16:24:14+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "222",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "222",
+    "thema_nm": "조선_해양플랜트",
+    "stk_num": "4",
+    "flu_sig": "5",
+    "flu_rt": "-0.56",
+    "rising_stk_num": "1",
+    "fall_stk_num": "3",
+    "dt_prft_rt": "+20.80",
+    "main_stk": "한화오션, 한화엔진"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 4,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 4,
+  "rows": [
+    {
+      "stk_cd": "042660",
+      "stk_nm": "한화오션",
+      "cur_prc": "+51300",
+      "flu_sig": "2",
+      "pred_pre": "+800",
+      "flu_rt": "+1.58",
+      "acc_trde_qty": "842248",
+      "sel_bid": "+51500",
+      "sel_req": "1117",
+      "buy_bid": "+51300",
+      "buy_req": "1095",
+      "dt_prft_rt_n": "+3.85"
+    },
+    {
+      "stk_cd": "082740",
+      "stk_nm": "한화엔진",
+      "cur_prc": "-27200",
+      "flu_sig": "5",
+      "pred_pre": "-100",
+      "flu_rt": "-0.37",
+      "acc_trde_qty": "329612",
+      "sel_bid": "-27250",
+      "sel_req": "1",
+      "buy_bid": "-27200",
+      "buy_req": "222",
+      "dt_prft_rt_n": "+2.64"
+    },
+    {
+      "stk_cd": "010140",
+      "stk_nm": "삼성중공업",
+      "cur_prc": "-15790",
+      "flu_sig": "5",
+      "pred_pre": "-180",
+      "flu_rt": "-1.13",
+      "acc_trde_qty": "1713401",
+      "sel_bid": "-15790",
+      "sel_req": "1157",
+      "buy_bid": "-15780",
+      "buy_req": "78",
+      "dt_prft_rt_n": "+2.40"
+    },
+    {
+      "stk_cd": "009540",
+      "stk_nm": "HD한국조선해양",
+      "cur_prc": "-254000",
+      "flu_sig": "5",
+      "pred_pre": "-6000",
+      "flu_rt": "-2.31",
+      "acc_trde_qty": "112458",
+      "sel_bid": "-254500",
+      "sel_req": "12",
+      "buy_bid": "-254000",
+      "buy_req": "15",
+      "dt_prft_rt_n": "+0.59"
+    }
+  ]
+}

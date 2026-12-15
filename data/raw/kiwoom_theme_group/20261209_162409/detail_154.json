@@ -1,0 +1,59 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T16:24:31+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "154",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "154",
+    "thema_nm": "엔지니어링 플라스틱",
+    "stk_num": "2",
+    "flu_sig": "2",
+    "flu_rt": "+4.17",
+    "rising_stk_num": "2",
+    "fall_stk_num": "0",
+    "dt_prft_rt": "+12.97",
+    "main_stk": "HDC현대EP, BGF에코머티리얼즈"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 2,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 2,
+  "rows": [
+    {
+      "stk_cd": "089470",
+      "stk_nm": "HDC현대EP",
+      "cur_prc": "+3445",
+      "flu_sig": "2",
+      "pred_pre": "+160",
+      "flu_rt": "+4.87",
+      "acc_trde_qty": "44017",
+      "sel_bid": "+3415",
+      "sel_req": "86",
+      "buy_bid": "+3305",
+      "buy_req": "112",
+      "dt_prft_rt_n": "+7.32"
+    },
+    {
+      "stk_cd": "126600",
+      "stk_nm": "BGF에코머티리얼즈",
+      "cur_prc": "+2830",
+      "flu_sig": "2",
+      "pred_pre": "+95",
+      "flu_rt": "+3.47",
+      "acc_trde_qty": "62308",
+      "sel_bid": "+2830",
+      "sel_req": "51",
+      "buy_bid": "+2825",
+      "buy_req": "30",
+      "dt_prft_rt_n": "+4.24"
+    }
+  ]
+}

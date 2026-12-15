@@ -1,0 +1,73 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:57+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "512",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "512",
+    "thema_nm": "휴대폰_터치스크린",
+    "stk_num": "3",
+    "flu_sig": "2",
+    "flu_rt": "+0.20",
+    "rising_stk_num": "1",
+    "fall_stk_num": "1",
+    "dt_prft_rt": "+1.85",
+    "main_stk": "토비스, 일진디스플"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 3,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 3,
+  "rows": [
+    {
+      "stk_cd": "051360",
+      "stk_nm": "토비스",
+      "cur_prc": "+10330",
+      "flu_sig": "2",
+      "pred_pre": "+140",
+      "flu_rt": "+1.37",
+      "acc_trde_qty": "2733",
+      "sel_bid": "+10340",
+      "sel_req": "16",
+      "buy_bid": "+10310",
+      "buy_req": "105",
+      "dt_prft_rt_n": "+0.29"
+    },
+    {
+      "stk_cd": "020760",
+      "stk_nm": "일진디스플",
+      "cur_prc": "902",
+      "flu_sig": "3",
+      "pred_pre": "0",
+      "flu_rt": "0.00",
+      "acc_trde_qty": "0",
+      "sel_bid": "0",
+      "sel_req": "0",
+      "buy_bid": "0",
+      "buy_req": "0",
+      "dt_prft_rt_n": "0.00"
+    },
+    {
+      "stk_cd": "025320",
+      "stk_nm": "시노펙스",
+      "cur_prc": "-3430",
+      "flu_sig": "5",
+      "pred_pre": "-20",
+      "flu_rt": "-0.58",
+      "acc_trde_qty": "229910",
+      "sel_bid": "-3430",
+      "sel_req": "92",
+      "buy_bid": "-3420",
+      "buy_req": "544",
+      "dt_prft_rt_n": "+2.54"
+    }
+  ]
+}

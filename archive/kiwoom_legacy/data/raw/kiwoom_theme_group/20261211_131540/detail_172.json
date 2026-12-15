@@ -1,0 +1,59 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-11T13:16:15+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "172",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "172",
+    "thema_nm": "합금철",
+    "stk_num": "2",
+    "flu_sig": "5",
+    "flu_rt": "-0.59",
+    "rising_stk_num": "0",
+    "fall_stk_num": "2",
+    "dt_prft_rt": "+1.55",
+    "main_stk": "동일산업, 태경산업"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 2,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 2,
+  "rows": [
+    {
+      "stk_cd": "004890",
+      "stk_nm": "동일산업",
+      "cur_prc": "-34650",
+      "flu_sig": "5",
+      "pred_pre": "-100",
+      "flu_rt": "-0.29",
+      "acc_trde_qty": "17",
+      "sel_bid": "-34600",
+      "sel_req": "8",
+      "buy_bid": "-34450",
+      "buy_req": "9",
+      "dt_prft_rt_n": "-0.43"
+    },
+    {
+      "stk_cd": "015890",
+      "stk_nm": "태경산업",
+      "cur_prc": "-4490",
+      "flu_sig": "5",
+      "pred_pre": "-40",
+      "flu_rt": "-0.88",
+      "acc_trde_qty": "19928",
+      "sel_bid": "-4490",
+      "sel_req": "120",
+      "buy_bid": "-4485",
+      "buy_req": "67",
+      "dt_prft_rt_n": "-1.43"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-11T13:16:19+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "510",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "510",
+    "thema_nm": "휴대폰_수동부품",
+    "stk_num": "9",
+    "flu_sig": "5",
+    "flu_rt": "-2.92",
+    "rising_stk_num": "2",
+    "fall_stk_num": "6",
+    "dt_prft_rt": "+0.19",
+    "main_stk": "파트론, 로젠"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 9,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 9,
+  "rows": [
+    {
+      "stk_cd": "091700",
+      "stk_nm": "파트론",
+      "cur_prc": "+3795",
+      "flu_sig": "2",
+      "pred_pre": "+45",
+      "flu_rt": "+1.20",
+      "acc_trde_qty": "525176",
+      "sel_bid": "+3795",
+      "sel_req": "1249",
+      "buy_bid": "+3790",
+      "buy_req": "2",
+      "dt_prft_rt_n": "+1.88"
+    },
+    {
+      "stk_cd": "033290",
+      "stk_nm": "로젠",
+      "cur_prc": "+1527",
+      "flu_sig": "2",
+      "pred_pre": "+7",
+      "flu_rt": "+0.46",
+      "acc_trde_qty": "8531",
+      "sel_bid": "+1527",
+      "sel_req": "262",
+      "buy_bid": "-1515",
+      "buy_req": "66",
+      "dt_prft_rt_n": "-0.20"
+    },
+    {
+      "stk_cd": "012340",
+      "stk_nm": "뉴인텍",
+      "cur_prc": "544",
+      "flu_sig": "3",
+      "pred_pre": "0",
+      "flu_rt": "0.00",
+      "acc_trde_qty": "0",
+      "sel_bid": "0",
+      "sel_req": "0",
+      "buy_bid": "0",
+      "buy_req": "0",
+      "dt_prft_rt_n": "0.00"
+    },
+    {
+      "stk_cd": "005680",
+      "stk_nm": "삼영전자",
+      "cur_prc": "-12500",
+      "flu_sig": "5",
+      "pred_pre": "-130",
+      "flu_rt": "-1.03",
+      "acc_trde_qty": "10147",
+      "sel_bid": "-12510",
+      "sel_req": "2",
+      "buy_bid": "-12500",
+      "buy_req": "60",
+      "dt_prft_rt_n": "-1.19"
+    },
+    {
+      "stk_cd": "014910",
+      "stk_nm": "성문전자",
+      "cur_prc": "-1341",
+      "flu_sig": "5",
+      "pred_pre": "-29",
+      "flu_rt": "-2.12",
+      "acc_trde_qty": "47851",
+      "sel_bid": "-1345",
+      "sel_req": "32",
+      "buy_bid": "-1340",
+      "buy_req": "1312",
+      "dt_prft_rt_n": "-2.05"
+    },
+    {
+      "stk_cd": "009470",
+      "stk_nm": "삼화전기",
+      "cur_prc": "-26550",
+      "flu_sig": "5",
+      "pred_pre": "-700",
+      "flu_rt": "-2.57",
+      "acc_trde_qty": "16000",
+      "sel_bid": "-26500",
+      "sel_req": "63",
+      "buy_bid": "-26400",
+      "buy_req": "16",
+      "dt_prft_rt_n": "-2.57"
+    },
+    {
+      "stk_cd": "043260",
+      "stk_nm": "성호전자",
+      "cur_prc": "-19120",
+      "flu_sig": "5",
+      "pred_pre": "-1280",
+      "flu_rt": "-6.27",
+      "acc_trde_qty": "842628",
+      "sel_bid": "-19120",
+      "sel_req": "1453",
+      "buy_bid": "-19110",
+      "buy_req": "1238",
+      "dt_prft_rt_n": "-3.43"
+    },
+    {
+      "stk_cd": "001820",
+      "stk_nm": "삼화콘덴서",
+      "cur_prc": "-91100",
+      "flu_sig": "5",
+      "pred_pre": "-7500",
+      "flu_rt": "-7.61",
+      "acc_trde_qty": "130311",
+      "sel_bid": "-91100",
+      "sel_req": "65",
+      "buy_bid": "-90900",
+      "buy_req": "499",
+      "dt_prft_rt_n": "-6.95"
+    },
+    {
+      "stk_cd": "052710",
+      "stk_nm": "아모텍",
+      "cur_prc": "-11920",
+      "flu_sig": "5",
+      "pred_pre": "-1080",
+      "flu_rt": "-8.31",
+      "acc_trde_qty": "244496",
+      "sel_bid": "-11940",
+      "sel_req": "39",
+      "buy_bid": "-11930",
+      "buy_req": "5",
+      "dt_prft_rt_n": "-4.87"
+    }
+  ]
+}
