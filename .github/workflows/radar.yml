@@ -13,10 +13,6 @@ on:
           - "T10,T30"
           - "T10,T30,T50"
           - "T50"
-  schedule:
-    # 평일 KST 09:05~15:05, 30분 간격 (UTC 00:05~06:05)
-    - cron: "5,35 0-5 * * 1-5"
-    - cron: "5 6 * * 1-5"
 
 concurrency:
   group: kr-theme-radar-production
@@ -29,7 +25,7 @@ permissions:
 
 jobs:
   analyze:
-    runs-on: [self-hosted, Windows, X64]
+    runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
       - name: Checkout
@@ -37,82 +33,40 @@ jobs:
         with:
           fetch-depth: 0
 
-      # Use the existing Python 3.12 installation on the Windows PC.
-      # Use Windows PowerShell 5.1, which is included with Windows.
-      - name: Create Python environment
-        shell: powershell
-        run: |
-          $basePython = "C:\Users\pitz\AppData\Local\Programs\Python\Python312\python.exe"
-          if (-not (Test-Path $basePython)) {
-            throw "Python 3.12 not found: $basePython"
-          }
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
 
-          & $basePython --version
-          if ($LASTEXITCODE -ne 0) {
-            throw "Python version check failed."
-          }
-
-          & $basePython -m venv .venv
-          if ($LASTEXITCODE -ne 0) {
-            throw "Failed to create virtual environment."
-          }
-
-          $python = Join-Path $PWD ".venv\Scripts\python.exe"
-          & $python -m pip install --upgrade pip requests
-          if ($LASTEXITCODE -ne 0) {
-            throw "Failed to install Python dependencies."
-          }
+      - name: Install dependencies
+        run: python -m pip install --upgrade pip requests
 
       - name: Run Toss radar
-        shell: powershell
         env:
           TOSS_CLIENT_ID: ${{ secrets.TOSS_CLIENT_ID }}
           TOSS_CLIENT_SECRET: ${{ secrets.TOSS_CLIENT_SECRET }}
           TOSS_RATE_MIN_INTERVAL_SECONDS: "0.25"
-          RADAR_EVENT_NAME: ${{ github.event_name }}
-          RADAR_SCOPES: ${{ inputs.scopes }}
         run: |
-          if ($env:RADAR_EVENT_NAME -eq "workflow_dispatch" -and $env:RADAR_SCOPES) {
-            $scopes = $env:RADAR_SCOPES
-          }
-          else {
-            $scopes = "T10,T30,T50"
-          }
-
-          $python = Join-Path $PWD ".venv\Scripts\python.exe"
-          Write-Host "[GITHUB-RADAR] START $scopes"
-          & $python scripts/run_github_radar.py "$scopes"
-          if ($LASTEXITCODE -ne 0) {
-            throw "KR Theme Radar failed with exit code $LASTEXITCODE"
-          }
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            SCOPES="${{ inputs.scopes }}"
+          else
+            SCOPES="T10,T30,T50"
+          fi
+          python scripts/run_github_radar.py "$SCOPES"
 
       - name: Commit latest data and sector cache
-        shell: powershell
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
           git add docs data/processed/theme_performance data/processed/toss_quotes data/raw/toss/p2_sector_rankings
-          if (Test-Path "data/cache/toss_sector_stocks") {
-            git add -f data/cache/toss_sector_stocks
-          }
-
-          git diff --cached --quiet
-          $diffExit = $LASTEXITCODE
-
-          if ($diffExit -eq 1) {
+          git add -f data/cache/toss_sector_stocks
+          if ! git diff --cached --quiet; then
             git commit -m "chore: update Toss theme radar data"
-            if ($LASTEXITCODE -ne 0) { throw "Git commit failed." }
-
             git push
-            if ($LASTEXITCODE -ne 0) { throw "Git push failed." }
-          }
-          elseif ($diffExit -eq 0) {
-            Write-Host "No data changes to commit."
-          }
-          else {
-            throw "git diff failed with exit code $diffExit"
-          }
+          else
+            echo "No data changes to commit."
+          fi
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
