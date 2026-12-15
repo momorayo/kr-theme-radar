@@ -29,7 +29,7 @@ permissions:
 
 jobs:
   analyze:
-    runs-on: [self-hosted, windows, x64]
+    runs-on: [self-hosted, Windows, X64]
     timeout-minutes: 20
     steps:
       - name: Checkout
@@ -37,15 +37,27 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-          cache: "pip"
-
-      - name: Install dependencies
+      # Use the existing Python 3.12 installation on the Windows PC.
+      # A venv keeps project dependencies inside the runner workspace.
+      - name: Create Python environment
         shell: pwsh
-        run: python -m pip install --upgrade pip requests
+        run: |
+          $basePython = "C:\Users\pitz\AppData\Local\Programs\Python\Python312\python.exe"
+          if (-not (Test-Path $basePython)) {
+            throw "Python 3.12 not found: $basePython"
+          }
+
+          & $basePython --version
+          & $basePython -m venv .venv
+          if ($LASTEXITCODE -ne 0) {
+            throw "Failed to create virtual environment."
+          }
+
+          $python = Join-Path $PWD ".venv\Scripts\python.exe"
+          & $python -m pip install --upgrade pip requests
+          if ($LASTEXITCODE -ne 0) {
+            throw "Failed to install Python dependencies."
+          }
 
       - name: Run Toss radar
         shell: pwsh
@@ -53,18 +65,19 @@ jobs:
           TOSS_CLIENT_ID: ${{ secrets.TOSS_CLIENT_ID }}
           TOSS_CLIENT_SECRET: ${{ secrets.TOSS_CLIENT_SECRET }}
           TOSS_RATE_MIN_INTERVAL_SECONDS: "0.25"
-          RADAR_SCOPES: ${{ inputs.scopes }}
           RADAR_EVENT_NAME: ${{ github.event_name }}
+          RADAR_SCOPES: ${{ inputs.scopes }}
         run: |
-          if ($env:RADAR_EVENT_NAME -eq "workflow_dispatch") {
+          if ($env:RADAR_EVENT_NAME -eq "workflow_dispatch" -and $env:RADAR_SCOPES) {
             $scopes = $env:RADAR_SCOPES
           }
           else {
             $scopes = "T10,T30,T50"
           }
 
+          $python = Join-Path $PWD ".venv\Scripts\python.exe"
           Write-Host "[GITHUB-RADAR] START $scopes"
-          python scripts/run_github_radar.py "$scopes"
+          & $python scripts/run_github_radar.py "$scopes"
           if ($LASTEXITCODE -ne 0) {
             throw "KR Theme Radar failed with exit code $LASTEXITCODE"
           }
@@ -81,24 +94,20 @@ jobs:
           }
 
           git diff --cached --quiet
-          $diffExitCode = $LASTEXITCODE
+          $diffExit = $LASTEXITCODE
 
-          if ($diffExitCode -eq 1) {
+          if ($diffExit -eq 1) {
             git commit -m "chore: update Toss theme radar data"
-            if ($LASTEXITCODE -ne 0) {
-              throw "Git commit failed."
-            }
+            if ($LASTEXITCODE -ne 0) { throw "Git commit failed." }
 
             git push
-            if ($LASTEXITCODE -ne 0) {
-              throw "Git push failed."
-            }
+            if ($LASTEXITCODE -ne 0) { throw "Git push failed." }
           }
-          elseif ($diffExitCode -eq 0) {
+          elseif ($diffExit -eq 0) {
             Write-Host "No data changes to commit."
           }
           else {
-            throw "git diff failed with exit code $diffExitCode"
+            throw "git diff failed with exit code $diffExit"
           }
 
       - name: Configure GitHub Pages
