@@ -38,9 +38,9 @@ jobs:
           fetch-depth: 0
 
       # Use the existing Python 3.12 installation on the Windows PC.
-      # A venv keeps project dependencies inside the runner workspace.
+      # Use Windows PowerShell 5.1, which is included with Windows.
       - name: Create Python environment
-        shell: pwsh
+        shell: powershell
         run: |
           $basePython = "C:\Users\pitz\AppData\Local\Programs\Python\Python312\python.exe"
           if (-not (Test-Path $basePython)) {
@@ -48,6 +48,10 @@ jobs:
           }
 
           & $basePython --version
+          if ($LASTEXITCODE -ne 0) {
+            throw "Python version check failed."
+          }
+
           & $basePython -m venv .venv
           if ($LASTEXITCODE -ne 0) {
             throw "Failed to create virtual environment."
@@ -60,7 +64,7 @@ jobs:
           }
 
       - name: Run Toss radar
-        shell: pwsh
+        shell: powershell
         env:
           TOSS_CLIENT_ID: ${{ secrets.TOSS_CLIENT_ID }}
           TOSS_CLIENT_SECRET: ${{ secrets.TOSS_CLIENT_SECRET }}
@@ -83,7 +87,7 @@ jobs:
           }
 
       - name: Commit latest data and sector cache
-        shell: pwsh
+        shell: powershell
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
