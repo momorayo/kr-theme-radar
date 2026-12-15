@@ -29,7 +29,7 @@ permissions:
 
 jobs:
   analyze:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, windows, x64]
     timeout-minutes: 20
     steps:
       - name: Checkout
@@ -44,33 +44,62 @@ jobs:
           cache: "pip"
 
       - name: Install dependencies
+        shell: pwsh
         run: python -m pip install --upgrade pip requests
 
       - name: Run Toss radar
+        shell: pwsh
         env:
           TOSS_CLIENT_ID: ${{ secrets.TOSS_CLIENT_ID }}
           TOSS_CLIENT_SECRET: ${{ secrets.TOSS_CLIENT_SECRET }}
           TOSS_RATE_MIN_INTERVAL_SECONDS: "0.25"
+          RADAR_SCOPES: ${{ inputs.scopes }}
+          RADAR_EVENT_NAME: ${{ github.event_name }}
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            SCOPES="${{ inputs.scopes }}"
-          else
-            SCOPES="T10,T30,T50"
-          fi
-          python scripts/run_github_radar.py "$SCOPES"
+          if ($env:RADAR_EVENT_NAME -eq "workflow_dispatch") {
+            $scopes = $env:RADAR_SCOPES
+          }
+          else {
+            $scopes = "T10,T30,T50"
+          }
+
+          Write-Host "[GITHUB-RADAR] START $scopes"
+          python scripts/run_github_radar.py "$scopes"
+          if ($LASTEXITCODE -ne 0) {
+            throw "KR Theme Radar failed with exit code $LASTEXITCODE"
+          }
 
       - name: Commit latest data and sector cache
+        shell: pwsh
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           git add docs data/processed/theme_performance data/processed/toss_quotes data/raw/toss/p2_sector_rankings
-          git add -f data/cache/toss_sector_stocks
-          if ! git diff --cached --quiet; then
+          if (Test-Path "data/cache/toss_sector_stocks") {
+            git add -f data/cache/toss_sector_stocks
+          }
+
+          git diff --cached --quiet
+          $diffExitCode = $LASTEXITCODE
+
+          if ($diffExitCode -eq 1) {
             git commit -m "chore: update Toss theme radar data"
+            if ($LASTEXITCODE -ne 0) {
+              throw "Git commit failed."
+            }
+
             git push
-          else
-            echo "No data changes to commit."
-          fi
+            if ($LASTEXITCODE -ne 0) {
+              throw "Git push failed."
+            }
+          }
+          elseif ($diffExitCode -eq 0) {
+            Write-Host "No data changes to commit."
+          }
+          else {
+            throw "git diff failed with exit code $diffExitCode"
+          }
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
