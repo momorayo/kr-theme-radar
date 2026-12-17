@@ -18,3 +18,13 @@ data/cache/
 # Local Kiwoom WebSocket benchmark outputs
 data/processed/websocket_test/
 data/processed/provider_benchmarks/
+
+# All local databases and cache
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+**/cache/
+**/runtime/
+
