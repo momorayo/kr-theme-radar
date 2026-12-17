@@ -107,11 +107,22 @@ class P2MemberReturnTests(unittest.TestCase):
         self.assertEqual(result["000001"]["change_pct"], 10.0)
         self.assertEqual(result["000001"]["previous_close"], 100.0)
         self.assertIsNone(result["000002"]["change_pct"])
-        self.assertEqual(result["000002"]["status"], "missing_quote_or_timestamp")
+        self.assertEqual(result["000002"]["status"], "missing_current_price")
         self.assertEqual(client.calls, 0)
         self.assertEqual(metrics["cache_hit_symbol_count"], 1)
         self.assertEqual(metrics["candle_lookup_symbol_count"], 0)
         self.assertEqual(metrics["return_calculation_seconds"] >= 0, True)
+
+    def test_missing_current_price_and_missing_timestamp_have_distinct_statuses(self):
+        quotes = {
+            "000001": {"price": None, "timestamp": "2026-12-17T10:00:00+09:00"},
+            "000002": {"price": "100", "timestamp": None},
+        }
+        result = member_return_collector.collect_member_returns(quotes, client=object())
+        self.assertEqual(result["000001"]["status"], "missing_current_price")
+        self.assertEqual(result["000002"]["status"], "missing_timestamp")
+        self.assertIsNone(result["000001"]["change_pct"])
+        self.assertIsNone(result["000002"]["change_pct"])
 
     def test_daily_cache_rejects_mismatched_symbol_date_or_nonprior_session(self):
         with tempfile.TemporaryDirectory() as temp:
