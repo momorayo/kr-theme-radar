@@ -19,6 +19,25 @@ P2_SECTOR_CACHE = ROOT / "data" / "cache" / "toss_sector_stocks"
 DAILY_RETURN_CACHE = ROOT / "data" / "cache" / "toss_daily_returns"
 DAILY_CACHE_NAME = re.compile(r"^[A-Za-z0-9_-]+_\d{4}-\d{2}-\d{2}\.(?:json|tmp)$")
 
+PREVIOUS_CLOSE_HISTORY = ROOT / "data" / "cache" / "previous_close_history.json"
+
+
+def load_previous_close_history() -> dict[str, Any] | None:
+    try:
+        payload = json.loads(PREVIOUS_CLOSE_HISTORY.read_text(encoding="utf-8"))
+        return payload if isinstance(payload, dict) else None
+    except (OSError, json.JSONDecodeError):
+        return None
+
+
+def save_previous_close_history(payload: dict[str, Any]) -> dict[str, Any]:
+    PREVIOUS_CLOSE_HISTORY.parent.mkdir(parents=True, exist_ok=True)
+    tmp = PREVIOUS_CLOSE_HISTORY.with_suffix(".tmp")
+    tmp.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    tmp.replace(PREVIOUS_CLOSE_HISTORY)
+    return payload
+
+
 
 def _load_p1_collect() -> Callable:
     """Load the existing P1 collector by path without changing P1 modules."""
