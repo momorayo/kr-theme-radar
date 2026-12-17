@@ -33,8 +33,59 @@ ADMIN_STATE = {
 
 
 
+def _classify_member_structure(returns: dict) -> dict:
+    """Mirror P3 v0.6.x breadth/concentration rules for the P2 theme badge."""
+    values = [
+        {"code": str(code), "change_pct": float(item["change_pct"])}
+        for code, item in returns.items()
+        if item.get("change_pct") is not None
+    ]
+    if not values:
+        return {"member_classification": "DATA_UNAVAILABLE", "member_classification_badge": "미판정",
+                "member_classification_label": "판정 불가", "member_median_return": None}
+    ordered = sorted(values, key=lambda row: row["change_pct"], reverse=True)
+    changes = sorted(row["change_pct"] for row in values)
+    rising = [row for row in values if row["change_pct"] > 0]
+    n = len(changes)
+    median_value = changes[n // 2] if n % 2 else (changes[n // 2 - 1] + changes[n // 2]) / 2
+    without_top = sorted(row["change_pct"] for row in ordered[1:])
+    if without_top:
+        m = len(without_top)
+        ex_top_median = without_top[m // 2] if m % 2 else (without_top[m // 2 - 1] + without_top[m // 2]) / 2
+    else:
+        ex_top_median = None
+    positive = sorted(row["change_pct"] for row in rising)
+    positive_sum = sum(positive)
+    top1_share = ordered[0]["change_pct"] / positive_sum if positive_sum > 0 else None
+    gini = None
+    if positive_sum > 0:
+        count = len(positive)
+        weighted = sum((i + 1) * value for i, value in enumerate(positive))
+        gini = max(0.0, min(1.0, 2.0 * weighted / (count * positive_sum) - (count + 1) / count))
+    concentration_high = (top1_share is not None and top1_share >= 0.60) or (gini is not None and gini >= 0.55)
+    breadth_ok = len(rising) > n / 2 and median_value > 0
+    if not rising:
+        classification, badge, label = "NO_BROAD_RISE", "상승 없음", "상승 종목 없음"
+    elif concentration_high and len(rising) > 1:
+        classification, badge, label = "SINGLE_STOCK_LED", "단일", "단일 종목 주도"
+    elif len(rising) == 1:
+        classification, badge, label = "INDIVIDUAL_STOCK_LED", "개별", "개별 종목 상승"
+    elif breadth_ok and ex_top_median is not None and ex_top_median > 0:
+        classification, badge, label = "THEME_WIDE", "테마", "테마 전반 상승"
+    elif breadth_ok:
+        classification, badge, label = "MIXED", "혼합", "혼합형 상승"
+    else:
+        classification, badge, label = "INDIVIDUAL_STOCK_LED", "개별", "개별 종목 상승"
+    return {
+        "member_classification": classification,
+        "member_classification_badge": badge,
+        "member_classification_label": label,
+        "member_median_return": round(median_value, 4),
+    }
+
+
 def summarize_member_returns(returns: dict, requested_count: int) -> dict:
-    """Aggregate only successfully calculated constituent daily returns."""
+    """Aggregate successfully calculated returns and classify their breadth like P3."""
     values = [
         float(item["change_pct"])
         for item in returns.values()
@@ -44,7 +95,7 @@ def summarize_member_returns(returns: dict, requested_count: int) -> dict:
     down_count = sum(1 for value in values if value < 0)
     flat_count = sum(1 for value in values if value == 0)
     success_count = len(values)
-    return {
+    summary = {
         "member_mean_return": round(sum(values) / success_count, 4) if success_count else None,
         "up_ratio": round(up_count / success_count * 100, 4) if success_count else None,
         "return_success_count": success_count,
@@ -53,6 +104,8 @@ def summarize_member_returns(returns: dict, requested_count: int) -> dict:
         "flat_count": flat_count,
         "return_missing_count": max(0, requested_count - success_count),
     }
+    summary.update(_classify_member_structure(returns))
+    return summary
 
 def run_analysis(scope: str) -> dict:
     scripts_dir = str(Path(__file__).resolve().parent)
