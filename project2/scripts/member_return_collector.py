@@ -248,10 +248,18 @@ def collect_member_returns(
     for symbol, quote in quotes.items():
         current = _number(quote.get("price"))
         quote_date = _as_date(quote.get("timestamp"))
-        if current is None or quote_date is None:
+        if current is None:
             output[symbol] = {
                 "change_pct": None,
-                "status": "missing_quote_or_timestamp",
+                "status": "missing_current_price",
+                "previous_close": None,
+                "previous_session": None,
+            }
+            continue
+        if quote_date is None:
+            output[symbol] = {
+                "change_pct": None,
+                "status": "missing_timestamp",
                 "previous_close": None,
                 "previous_session": None,
             }
