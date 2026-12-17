@@ -30,6 +30,20 @@ ADMIN_STATE = {
     "success": 0, "failed": 0, "message": "관리 작업 대기 중", "error": None, "result": None,
 }
 
+def _load_previous_close_history():
+    try:
+        scripts_dir = str(Path(__file__).resolve().parent)
+        if scripts_dir not in sys.path:
+            sys.path.insert(0, scripts_dir)
+        from admin_manager import load_previous_close_history
+        return load_previous_close_history()
+    except Exception as exc:
+        print(f"[P2-ADMIN] previous-close history load failed: {exc}", flush=True)
+        return None
+
+
+ADMIN_STATE["previous_close_history"] = _load_previous_close_history()
+
 
 
 
@@ -378,6 +392,7 @@ class Handler(SimpleHTTPRequestHandler):
                         ADMIN_STATE.update(update)
 
             def admin_worker():
+                admin_started = time.perf_counter()
                 try:
                     scripts_dir = str(Path(__file__).resolve().parent)
                     if scripts_dir not in sys.path:
@@ -387,6 +402,18 @@ class Handler(SimpleHTTPRequestHandler):
                         result = admin_manager.refresh_theme_master(admin_progress)
                     else:
                         result = admin_manager.prefetch_previous_closes(admin_progress)
+                        history = {
+                            "status": "success",
+                            "completed_at": time.strftime("%Y-%m-%dT%H:%M:%S%z", time.localtime()),
+                            "universe_symbol_count": result.get("universe_symbol_count", 0),
+                            "success_count": result.get("success_count", 0),
+                            "failed_count": result.get("failed_count", 0),
+                            "total_seconds": result.get("total_seconds", 0),
+                        }
+                        admin_manager.save_previous_close_history(history)
+                        result["completed_at"] = history["completed_at"]
+                        with LOCK:
+                            ADMIN_STATE["previous_close_history"] = history
                     with LOCK:
                         ADMIN_STATE.update({
                             "running": False, "stage": "complete", "result": result,
@@ -394,6 +421,22 @@ class Handler(SimpleHTTPRequestHandler):
                             "message": "테마 마스터 갱신 완료" if kind == "theme_refresh" else "전일 종가 사전 수집 완료",
                         })
                 except Exception as exc:
+                    if kind == "previous_closes":
+                        history = {
+                            "status": "failed",
+                            "completed_at": time.strftime("%Y-%m-%dT%H:%M:%S%z", time.localtime()),
+                            "universe_symbol_count": int(ADMIN_STATE.get("total") or 0),
+                            "success_count": int(ADMIN_STATE.get("success") or 0),
+                            "failed_count": int(ADMIN_STATE.get("failed") or 0),
+                            "total_seconds": round(time.perf_counter() - admin_started, 4),
+                            "error": str(exc),
+                        }
+                        try:
+                            admin_manager.save_previous_close_history(history)
+                            with LOCK:
+                                ADMIN_STATE["previous_close_history"] = history
+                        except Exception as persist_exc:
+                            print(f"[P2-ADMIN] history save failed: {persist_exc}", flush=True)
                     with LOCK:
                         ADMIN_STATE.update({
                             "running": False, "stage": "failed", "error": str(exc),
