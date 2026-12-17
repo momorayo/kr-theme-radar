@@ -8,6 +8,7 @@ from typing import Any
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "project1" / "scripts"))
 from toss_client import TossClient
+from quote_freshness import quote_timestamp_diagnostic, summarize_quote_freshness
 
 
 def _records(payload: Any) -> list[dict[str, Any]]:
@@ -113,7 +114,11 @@ def collect_quotes(
     if progress_callback and codes:
         progress_callback(len(codes), len(codes), len(quotes), len(errors))
 
-    collected = datetime.now().astimezone().isoformat(timespec="seconds")
+    collected_dt = datetime.now().astimezone()
+    collected = collected_dt.isoformat(timespec="seconds")
+    for quote in quotes.values():
+        quote.update(quote_timestamp_diagnostic(quote.get("timestamp"), collected_dt))
+    freshness = summarize_quote_freshness(quotes)
     csv_file = None
     request_attempt_count = 0
     retry_count = 0
@@ -124,7 +129,7 @@ def collect_quotes(
         out = ROOT / "data" / "processed" / "toss_quotes"
         out.mkdir(parents=True, exist_ok=True)
         run_id = datetime.now().strftime("%Y%m%d_%H%M%S")
-        fields = ["stk_cd", "stk_nm", "cur_prc", "change_pct", "timestamp", "currency", "status", "collected_at"]
+        fields = ["stk_cd", "stk_nm", "cur_prc", "change_pct", "timestamp", "timestamp_status", "timestamp_age_seconds", "currency", "status", "collected_at"]
         csv_path = out / f"stock_quotes_{run_id}.csv"
         with csv_path.open("w", newline="", encoding="utf-8-sig") as fp:
             writer = csv.DictWriter(fp, fieldnames=fields)
@@ -135,7 +140,7 @@ def collect_quotes(
             "run_id": run_id, "collected_at": collected, "provider": "Toss Invest",
             "endpoint": "GET /api/v1/prices", "requested_count": len(codes),
             "request_count": request_count, "success_count": len(quotes),
-            "failure_count": len(errors), "errors": errors,
+            "failure_count": len(errors), "errors": errors, "quote_freshness": freshness,
         }
         (out / f"stock_quotes_{run_id}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
         csv_file = str(csv_path.relative_to(ROOT))
@@ -147,7 +152,7 @@ def collect_quotes(
         flush=True,
     )
     return {
-        "quotes": quotes, "collected_at": collected,
+        "quotes": quotes, "collected_at": collected, "quote_freshness": freshness,
         "success_count": len(quotes), "failure_count": len(errors),
         "errors": errors, "request_count": request_count,
         "request_attempt_count": request_attempt_count, "retry_count": retry_count,
