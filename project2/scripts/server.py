@@ -120,6 +120,7 @@ def _background_member_returns(generation: int, scope: str):
                             "timestamp": member.get("timestamp"),
                             "currency": member.get("currency", "KRW"),
                             "change_pct": member.get("change_pct"),
+                            "quote_status": member.get("quote_status"),
                         }
             symbols = list(quote_map)
             MEMBER_RETURN_STATE.update({
@@ -208,10 +209,15 @@ def _background_member_returns(generation: int, scope: str):
                 state_result = dict(STATE.get("result") or {})
                 state_result.update(timing_update)
                 STATE["result"] = state_result
+                status_counts = {}
+                for item in all_returns.values():
+                    status = item.get("status") or "unknown"
+                    status_counts[status] = status_counts.get(status, 0) + 1
                 MEMBER_RETURN_STATE.update({
                     "running": False, "done": len(symbols), "total": len(symbols),
                     "success": sum(1 for x in all_returns.values() if x.get("change_pct") is not None),
                     "failed": sum(1 for x in all_returns.values() if x.get("change_pct") is None),
+                    "status_counts": status_counts,
                     "scope": scope,
                     **return_metrics,
                     "message": f"구성 종목 등락률 집계 완료 · {len(symbols)}종목",
