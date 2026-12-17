@@ -1,0 +1,87 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:42+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "180",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "180",
+    "thema_nm": "제지_골판지",
+    "stk_num": "4",
+    "flu_sig": "2",
+    "flu_rt": "+1.28",
+    "rising_stk_num": "2",
+    "fall_stk_num": "0",
+    "dt_prft_rt": "+8.79",
+    "main_stk": "태림포장, 신대양제지"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 4,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 4,
+  "rows": [
+    {
+      "stk_cd": "011280",
+      "stk_nm": "태림포장",
+      "cur_prc": "+1097",
+      "flu_sig": "2",
+      "pred_pre": "+45",
+      "flu_rt": "+4.28",
+      "acc_trde_qty": "31147",
+      "sel_bid": "+1098",
+      "sel_req": "183",
+      "buy_bid": "+1097",
+      "buy_req": "1",
+      "dt_prft_rt_n": "+3.88"
+    },
+    {
+      "stk_cd": "016590",
+      "stk_nm": "신대양제지",
+      "cur_prc": "+9680",
+      "flu_sig": "2",
+      "pred_pre": "+80",
+      "flu_rt": "+0.83",
+      "acc_trde_qty": "1841",
+      "sel_bid": "+9770",
+      "sel_req": "20",
+      "buy_bid": "+9640",
+      "buy_req": "10",
+      "dt_prft_rt_n": "+6.37"
+    },
+    {
+      "stk_cd": "002310",
+      "stk_nm": "아세아제지",
+      "cur_prc": "6580",
+      "flu_sig": "3",
+      "pred_pre": "0",
+      "flu_rt": "0.00",
+      "acc_trde_qty": "9959",
+      "sel_bid": "+6590",
+      "sel_req": "97",
+      "buy_bid": "-6560",
+      "buy_req": "51",
+      "dt_prft_rt_n": "+3.62"
+    },
+    {
+      "stk_cd": "002200",
+      "stk_nm": "한국수출포장",
+      "cur_prc": "2545",
+      "flu_sig": "3",
+      "pred_pre": "0",
+      "flu_rt": "0.00",
+      "acc_trde_qty": "18659",
+      "sel_bid": "+2550",
+      "sel_req": "4677",
+      "buy_bid": "2545",
+      "buy_req": "3533",
+      "dt_prft_rt_n": "+0.39"
+    }
+  ]
+}

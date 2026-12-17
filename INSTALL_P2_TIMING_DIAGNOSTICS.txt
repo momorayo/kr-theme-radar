@@ -1,0 +1,36 @@
+> **구버전 기록 문서 — 현재 운영 기준으로 사용하지 마세요.**
+> 2026-12-15 Toss 전환 이후 P2의 테마 랭킹/구성 종목/현재가 공급자는 Toss Invest API입니다. 이 문서는 과거 Kiwoom P2 구현 이력 보존용입니다. 최신 기준은 `README_TOSS_P2.md`와 `README_P2_INDEPENDENT_QUOTES.md`를 확인하세요.
+
+P2 실행시간 진단 패치
+
+목적
+- 기존 T10/T30/T50/ALL 분석 로직과 데이터 기준은 변경하지 않습니다.
+- 분석 단계별 소요시간을 실행 중인 CMD 창에 [P2-TIMING] 형식으로 출력합니다.
+
+적용 대상
+- project2/scripts/server.py
+- project2/scripts/analyzer.py
+- project2/scripts/theme_scope_collector.py
+- project2/scripts/quote_collector.py
+
+적용 방법
+1. 실행 중인 KR Theme Performance Analyzer CMD 창에서 Ctrl+C를 눌러 서버를 종료합니다.
+2. 프로젝트 폴더를 복사해 백업합니다.
+3. 이 ZIP 안의 project2 폴더를 실제 프로젝트 폴더에 덮어씁니다. 기존 폴더 구조를 유지하세요.
+4. 평소 사용하던 BAT 파일로 서버를 다시 실행합니다.
+5. 브라우저에서 T10을 한 번 실행하고, CMD 창에 출력된 [P2-TIMING] 줄을 복사해 보내주세요.
+
+주요 로그
+- theme_token: 테마 API 인증 토큰 발급
+- theme_rank_ka90001: 테마 순위 조회
+- theme_constituents_ka90002: 테마별 구성 종목 조회
+- quote_token: 시세 API 인증 토큰 발급
+- quote_ka10001_total: 고유 종목별 현재가 조회 총시간, 평균/최대 응답시간
+- quote_throttle_sleep: API 호출 간격으로 의도적으로 대기한 시간
+- analysis_calculation_and_csv: 테마 계산 및 CSV 저장
+- ANALYZER_TOTAL / WORKER_TOTAL: 전체 분석 시간
+
+주의
+- 인증키/시크릿은 로그에 출력하지 않습니다.
+- 실제 키움 API 호출은 사용자 PC에서 T10 실행 시 확인됩니다.
+- 이 패치는 진단용이며 API 호출 방식, 분석 기준, 화면 표시, 자동 갱신 주기는 변경하지 않습니다.

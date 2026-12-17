@@ -1,0 +1,73 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:50+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "452",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "452",
+    "thema_nm": "SNS(Social Network Service)",
+    "stk_num": "3",
+    "flu_sig": "2",
+    "flu_rt": "+1.33",
+    "rising_stk_num": "2",
+    "fall_stk_num": "1",
+    "dt_prft_rt": "+5.74",
+    "main_stk": "위메이드, NAVER"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 3,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 3,
+  "rows": [
+    {
+      "stk_cd": "112040",
+      "stk_nm": "위메이드",
+      "cur_prc": "+15550",
+      "flu_sig": "2",
+      "pred_pre": "+460",
+      "flu_rt": "+3.05",
+      "acc_trde_qty": "69705",
+      "sel_bid": "+15550",
+      "sel_req": "155",
+      "buy_bid": "+15540",
+      "buy_req": "11",
+      "dt_prft_rt_n": "+7.61"
+    },
+    {
+      "stk_cd": "035420",
+      "stk_nm": "NAVER",
+      "cur_prc": "+164800",
+      "flu_sig": "2",
+      "pred_pre": "+1900",
+      "flu_rt": "+1.17",
+      "acc_trde_qty": "243761",
+      "sel_bid": "+164800",
+      "sel_req": "448",
+      "buy_bid": "+164700",
+      "buy_req": "7",
+      "dt_prft_rt_n": "+1.85"
+    },
+    {
+      "stk_cd": "035720",
+      "stk_nm": "카카오",
+      "cur_prc": "-31200",
+      "flu_sig": "5",
+      "pred_pre": "-50",
+      "flu_rt": "-0.16",
+      "acc_trde_qty": "423208",
+      "sel_bid": "31250",
+      "sel_req": "6303",
+      "buy_bid": "-31200",
+      "buy_req": "3265",
+      "dt_prft_rt_n": "+0.48"
+    }
+  ]
+}

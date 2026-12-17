@@ -1,0 +1,101 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T16:24:43+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "553",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "553",
+    "thema_nm": "반도체_후공정장비",
+    "stk_num": "5",
+    "flu_sig": "5",
+    "flu_rt": "-2.39",
+    "rising_stk_num": "1",
+    "fall_stk_num": "4",
+    "dt_prft_rt": "+6.98",
+    "main_stk": "한미반도체, 유니테스트"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 5,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 5,
+  "rows": [
+    {
+      "stk_cd": "042700",
+      "stk_nm": "한미반도체",
+      "cur_prc": "+171500",
+      "flu_sig": "2",
+      "pred_pre": "+500",
+      "flu_rt": "+0.29",
+      "acc_trde_qty": "526016",
+      "sel_bid": "+171600",
+      "sel_req": "122",
+      "buy_bid": "+171500",
+      "buy_req": "172",
+      "dt_prft_rt_n": "+2.39"
+    },
+    {
+      "stk_cd": "086390",
+      "stk_nm": "유니테스트",
+      "cur_prc": "-10140",
+      "flu_sig": "5",
+      "pred_pre": "-210",
+      "flu_rt": "-2.03",
+      "acc_trde_qty": "79371",
+      "sel_bid": "-10150",
+      "sel_req": "3",
+      "buy_bid": "-10130",
+      "buy_req": "2",
+      "dt_prft_rt_n": "-0.78"
+    },
+    {
+      "stk_cd": "039030",
+      "stk_nm": "이오테크닉스",
+      "cur_prc": "-291500",
+      "flu_sig": "5",
+      "pred_pre": "-8500",
+      "flu_rt": "-2.83",
+      "acc_trde_qty": "62286",
+      "sel_bid": "-292500",
+      "sel_req": "30",
+      "buy_bid": "-291000",
+      "buy_req": "17",
+      "dt_prft_rt_n": "-1.69"
+    },
+    {
+      "stk_cd": "073570",
+      "stk_nm": "리튬포어스",
+      "cur_prc": "-2555",
+      "flu_sig": "5",
+      "pred_pre": "-80",
+      "flu_rt": "-3.04",
+      "acc_trde_qty": "5589",
+      "sel_bid": "-2560",
+      "sel_req": "10",
+      "buy_bid": "-2555",
+      "buy_req": "43",
+      "dt_prft_rt_n": "-0.78"
+    },
+    {
+      "stk_cd": "089890",
+      "stk_nm": "코세스",
+      "cur_prc": "-29850",
+      "flu_sig": "5",
+      "pred_pre": "-1400",
+      "flu_rt": "-4.48",
+      "acc_trde_qty": "189881",
+      "sel_bid": "-29900",
+      "sel_req": "820",
+      "buy_bid": "-29850",
+      "buy_req": "211",
+      "dt_prft_rt_n": "-2.13"
+    }
+  ]
+}

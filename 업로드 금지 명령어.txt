@@ -1,0 +1,50 @@
+
+# ==========================================
+# kr-theme-radar 프로젝트 불필요 파일 정리
+# 반드시 복사본 폴더에서 실행할 것
+# ==========================================
+
+$root = (Get-Location).Path
+
+# 삭제 대상 폴더
+$folderNames = @(
+    "node_modules",
+    ".venv",
+    "venv",
+    "__pycache__",
+    ".git"
+)
+
+# 삭제 대상 파일
+$fileNames = @(
+    ".env",
+    ".env.local",
+    ".env.development",
+    ".env.production",
+    ".env.test",
+    "30279526_appkey.txt",
+    "30279526_secretkey.txt"
+)
+
+Write-Host "`n정리 대상 폴더: $root" -ForegroundColor Cyan
+
+# 지정된 폴더 삭제
+foreach ($name in $folderNames) {
+    Get-ChildItem -LiteralPath $root -Directory -Recurse -Force -Filter $name -ErrorAction SilentlyContinue |
+        Sort-Object { $_.FullName.Length } -Descending |
+        ForEach-Object {
+            Write-Host "폴더 삭제: $($_.FullName)" -ForegroundColor Yellow
+            Remove-Item -LiteralPath $_.FullName -Recurse -Force
+        }
+}
+
+# 지정된 파일 삭제
+Get-ChildItem -LiteralPath $root -File -Recurse -Force -ErrorAction SilentlyContinue |
+    Where-Object { $fileNames -contains $_.Name } |
+    ForEach-Object {
+        Write-Host "파일 삭제: $($_.FullName)" -ForegroundColor Yellow
+        Remove-Item -LiteralPath $_.FullName -Force
+    }
+
+Write-Host "`n프로젝트 정리 완료!" -ForegroundColor Green
+Write-Host "이제 프로젝트 폴더를 ZIP으로 압축하면 됩니다." -ForegroundColor Cyan

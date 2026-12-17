@@ -1,0 +1,87 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-14T14:12:32+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "516",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "516",
+    "thema_nm": "스마트폰_애플 관련주",
+    "stk_num": "4",
+    "flu_sig": "2",
+    "flu_rt": "+2.94",
+    "rising_stk_num": "4",
+    "fall_stk_num": "0",
+    "dt_prft_rt": "+6.01",
+    "main_stk": "이엘씨, LX세미콘"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 4,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 4,
+  "rows": [
+    {
+      "stk_cd": "041520",
+      "stk_nm": "이엘씨",
+      "cur_prc": "+14080",
+      "flu_sig": "2",
+      "pred_pre": "+800",
+      "flu_rt": "+6.02",
+      "acc_trde_qty": "97919",
+      "sel_bid": "+14080",
+      "sel_req": "100",
+      "buy_bid": "+14050",
+      "buy_req": "211",
+      "dt_prft_rt_n": "+5.00"
+    },
+    {
+      "stk_cd": "108320",
+      "stk_nm": "LX세미콘",
+      "cur_prc": "+23700",
+      "flu_sig": "2",
+      "pred_pre": "+750",
+      "flu_rt": "+3.27",
+      "acc_trde_qty": "13005",
+      "sel_bid": "+23700",
+      "sel_req": "74",
+      "buy_bid": "+23600",
+      "buy_req": "79",
+      "dt_prft_rt_n": "-1.46"
+    },
+    {
+      "stk_cd": "011070",
+      "stk_nm": "LG이노텍",
+      "cur_prc": "+322000",
+      "flu_sig": "2",
+      "pred_pre": "+5000",
+      "flu_rt": "+1.58",
+      "acc_trde_qty": "75757",
+      "sel_bid": "+322000",
+      "sel_req": "188",
+      "buy_bid": "+321500",
+      "buy_req": "266",
+      "dt_prft_rt_n": "-2.87"
+    },
+    {
+      "stk_cd": "051370",
+      "stk_nm": "인터플렉스",
+      "cur_prc": "+5410",
+      "flu_sig": "2",
+      "pred_pre": "+80",
+      "flu_rt": "+1.50",
+      "acc_trde_qty": "23341",
+      "sel_bid": "+5430",
+      "sel_req": "955",
+      "buy_bid": "+5410",
+      "buy_req": "31",
+      "dt_prft_rt_n": "-4.25"
+    }
+  ]
+}

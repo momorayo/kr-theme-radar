@@ -1,0 +1,101 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:17+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "517",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "517",
+    "thema_nm": "무선충전기관련주",
+    "stk_num": "5",
+    "flu_sig": "2",
+    "flu_rt": "+1.02",
+    "rising_stk_num": "3",
+    "fall_stk_num": "2",
+    "dt_prft_rt": "+20.38",
+    "main_stk": "이랜텍, 웰킵스하이텍"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 5,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 5,
+  "rows": [
+    {
+      "stk_cd": "054210",
+      "stk_nm": "이랜텍",
+      "cur_prc": "+6320",
+      "flu_sig": "2",
+      "pred_pre": "+240",
+      "flu_rt": "+3.95",
+      "acc_trde_qty": "236222",
+      "sel_bid": "+6340",
+      "sel_req": "1",
+      "buy_bid": "+6320",
+      "buy_req": "1115",
+      "dt_prft_rt_n": "+7.67"
+    },
+    {
+      "stk_cd": "043590",
+      "stk_nm": "웰킵스하이텍",
+      "cur_prc": "+1740",
+      "flu_sig": "2",
+      "pred_pre": "+41",
+      "flu_rt": "+2.41",
+      "acc_trde_qty": "12041",
+      "sel_bid": "+1740",
+      "sel_req": "27",
+      "buy_bid": "+1739",
+      "buy_req": "3",
+      "dt_prft_rt_n": "+6.49"
+    },
+    {
+      "stk_cd": "061040",
+      "stk_nm": "알에프텍",
+      "cur_prc": "+6120",
+      "flu_sig": "2",
+      "pred_pre": "+50",
+      "flu_rt": "+0.82",
+      "acc_trde_qty": "1542",
+      "sel_bid": "+6140",
+      "sel_req": "17",
+      "buy_bid": "+6110",
+      "buy_req": "9",
+      "dt_prft_rt_n": "+3.38"
+    },
+    {
+      "stk_cd": "089010",
+      "stk_nm": "켐트로닉스",
+      "cur_prc": "-19270",
+      "flu_sig": "5",
+      "pred_pre": "-80",
+      "flu_rt": "-0.41",
+      "acc_trde_qty": "13757",
+      "sel_bid": "-19270",
+      "sel_req": "29",
+      "buy_bid": "-19260",
+      "buy_req": "39",
+      "dt_prft_rt_n": "+2.72"
+    },
+    {
+      "stk_cd": "004710",
+      "stk_nm": "한솔테크닉스",
+      "cur_prc": "-5880",
+      "flu_sig": "5",
+      "pred_pre": "-140",
+      "flu_rt": "-2.33",
+      "acc_trde_qty": "151145",
+      "sel_bid": "-5930",
+      "sel_req": "536",
+      "buy_bid": "-5880",
+      "buy_req": "308",
+      "dt_prft_rt_n": "-1.67"
+    }
+  ]
+}

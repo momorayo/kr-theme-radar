@@ -1,0 +1,87 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:12+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "453",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "453",
+    "thema_nm": "보안_인터넷",
+    "stk_num": "4",
+    "flu_sig": "5",
+    "flu_rt": "-3.06",
+    "rising_stk_num": "0",
+    "fall_stk_num": "4",
+    "dt_prft_rt": "+29.11",
+    "main_stk": "안랩, 이스트소프트"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 4,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 4,
+  "rows": [
+    {
+      "stk_cd": "053800",
+      "stk_nm": "안랩",
+      "cur_prc": "-196200",
+      "flu_sig": "5",
+      "pred_pre": "-2800",
+      "flu_rt": "-1.41",
+      "acc_trde_qty": "282817",
+      "sel_bid": "-196300",
+      "sel_req": "154",
+      "buy_bid": "-196200",
+      "buy_req": "19",
+      "dt_prft_rt_n": "+1.82"
+    },
+    {
+      "stk_cd": "047560",
+      "stk_nm": "이스트소프트",
+      "cur_prc": "-8840",
+      "flu_sig": "5",
+      "pred_pre": "-220",
+      "flu_rt": "-2.43",
+      "acc_trde_qty": "258884",
+      "sel_bid": "-8870",
+      "sel_req": "34",
+      "buy_bid": "-8850",
+      "buy_req": "18",
+      "dt_prft_rt_n": "0.00"
+    },
+    {
+      "stk_cd": "053350",
+      "stk_nm": "이니텍",
+      "cur_prc": "-4770",
+      "flu_sig": "5",
+      "pred_pre": "-195",
+      "flu_rt": "-3.93",
+      "acc_trde_qty": "138502",
+      "sel_bid": "-4795",
+      "sel_req": "289",
+      "buy_bid": "-4770",
+      "buy_req": "851",
+      "dt_prft_rt_n": "-3.54"
+    },
+    {
+      "stk_cd": "136540",
+      "stk_nm": "윈스테크넷",
+      "cur_prc": "-17830",
+      "flu_sig": "5",
+      "pred_pre": "-830",
+      "flu_rt": "-4.45",
+      "acc_trde_qty": "1499142",
+      "sel_bid": "-17830",
+      "sel_req": "90",
+      "buy_bid": "-17760",
+      "buy_req": "127",
+      "dt_prft_rt_n": "+2.59"
+    }
+  ]
+}

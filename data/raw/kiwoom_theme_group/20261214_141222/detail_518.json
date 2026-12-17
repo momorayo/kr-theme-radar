@@ -1,0 +1,129 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-14T14:12:34+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "518",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "518",
+    "thema_nm": "휴대폰_베트남현지법인",
+    "stk_num": "7",
+    "flu_sig": "2",
+    "flu_rt": "+2.40",
+    "rising_stk_num": "7",
+    "fall_stk_num": "0",
+    "dt_prft_rt": "+5.58",
+    "main_stk": "알에프텍, 모베이스"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 7,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 7,
+  "rows": [
+    {
+      "stk_cd": "061040",
+      "stk_nm": "알에프텍",
+      "cur_prc": "+6640",
+      "flu_sig": "2",
+      "pred_pre": "+390",
+      "flu_rt": "+6.24",
+      "acc_trde_qty": "11983",
+      "sel_bid": "+6640",
+      "sel_req": "31",
+      "buy_bid": "+6630",
+      "buy_req": "34",
+      "dt_prft_rt_n": "+3.43"
+    },
+    {
+      "stk_cd": "101330",
+      "stk_nm": "모베이스",
+      "cur_prc": "+3635",
+      "flu_sig": "2",
+      "pred_pre": "+140",
+      "flu_rt": "+4.01",
+      "acc_trde_qty": "194270",
+      "sel_bid": "+3630",
+      "sel_req": "87",
+      "buy_bid": "+3615",
+      "buy_req": "1",
+      "dt_prft_rt_n": "+0.97"
+    },
+    {
+      "stk_cd": "054210",
+      "stk_nm": "이랜텍",
+      "cur_prc": "+6490",
+      "flu_sig": "2",
+      "pred_pre": "+230",
+      "flu_rt": "+3.67",
+      "acc_trde_qty": "106262",
+      "sel_bid": "+6500",
+      "sel_req": "6409",
+      "buy_bid": "+6490",
+      "buy_req": "21",
+      "dt_prft_rt_n": "+4.51"
+    },
+    {
+      "stk_cd": "091700",
+      "stk_nm": "파트론",
+      "cur_prc": "+3865",
+      "flu_sig": "2",
+      "pred_pre": "+75",
+      "flu_rt": "+1.98",
+      "acc_trde_qty": "154881",
+      "sel_bid": "+3865",
+      "sel_req": "1580",
+      "buy_bid": "+3855",
+      "buy_req": "3642",
+      "dt_prft_rt_n": "+2.79"
+    },
+    {
+      "stk_cd": "033240",
+      "stk_nm": "자화전자",
+      "cur_prc": "+16740",
+      "flu_sig": "2",
+      "pred_pre": "+90",
+      "flu_rt": "+0.54",
+      "acc_trde_qty": "66117",
+      "sel_bid": "+16750",
+      "sel_req": "7",
+      "buy_bid": "+16740",
+      "buy_req": "16",
+      "dt_prft_rt_n": "-4.01"
+    },
+    {
+      "stk_cd": "093920",
+      "stk_nm": "서원인텍",
+      "cur_prc": "+4385",
+      "flu_sig": "2",
+      "pred_pre": "+15",
+      "flu_rt": "+0.34",
+      "acc_trde_qty": "1344",
+      "sel_bid": "+4390",
+      "sel_req": "80",
+      "buy_bid": "+4385",
+      "buy_req": "202",
+      "dt_prft_rt_n": "-0.11"
+    },
+    {
+      "stk_cd": "049070",
+      "stk_nm": "인탑스",
+      "cur_prc": "+18610",
+      "flu_sig": "2",
+      "pred_pre": "+10",
+      "flu_rt": "+0.05",
+      "acc_trde_qty": "93768",
+      "sel_bid": "+18610",
+      "sel_req": "3",
+      "buy_bid": "18600",
+      "buy_req": "30",
+      "dt_prft_rt_n": "-1.22"
+    }
+  ]
+}

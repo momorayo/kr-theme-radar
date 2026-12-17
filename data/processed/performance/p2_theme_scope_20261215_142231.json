@@ -1,0 +1,25 @@
+{
+  "scope": "T30",
+  "ranking_request_seconds": 0.8188,
+  "ranking_request": {
+    "path": "/api/v1/sectors/rankings",
+    "attempts": 1,
+    "retry_count": 0,
+    "rate_limiter_wait_seconds": 0.0,
+    "http_elapsed_seconds": 0.3817,
+    "client_total_seconds": 0.8188,
+    "status_code": 200
+  },
+  "member_fetch_wall_seconds": 0.0,
+  "member_http_elapsed_seconds": 0,
+  "member_rate_limiter_wait_seconds": 0,
+  "member_normalize_seconds": 0.0,
+  "cache_read_seconds": 0.0208,
+  "cache_write_seconds": 0.0,
+  "member_api_calls": 0,
+  "member_cache_hits": 30,
+  "member_cache_misses": 0,
+  "member_retry_count": 0,
+  "member_requests": [],
+  "total_seconds": 0.8418
+}

@@ -1,0 +1,129 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-11T13:16:10+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "362",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "362",
+    "thema_nm": "바이오_진단/백신",
+    "stk_num": "7",
+    "flu_sig": "5",
+    "flu_rt": "-2.34",
+    "rising_stk_num": "0",
+    "fall_stk_num": "7",
+    "dt_prft_rt": "+2.80",
+    "main_stk": "엑세스바이오, 아이센스"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 7,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 7,
+  "rows": [
+    {
+      "stk_cd": "950130",
+      "stk_nm": "엑세스바이오",
+      "cur_prc": "-2505",
+      "flu_sig": "5",
+      "pred_pre": "-15",
+      "flu_rt": "-0.60",
+      "acc_trde_qty": "60086",
+      "sel_bid": "-2505",
+      "sel_req": "137",
+      "buy_bid": "-2495",
+      "buy_req": "52",
+      "dt_prft_rt_n": "-1.57"
+    },
+    {
+      "stk_cd": "099190",
+      "stk_nm": "아이센스",
+      "cur_prc": "-13080",
+      "flu_sig": "5",
+      "pred_pre": "-200",
+      "flu_rt": "-1.51",
+      "acc_trde_qty": "14169",
+      "sel_bid": "-13090",
+      "sel_req": "37",
+      "buy_bid": "-13050",
+      "buy_req": "55",
+      "dt_prft_rt_n": "-1.51"
+    },
+    {
+      "stk_cd": "096530",
+      "stk_nm": "씨젠",
+      "cur_prc": "-25450",
+      "flu_sig": "5",
+      "pred_pre": "-450",
+      "flu_rt": "-1.74",
+      "acc_trde_qty": "159490",
+      "sel_bid": "-25450",
+      "sel_req": "413",
+      "buy_bid": "-25400",
+      "buy_req": "462",
+      "dt_prft_rt_n": "-5.21"
+    },
+    {
+      "stk_cd": "004080",
+      "stk_nm": "신흥",
+      "cur_prc": "-14010",
+      "flu_sig": "5",
+      "pred_pre": "-250",
+      "flu_rt": "-1.75",
+      "acc_trde_qty": "12551",
+      "sel_bid": "-14050",
+      "sel_req": "399",
+      "buy_bid": "-14020",
+      "buy_req": "20",
+      "dt_prft_rt_n": "+0.72"
+    },
+    {
+      "stk_cd": "052260",
+      "stk_nm": "현대바이오랜드",
+      "cur_prc": "-3725",
+      "flu_sig": "5",
+      "pred_pre": "-80",
+      "flu_rt": "-2.10",
+      "acc_trde_qty": "39746",
+      "sel_bid": "-3750",
+      "sel_req": "26",
+      "buy_bid": "-3725",
+      "buy_req": "50",
+      "dt_prft_rt_n": "-2.36"
+    },
+    {
+      "stk_cd": "036220",
+      "stk_nm": "오상헬스케어",
+      "cur_prc": "-4280",
+      "flu_sig": "5",
+      "pred_pre": "-185",
+      "flu_rt": "-4.14",
+      "acc_trde_qty": "9460",
+      "sel_bid": "-4285",
+      "sel_req": "49",
+      "buy_bid": "-4275",
+      "buy_req": "11",
+      "dt_prft_rt_n": "-3.17"
+    },
+    {
+      "stk_cd": "064550",
+      "stk_nm": "바이오니아",
+      "cur_prc": "-6890",
+      "flu_sig": "5",
+      "pred_pre": "-320",
+      "flu_rt": "-4.44",
+      "acc_trde_qty": "82926",
+      "sel_bid": "-6890",
+      "sel_req": "155",
+      "buy_bid": "-6880",
+      "buy_req": "140",
+      "dt_prft_rt_n": "-6.00"
+    }
+  ]
+}

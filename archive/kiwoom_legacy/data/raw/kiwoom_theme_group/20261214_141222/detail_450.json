@@ -1,0 +1,101 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-14T14:12:32+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "450",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "450",
+    "thema_nm": "전자책_e-book",
+    "stk_num": "5",
+    "flu_sig": "5",
+    "flu_rt": "-0.40",
+    "rising_stk_num": "2",
+    "fall_stk_num": "3",
+    "dt_prft_rt": "+6.18",
+    "main_stk": "그래디언트, 예스24"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 5,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 5,
+  "rows": [
+    {
+      "stk_cd": "035080",
+      "stk_nm": "그래디언트",
+      "cur_prc": "+12590",
+      "flu_sig": "2",
+      "pred_pre": "+440",
+      "flu_rt": "+3.62",
+      "acc_trde_qty": "29004",
+      "sel_bid": "+12590",
+      "sel_req": "1",
+      "buy_bid": "+12570",
+      "buy_req": "88",
+      "dt_prft_rt_n": "+5.36"
+    },
+    {
+      "stk_cd": "053280",
+      "stk_nm": "예스24",
+      "cur_prc": "+2720",
+      "flu_sig": "2",
+      "pred_pre": "+20",
+      "flu_rt": "+0.74",
+      "acc_trde_qty": "22356",
+      "sel_bid": "+2720",
+      "sel_req": "17",
+      "buy_bid": "+2715",
+      "buy_req": "91",
+      "dt_prft_rt_n": "+0.37"
+    },
+    {
+      "stk_cd": "048910",
+      "stk_nm": "대원미디어",
+      "cur_prc": "-8280",
+      "flu_sig": "5",
+      "pred_pre": "-90",
+      "flu_rt": "-1.08",
+      "acc_trde_qty": "89740",
+      "sel_bid": "-8280",
+      "sel_req": "37",
+      "buy_bid": "-8270",
+      "buy_req": "437",
+      "dt_prft_rt_n": "+1.60"
+    },
+    {
+      "stk_cd": "036000",
+      "stk_nm": "예림당",
+      "cur_prc": "-2695",
+      "flu_sig": "5",
+      "pred_pre": "-50",
+      "flu_rt": "-1.82",
+      "acc_trde_qty": "2190",
+      "sel_bid": "-2725",
+      "sel_req": "35",
+      "buy_bid": "-2690",
+      "buy_req": "49",
+      "dt_prft_rt_n": "-3.58"
+    },
+    {
+      "stk_cd": "060570",
+      "stk_nm": "드림어스컴퍼니",
+      "cur_prc": "-4180",
+      "flu_sig": "5",
+      "pred_pre": "-200",
+      "flu_rt": "-4.57",
+      "acc_trde_qty": "17031",
+      "sel_bid": "-4185",
+      "sel_req": "188",
+      "buy_bid": "-4180",
+      "buy_req": "104",
+      "dt_prft_rt_n": "+8.43"
+    }
+  ]
+}

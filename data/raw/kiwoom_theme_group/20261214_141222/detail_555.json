@@ -1,0 +1,129 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-14T14:13:09+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "555",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "555",
+    "thema_nm": "반도체_전공정장비",
+    "stk_num": "7",
+    "flu_sig": "2",
+    "flu_rt": "+1.31",
+    "rising_stk_num": "5",
+    "fall_stk_num": "2",
+    "dt_prft_rt": "-7.02",
+    "main_stk": "케이씨, 주성엔지니어링"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 7,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 7,
+  "rows": [
+    {
+      "stk_cd": "029460",
+      "stk_nm": "케이씨",
+      "cur_prc": "+56800",
+      "flu_sig": "2",
+      "pred_pre": "+3000",
+      "flu_rt": "+5.58",
+      "acc_trde_qty": "40172",
+      "sel_bid": "+56800",
+      "sel_req": "134",
+      "buy_bid": "+56600",
+      "buy_req": "32",
+      "dt_prft_rt_n": "+3.84"
+    },
+    {
+      "stk_cd": "036930",
+      "stk_nm": "주성엔지니어링",
+      "cur_prc": "+140500",
+      "flu_sig": "2",
+      "pred_pre": "+3400",
+      "flu_rt": "+2.48",
+      "acc_trde_qty": "570004",
+      "sel_bid": "+140600",
+      "sel_req": "467",
+      "buy_bid": "+140500",
+      "buy_req": "137",
+      "dt_prft_rt_n": "-7.32"
+    },
+    {
+      "stk_cd": "084370",
+      "stk_nm": "유진테크",
+      "cur_prc": "+73600",
+      "flu_sig": "2",
+      "pred_pre": "+1500",
+      "flu_rt": "+2.08",
+      "acc_trde_qty": "70941",
+      "sel_bid": "+73600",
+      "sel_req": "30",
+      "buy_bid": "+73500",
+      "buy_req": "77",
+      "dt_prft_rt_n": "-4.17"
+    },
+    {
+      "stk_cd": "095610",
+      "stk_nm": "테스",
+      "cur_prc": "+84900",
+      "flu_sig": "2",
+      "pred_pre": "+600",
+      "flu_rt": "+0.71",
+      "acc_trde_qty": "84500",
+      "sel_bid": "+84900",
+      "sel_req": "76",
+      "buy_bid": "+84800",
+      "buy_req": "29",
+      "dt_prft_rt_n": "-5.88"
+    },
+    {
+      "stk_cd": "068790",
+      "stk_nm": "DMS",
+      "cur_prc": "+6430",
+      "flu_sig": "2",
+      "pred_pre": "+30",
+      "flu_rt": "+0.47",
+      "acc_trde_qty": "5621",
+      "sel_bid": "+6430",
+      "sel_req": "2447",
+      "buy_bid": "-6370",
+      "buy_req": "52",
+      "dt_prft_rt_n": "-1.23"
+    },
+    {
+      "stk_cd": "030530",
+      "stk_nm": "원익홀딩스",
+      "cur_prc": "-29550",
+      "flu_sig": "5",
+      "pred_pre": "-150",
+      "flu_rt": "-0.51",
+      "acc_trde_qty": "1185011",
+      "sel_bid": "-29550",
+      "sel_req": "1556",
+      "buy_bid": "-29500",
+      "buy_req": "1126",
+      "dt_prft_rt_n": "-7.94"
+    },
+    {
+      "stk_cd": "031980",
+      "stk_nm": "피에스케이홀딩스",
+      "cur_prc": "-120100",
+      "flu_sig": "5",
+      "pred_pre": "-1800",
+      "flu_rt": "-1.48",
+      "acc_trde_qty": "148560",
+      "sel_bid": "-120200",
+      "sel_req": "12",
+      "buy_bid": "-120000",
+      "buy_req": "119",
+      "dt_prft_rt_n": "-8.67"
+    }
+  ]
+}

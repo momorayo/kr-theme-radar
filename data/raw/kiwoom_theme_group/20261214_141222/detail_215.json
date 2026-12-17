@@ -1,0 +1,143 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-14T14:12:44+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "215",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "215",
+    "thema_nm": "자원개발 E&P",
+    "stk_num": "8",
+    "flu_sig": "2",
+    "flu_rt": "+0.37",
+    "rising_stk_num": "4",
+    "fall_stk_num": "2",
+    "dt_prft_rt": "+2.63",
+    "main_stk": "SK네트웍스, LX인터내셔널"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 8,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 8,
+  "rows": [
+    {
+      "stk_cd": "001740",
+      "stk_nm": "SK네트웍스",
+      "cur_prc": "+5880",
+      "flu_sig": "2",
+      "pred_pre": "+150",
+      "flu_rt": "+2.62",
+      "acc_trde_qty": "454020",
+      "sel_bid": "+5880",
+      "sel_req": "80",
+      "buy_bid": "+5870",
+      "buy_req": "1075",
+      "dt_prft_rt_n": "-1.34"
+    },
+    {
+      "stk_cd": "001120",
+      "stk_nm": "LX인터내셔널",
+      "cur_prc": "+35550",
+      "flu_sig": "2",
+      "pred_pre": "+500",
+      "flu_rt": "+1.43",
+      "acc_trde_qty": "239099",
+      "sel_bid": "+35550",
+      "sel_req": "89",
+      "buy_bid": "+35500",
+      "buy_req": "463",
+      "dt_prft_rt_n": "-0.28"
+    },
+    {
+      "stk_cd": "128820",
+      "stk_nm": "대성산업",
+      "cur_prc": "+3885",
+      "flu_sig": "2",
+      "pred_pre": "+20",
+      "flu_rt": "+0.52",
+      "acc_trde_qty": "74696",
+      "sel_bid": "+3885",
+      "sel_req": "281",
+      "buy_bid": "+3880",
+      "buy_req": "1365",
+      "dt_prft_rt_n": "-1.27"
+    },
+    {
+      "stk_cd": "011760",
+      "stk_nm": "현대코퍼레이션",
+      "cur_prc": "+22900",
+      "flu_sig": "2",
+      "pred_pre": "+50",
+      "flu_rt": "+0.22",
+      "acc_trde_qty": "8744",
+      "sel_bid": "+22950",
+      "sel_req": "701",
+      "buy_bid": "+22900",
+      "buy_req": "228",
+      "dt_prft_rt_n": "-0.22"
+    },
+    {
+      "stk_cd": "047050",
+      "stk_nm": "포스코인터내셔널",
+      "cur_prc": "+54300",
+      "flu_sig": "2",
+      "pred_pre": "+100",
+      "flu_rt": "+0.18",
+      "acc_trde_qty": "244087",
+      "sel_bid": "+54400",
+      "sel_req": "311",
+      "buy_bid": "+54300",
+      "buy_req": "2",
+      "dt_prft_rt_n": "-1.27"
+    },
+    {
+      "stk_cd": "012170",
+      "stk_nm": "아센디오",
+      "cur_prc": "-3100",
+      "flu_sig": "5",
+      "pred_pre": "-5",
+      "flu_rt": "-0.16",
+      "acc_trde_qty": "3171",
+      "sel_bid": "-3100",
+      "sel_req": "330",
+      "buy_bid": "-3090",
+      "buy_req": "11",
+      "dt_prft_rt_n": "-0.16"
+    },
+    {
+      "stk_cd": "036460",
+      "stk_nm": "한국가스공사",
+      "cur_prc": "-36600",
+      "flu_sig": "5",
+      "pred_pre": "-100",
+      "flu_rt": "-0.27",
+      "acc_trde_qty": "169190",
+      "sel_bid": "-36600",
+      "sel_req": "976",
+      "buy_bid": "-36550",
+      "buy_req": "2295",
+      "dt_prft_rt_n": "-0.68"
+    },
+    {
+      "stk_cd": "096770",
+      "stk_nm": "SK이노베이션",
+      "cur_prc": "-93100",
+      "flu_sig": "5",
+      "pred_pre": "-1400",
+      "flu_rt": "-1.48",
+      "acc_trde_qty": "439856",
+      "sel_bid": "-93100",
+      "sel_req": "2",
+      "buy_bid": "-93000",
+      "buy_req": "954",
+      "dt_prft_rt_n": "-6.15"
+    }
+  ]
+}

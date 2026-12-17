@@ -1,0 +1,6 @@
+﻿field,compared_up_down,mismatch_up_down,match_rate_pct,note
+cur_prc,836,0,100.0,
+pred_pre,836,0,100.0,
+flu_rt,836,0,100.0,
+sel_bid,836,35,95.81,호가 필드는 방향 일치율을 의미 해석에 사용하지 않음
+buy_bid,836,22,97.37,호가 필드는 방향 일치율을 의미 해석에 사용하지 않음

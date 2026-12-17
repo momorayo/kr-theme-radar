@@ -1,0 +1,45 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:19:00+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "291",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "291",
+    "thema_nm": "홈쇼핑",
+    "stk_num": "1",
+    "flu_sig": "5",
+    "flu_rt": "-1.23",
+    "rising_stk_num": "0",
+    "fall_stk_num": "1",
+    "dt_prft_rt": "-9.59",
+    "main_stk": "CJ ENM"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 1,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 1,
+  "rows": [
+    {
+      "stk_cd": "035760",
+      "stk_nm": "CJ ENM",
+      "cur_prc": "-48100",
+      "flu_sig": "5",
+      "pred_pre": "-600",
+      "flu_rt": "-1.23",
+      "acc_trde_qty": "39485",
+      "sel_bid": "-48100",
+      "sel_req": "22",
+      "buy_bid": "-48000",
+      "buy_req": "120",
+      "dt_prft_rt_n": "-5.50"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+@echo off
+chcp 65001 >nul
+cd /d "%~dp0"
+where py >nul 2>nul
+if errorlevel 1 (
+  echo Python launcher를 찾을 수 없습니다.
+  pause
+  exit /b 1
+)
+py -3.12 -m pip install -r project3\requirements.txt
+if errorlevel 1 (
+  echo 패키지 설치에 실패했습니다.
+  pause
+  exit /b 1
+)
+py -3.12 project3\scripts\server.py
+pause

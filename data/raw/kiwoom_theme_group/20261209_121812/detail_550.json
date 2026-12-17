@@ -1,0 +1,73 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:21+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "550",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "550",
+    "thema_nm": "반도체_생산",
+    "stk_num": "3",
+    "flu_sig": "5",
+    "flu_rt": "-1.77",
+    "rising_stk_num": "0",
+    "fall_stk_num": "3",
+    "dt_prft_rt": "+17.87",
+    "main_stk": "DB하이텍, SK하이닉스"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 3,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 3,
+  "rows": [
+    {
+      "stk_cd": "000990",
+      "stk_nm": "DB하이텍",
+      "cur_prc": "-77400",
+      "flu_sig": "5",
+      "pred_pre": "-600",
+      "flu_rt": "-0.77",
+      "acc_trde_qty": "113528",
+      "sel_bid": "-77500",
+      "sel_req": "34",
+      "buy_bid": "-77400",
+      "buy_req": "2",
+      "dt_prft_rt_n": "+2.93"
+    },
+    {
+      "stk_cd": "000660",
+      "stk_nm": "SK하이닉스",
+      "cur_prc": "-1242000",
+      "flu_sig": "5",
+      "pred_pre": "-28000",
+      "flu_rt": "-2.20",
+      "acc_trde_qty": "1063302",
+      "sel_bid": "-1243000",
+      "sel_req": "1548",
+      "buy_bid": "-1242000",
+      "buy_req": "95",
+      "dt_prft_rt_n": "+1.22"
+    },
+    {
+      "stk_cd": "005930",
+      "stk_nm": "삼성전자",
+      "cur_prc": "-182600",
+      "flu_sig": "5",
+      "pred_pre": "-4400",
+      "flu_rt": "-2.35",
+      "acc_trde_qty": "5759993",
+      "sel_bid": "-182700",
+      "sel_req": "4581",
+      "buy_bid": "-182600",
+      "buy_req": "9502",
+      "dt_prft_rt_n": "-1.88"
+    }
+  ]
+}

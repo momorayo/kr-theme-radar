@@ -1,0 +1,101 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T16:24:17+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "101",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "101",
+    "thema_nm": "태양광_잉곳/웨이퍼/셀/모듈",
+    "stk_num": "5",
+    "flu_sig": "5",
+    "flu_rt": "-0.90",
+    "rising_stk_num": "2",
+    "fall_stk_num": "3",
+    "dt_prft_rt": "+18.35",
+    "main_stk": "오성첨단소재, 신성이엔지"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 5,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 5,
+  "rows": [
+    {
+      "stk_cd": "052420",
+      "stk_nm": "오성첨단소재",
+      "cur_prc": "+8280",
+      "flu_sig": "2",
+      "pred_pre": "+260",
+      "flu_rt": "+3.24",
+      "acc_trde_qty": "26005",
+      "sel_bid": "+8220",
+      "sel_req": "7",
+      "buy_bid": "-8010",
+      "buy_req": "34",
+      "dt_prft_rt_n": "+5.34"
+    },
+    {
+      "stk_cd": "011930",
+      "stk_nm": "신성이엔지",
+      "cur_prc": "+11850",
+      "flu_sig": "2",
+      "pred_pre": "+250",
+      "flu_rt": "+2.16",
+      "acc_trde_qty": "169505",
+      "sel_bid": "+11900",
+      "sel_req": "124",
+      "buy_bid": "+11860",
+      "buy_req": "8",
+      "dt_prft_rt_n": "+6.76"
+    },
+    {
+      "stk_cd": "009830",
+      "stk_nm": "한화솔루션",
+      "cur_prc": "-23000",
+      "flu_sig": "5",
+      "pred_pre": "-300",
+      "flu_rt": "-1.29",
+      "acc_trde_qty": "1019454",
+      "sel_bid": "-23000",
+      "sel_req": "38",
+      "buy_bid": "-22950",
+      "buy_req": "1335",
+      "dt_prft_rt_n": "+2.22"
+    },
+    {
+      "stk_cd": "006400",
+      "stk_nm": "삼성SDI",
+      "cur_prc": "-462000",
+      "flu_sig": "5",
+      "pred_pre": "-12500",
+      "flu_rt": "-2.63",
+      "acc_trde_qty": "436235",
+      "sel_bid": "-462500",
+      "sel_req": "189",
+      "buy_bid": "-462000",
+      "buy_req": "324",
+      "dt_prft_rt_n": "+4.05"
+    },
+    {
+      "stk_cd": "095910",
+      "stk_nm": "에스에너지",
+      "cur_prc": "-4540",
+      "flu_sig": "5",
+      "pred_pre": "-290",
+      "flu_rt": "-6.00",
+      "acc_trde_qty": "21418",
+      "sel_bid": "-4545",
+      "sel_req": "1820",
+      "buy_bid": "-4540",
+      "buy_req": "166",
+      "dt_prft_rt_n": "-0.87"
+    }
+  ]
+}

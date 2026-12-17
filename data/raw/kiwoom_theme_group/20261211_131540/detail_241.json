@@ -1,0 +1,171 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-11T13:15:48+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "241",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "241",
+    "thema_nm": "자동차_전장화 수혜",
+    "stk_num": "10",
+    "flu_sig": "2",
+    "flu_rt": "+0.16",
+    "rising_stk_num": "5",
+    "fall_stk_num": "5",
+    "dt_prft_rt": "+9.66",
+    "main_stk": "팅크웨어, 에스엘"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 10,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 10,
+  "rows": [
+    {
+      "stk_cd": "084730",
+      "stk_nm": "팅크웨어",
+      "cur_prc": "+5370",
+      "flu_sig": "2",
+      "pred_pre": "+210",
+      "flu_rt": "+4.07",
+      "acc_trde_qty": "24087",
+      "sel_bid": "+5370",
+      "sel_req": "27",
+      "buy_bid": "+5340",
+      "buy_req": "217",
+      "dt_prft_rt_n": "+6.76"
+    },
+    {
+      "stk_cd": "005850",
+      "stk_nm": "에스엘",
+      "cur_prc": "+48100",
+      "flu_sig": "2",
+      "pred_pre": "+1400",
+      "flu_rt": "+3.00",
+      "acc_trde_qty": "232033",
+      "sel_bid": "+48150",
+      "sel_req": "232",
+      "buy_bid": "+48100",
+      "buy_req": "674",
+      "dt_prft_rt_n": "+6.77"
+    },
+    {
+      "stk_cd": "089850",
+      "stk_nm": "유비벨록스",
+      "cur_prc": "+4295",
+      "flu_sig": "2",
+      "pred_pre": "+110",
+      "flu_rt": "+2.63",
+      "acc_trde_qty": "54185",
+      "sel_bid": "+4320",
+      "sel_req": "3",
+      "buy_bid": "+4295",
+      "buy_req": "42",
+      "dt_prft_rt_n": "-0.69"
+    },
+    {
+      "stk_cd": "043370",
+      "stk_nm": "피에이치에이",
+      "cur_prc": "+11720",
+      "flu_sig": "2",
+      "pred_pre": "+210",
+      "flu_rt": "+1.82",
+      "acc_trde_qty": "56949",
+      "sel_bid": "+11720",
+      "sel_req": "16",
+      "buy_bid": "+11680",
+      "buy_req": "525",
+      "dt_prft_rt_n": "+1.12"
+    },
+    {
+      "stk_cd": "060980",
+      "stk_nm": "HL홀딩스",
+      "cur_prc": "+35550",
+      "flu_sig": "2",
+      "pred_pre": "+300",
+      "flu_rt": "+0.85",
+      "acc_trde_qty": "9884",
+      "sel_bid": "+35600",
+      "sel_req": "16",
+      "buy_bid": "+35550",
+      "buy_req": "7",
+      "dt_prft_rt_n": "-0.84"
+    },
+    {
+      "stk_cd": "012330",
+      "stk_nm": "현대모비스",
+      "cur_prc": "-380000",
+      "flu_sig": "5",
+      "pred_pre": "-2000",
+      "flu_rt": "-0.52",
+      "acc_trde_qty": "395487",
+      "sel_bid": "-380000",
+      "sel_req": "151",
+      "buy_bid": "-379500",
+      "buy_req": "192",
+      "dt_prft_rt_n": "+0.53"
+    },
+    {
+      "stk_cd": "012860",
+      "stk_nm": "모베이스전자",
+      "cur_prc": "-2420",
+      "flu_sig": "5",
+      "pred_pre": "-35",
+      "flu_rt": "-1.43",
+      "acc_trde_qty": "2022354",
+      "sel_bid": "-2425",
+      "sel_req": "2401",
+      "buy_bid": "-2420",
+      "buy_req": "765",
+      "dt_prft_rt_n": "+0.83"
+    },
+    {
+      "stk_cd": "064960",
+      "stk_nm": "SNT모티브",
+      "cur_prc": "-26300",
+      "flu_sig": "5",
+      "pred_pre": "-400",
+      "flu_rt": "-1.50",
+      "acc_trde_qty": "18256",
+      "sel_bid": "-26350",
+      "sel_req": "615",
+      "buy_bid": "-26300",
+      "buy_req": "125",
+      "dt_prft_rt_n": "-1.87"
+    },
+    {
+      "stk_cd": "086960",
+      "stk_nm": "MDS테크",
+      "cur_prc": "-2330",
+      "flu_sig": "5",
+      "pred_pre": "-80",
+      "flu_rt": "-3.32",
+      "acc_trde_qty": "218549",
+      "sel_bid": "-2335",
+      "sel_req": "759",
+      "buy_bid": "-2330",
+      "buy_req": "2003",
+      "dt_prft_rt_n": "-2.92"
+    },
+    {
+      "stk_cd": "054450",
+      "stk_nm": "텔레칩스",
+      "cur_prc": "-7700",
+      "flu_sig": "5",
+      "pred_pre": "-300",
+      "flu_rt": "-3.75",
+      "acc_trde_qty": "25050",
+      "sel_bid": "-7730",
+      "sel_req": "37",
+      "buy_bid": "-7680",
+      "buy_req": "5",
+      "dt_prft_rt_n": "-1.28"
+    }
+  ]
+}

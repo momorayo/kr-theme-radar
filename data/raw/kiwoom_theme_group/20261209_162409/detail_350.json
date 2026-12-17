@@ -1,0 +1,87 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T16:24:50+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "350",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "350",
+    "thema_nm": "의료기기_치아",
+    "stk_num": "4",
+    "flu_sig": "5",
+    "flu_rt": "-0.98",
+    "rising_stk_num": "1",
+    "fall_stk_num": "3",
+    "dt_prft_rt": "+4.86",
+    "main_stk": "신흥, 바텍"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 4,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 4,
+  "rows": [
+    {
+      "stk_cd": "004080",
+      "stk_nm": "신흥",
+      "cur_prc": "+13900",
+      "flu_sig": "2",
+      "pred_pre": "+30",
+      "flu_rt": "+0.22",
+      "acc_trde_qty": "3983",
+      "sel_bid": "-13850",
+      "sel_req": "146",
+      "buy_bid": "-13710",
+      "buy_req": "146",
+      "dt_prft_rt_n": "+0.29"
+    },
+    {
+      "stk_cd": "043150",
+      "stk_nm": "바텍",
+      "cur_prc": "-17530",
+      "flu_sig": "5",
+      "pred_pre": "-60",
+      "flu_rt": "-0.34",
+      "acc_trde_qty": "11634",
+      "sel_bid": "17590",
+      "sel_req": "50",
+      "buy_bid": "-17530",
+      "buy_req": "1",
+      "dt_prft_rt_n": "+1.56"
+    },
+    {
+      "stk_cd": "100120",
+      "stk_nm": "뷰웍스",
+      "cur_prc": "-27300",
+      "flu_sig": "5",
+      "pred_pre": "-500",
+      "flu_rt": "-1.80",
+      "acc_trde_qty": "8987",
+      "sel_bid": "-27250",
+      "sel_req": "1",
+      "buy_bid": "-27000",
+      "buy_req": "19",
+      "dt_prft_rt_n": "-1.09"
+    },
+    {
+      "stk_cd": "039840",
+      "stk_nm": "디오",
+      "cur_prc": "-8820",
+      "flu_sig": "5",
+      "pred_pre": "-180",
+      "flu_rt": "-2.00",
+      "acc_trde_qty": "9504",
+      "sel_bid": "-8830",
+      "sel_req": "5",
+      "buy_bid": "-8820",
+      "buy_req": "2",
+      "dt_prft_rt_n": "-0.11"
+    }
+  ]
+}

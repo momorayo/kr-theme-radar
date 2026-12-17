@@ -1,0 +1,64 @@
+{
+  "scope": "T30",
+  "ranking_request": {
+    "path": "/api/v1/sectors/rankings",
+    "rate_group": "SECTOR_DATA_UNSPECIFIED",
+    "attempts": 1,
+    "request_attempt_count": 1,
+    "retry_count": 0,
+    "retries": [],
+    "attempt_details": [
+      {
+        "attempt": 1,
+        "limiter_reported_wait_seconds": 0.0,
+        "limiter_call_seconds": 0.14511270000366494,
+        "token_call_seconds": 0.0024959000293165445,
+        "http_seconds": 0.35502229997655377,
+        "status_code": 200,
+        "retry_after_seconds": null,
+        "response_json_for_status_seconds": 0.0001838000025600195,
+        "record_response_seconds": 0.17867900000419468,
+        "sqlite_write_transactions": 1
+      }
+    ],
+    "final_http_status": 200,
+    "last_attempt": {
+      "attempt": 1,
+      "limiter_reported_wait_seconds": 0.0,
+      "limiter_call_seconds": 0.14511270000366494,
+      "token_call_seconds": 0.0024959000293165445,
+      "http_seconds": 0.35502229997655377,
+      "status_code": 200,
+      "retry_after_seconds": null,
+      "response_json_for_status_seconds": 0.0001838000025600195,
+      "record_response_seconds": 0.17867900000419468,
+      "sqlite_write_transactions": 1
+    },
+    "final_response_json_seconds": 0.0002077000099234283,
+    "rate_limiter_wait_seconds": 0.0,
+    "http_elapsed_seconds": 0.35502229997655377,
+    "client_total_seconds": 0.68173209996894,
+    "total_seconds": 0.68173209996894
+  },
+  "ranking_request_seconds": 0.68173209996894,
+  "member_fetch_wall_seconds": 0.0,
+  "member_http_elapsed_seconds": 0,
+  "member_rate_limiter_wait_seconds": 0,
+  "member_normalize_seconds": 0.0,
+  "cache_read_seconds": 0.00831940007628873,
+  "cache_write_seconds": 0.0,
+  "member_api_calls": 0,
+  "member_cache_hits": 30,
+  "member_cache_misses": 0,
+  "member_requests": [],
+  "token_metrics": [
+    {
+      "source": "shared_token_store",
+      "total_seconds": 0.002462000004015863,
+      "refresh_fetch": {
+        "oauth_request_attempt_count": 0
+      }
+    }
+  ],
+  "total_seconds": 0.6929985000169836
+}

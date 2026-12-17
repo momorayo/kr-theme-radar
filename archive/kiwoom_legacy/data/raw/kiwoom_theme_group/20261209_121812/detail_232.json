@@ -1,0 +1,87 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:46+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "232",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "232",
+    "thema_nm": "운송_육상운송",
+    "stk_num": "4",
+    "flu_sig": "2",
+    "flu_rt": "+1.25",
+    "rising_stk_num": "2",
+    "fall_stk_num": "2",
+    "dt_prft_rt": "+7.54",
+    "main_stk": "현대글로비스, CJ대한통운"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 4,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 4,
+  "rows": [
+    {
+      "stk_cd": "086280",
+      "stk_nm": "현대글로비스",
+      "cur_prc": "+223000",
+      "flu_sig": "2",
+      "pred_pre": "+9000",
+      "flu_rt": "+4.21",
+      "acc_trde_qty": "137982",
+      "sel_bid": "+223500",
+      "sel_req": "391",
+      "buy_bid": "+223000",
+      "buy_req": "435",
+      "dt_prft_rt_n": "+8.25"
+    },
+    {
+      "stk_cd": "000120",
+      "stk_nm": "CJ대한통운",
+      "cur_prc": "+74900",
+      "flu_sig": "2",
+      "pred_pre": "+800",
+      "flu_rt": "+1.08",
+      "acc_trde_qty": "21243",
+      "sel_bid": "+75000",
+      "sel_req": "70",
+      "buy_bid": "+74900",
+      "buy_req": "77",
+      "dt_prft_rt_n": "+0.94"
+    },
+    {
+      "stk_cd": "009180",
+      "stk_nm": "한솔로지스틱스",
+      "cur_prc": "-2930",
+      "flu_sig": "5",
+      "pred_pre": "-5",
+      "flu_rt": "-0.17",
+      "acc_trde_qty": "21453",
+      "sel_bid": "2935",
+      "sel_req": "2592",
+      "buy_bid": "-2930",
+      "buy_req": "660",
+      "dt_prft_rt_n": "+0.51"
+    },
+    {
+      "stk_cd": "002320",
+      "stk_nm": "한진",
+      "cur_prc": "-21200",
+      "flu_sig": "5",
+      "pred_pre": "-100",
+      "flu_rt": "-0.47",
+      "acc_trde_qty": "27950",
+      "sel_bid": "-21250",
+      "sel_req": "45",
+      "buy_bid": "-21150",
+      "buy_req": "66",
+      "dt_prft_rt_n": "-2.30"
+    }
+  ]
+}

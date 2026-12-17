@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Theme Catalyst Analyzer · P3</title>
+<style>
+:root{font-family:Inter,"Malgun Gothic",sans-serif;color:#182230;background:#f4f6fa}
+*{box-sizing:border-box}body{margin:0}.wrap{max-width:1440px;margin:auto;padding:24px}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:20px}
+h1{font-size:25px;margin:0 0 6px}.muted{color:#667085;font-size:13px}
+button,input{font:inherit}button{border:0;border-radius:9px;padding:10px 14px;background:#1d4ed8;color:#fff;cursor:pointer}
+button.secondary{background:#e8edf5;color:#243247}button:disabled{opacity:.5;cursor:wait}
+.layout{display:grid;grid-template-columns:340px 1fr;gap:18px}
+.panel{background:white;border:1px solid #e3e8ef;border-radius:14px;padding:16px;min-width:0}
+.search{width:100%;padding:11px;border:1px solid #d0d5dd;border-radius:9px;margin:10px 0}
+.theme-list{max-height:72vh;overflow:auto}.theme{padding:11px;border-bottom:1px solid #eef1f5;cursor:pointer;border-radius:8px}
+.theme:hover,.theme.active{background:#eef4ff}.theme b{display:block;font-size:14px}.theme small{color:#667085}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}
+.kpi{background:#f7f9fc;border-radius:10px;padding:12px}.kpi strong{display:block;font-size:20px;margin-top:4px}
+.status{display:inline-block;padding:5px 9px;border-radius:20px;background:#fff3d6;color:#925f00;font-size:12px}
+.article{padding:14px 0;border-bottom:1px solid #edf0f4}.article h3{font-size:15px;margin:0 0 6px}.article a{color:#1d4ed8;text-decoration:none}.article p{font-size:13px;color:#596579;line-height:1.5;margin:6px 0}
+.meta{font-size:11px;color:#8791a2}.tag{display:inline-block;background:#eef2f7;border-radius:5px;padding:3px 6px;font-size:11px;margin:3px 3px 0 0}
+.notice{background:#fff8e8;border:1px solid #f5dfaa;padding:12px;border-radius:9px;font-size:13px;line-height:1.5;margin:12px 0}
+.empty{padding:40px;text-align:center;color:#7a8494}.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+@media(max-width:800px){.layout{grid-template-columns:1fr}.theme-list{max-height:280px}.kpis{grid-template-columns:1fr 1fr}}
+</style></head>
+<body><div class="wrap">
+<header><div><h1>Theme Catalyst Analyzer</h1><div class="muted">PROJECT 3 · 테마 상승 원인 분석 · 로컬 데이터</div></div>
+<div class="toolbar"><button class="secondary" onclick="syncData()">P1 데이터 동기화</button><button onclick="refreshThemes()">새로고침</button></div></header>
+<div class="notice">분석 결과는 뉴스·공시의 관련성 후보입니다. 뉴스가 검색됐다는 이유만으로 주가 상승의 원인이라고 확정하지 않습니다. 발표 시각과 주가 반응의 대조가 필요합니다. API 키는 프로젝트 루트의 로컬 .env 파일에만 저장하세요.</div>
+<div class="layout"><section class="panel"><b>테마 목록</b><input class="search" id="search" placeholder="테마명 검색" oninput="renderThemes()"><div class="theme-list" id="themes"><div class="empty">데이터를 불러오는 중...</div></div></section>
+<section class="panel"><div id="detail"><div class="empty">왼쪽에서 테마를 선택하세요.</div></div></section></div>
+</div>
+<script>
+let themes=[], selected="";
+async function loadHealth(){try{const h=await api("/api/health");console.info("P3 상태",h)}catch(e){console.warn(e.message)}}
+async function api(url,opts){const r=await fetch(url,opts);const j=await r.json();if(!r.ok)throw new Error(j.message||"요청 실패");return j}
+async function refreshThemes(){try{themes=(await api("/api/themes")).themes;renderThemes()}catch(e){alert(e.message)}}
+function renderThemes(){const q=document.getElementById("search").value.toLowerCase();const box=document.getElementById("themes");const rows=themes.filter(t=>t.theme_name.toLowerCase().includes(q));box.innerHTML=rows.map(t=>`<div class="theme ${selected===t.theme_code?'active':''}" data-code="${esc(t.theme_code)}"><b>${esc(t.theme_name)}</b><small>종목 ${t.member_count} · 관련 자료 ${t.article_count}</small></div>`).join("")||'<div class="empty">테마가 없습니다.</div>'}
+document.getElementById("themes").addEventListener("click",e=>{const row=e.target.closest(".theme[data-code]");if(row)selectTheme(row.dataset.code)})
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+async function syncData(){try{const r=await api("/api/sync");alert(r.message||`동기화 완료 · ${r.rows}행`);await refreshThemes()}catch(e){alert(e.message)}}
+async function selectTheme(code){selected=code;renderThemes();await loadDetail()}
+async function loadDetail(){const d=await api("/api/theme?code="+encodeURIComponent(selected));const t=d.theme;if(!t){document.getElementById("detail").innerHTML='<div class="empty">테마 데이터가 없습니다.</div>';return}
+const articles=d.articles||[];document.getElementById("detail").innerHTML=`
+<div class="toolbar" style="justify-content:space-between"><div><h2 style="margin:0 0 5px">${esc(t.theme_name)}</h2><span class="muted">테마 코드 ${esc(t.theme_code)}</span></div><button id="collect" onclick="collectNews()">뉴스·공시 수집 및 분석</button></div>
+<div class="kpis"><div class="kpi"><span class="muted">구성 종목</span><strong>${d.members.length}</strong></div><div class="kpi"><span class="muted">저장된 자료</span><strong>${articles.length}</strong></div><div class="kpi"><span class="muted">원인 판정</span><strong style="font-size:15px">${esc(d.cause_status)}</strong></div></div>
+<div class="notice">${esc(d.cause_explanation)}</div>
+<h3>구성 종목</h3><div>${d.members.map(m=>`<span class="tag">${esc(m.stock_name)} (${esc(m.stock_code)})</span>`).join("")}</div>
+<h3 style="margin-top:22px">관련 뉴스·공시</h3><div id="articles">${articles.map(articleHtml).join("")||'<div class="empty">아직 수집된 자료가 없습니다. 위 버튼으로 검색하세요.</div>'}</div>`}
+function articleHtml(a){const x=a.analysis||{};const cats=(x.categories||[]).map(c=>c.category).join(" · ");const href=/^https?:\/\//i.test(a.url||"")?a.url:"#";return `<div class="article"><h3><a href="${esc(href)}" target="_blank" rel="noopener">${esc(a.title)}</a></h3><div class="meta">${esc(a.provider)} · ${esc(a.source_type)} · 발표시각 ${esc(a.published_at||"미확인")} · 관련도 ${esc(x.relevance||a.relevance||"미평가")}</div><p>${esc(a.description||"")}</p>${cats?`<span class="tag">${esc(cats)}</span>`:""}${(x.matched_stocks||[]).map(s=>`<span class="tag">${esc(s)} 언급</span>`).join("")}<div class="meta">${esc(x.reason_note||"")}</div></div>`}
+async function collectNews(){const b=document.getElementById("collect");b.disabled=true;b.textContent="검색 중...";try{const r=await api("/api/collect?code="+encodeURIComponent(selected),{method:"POST"});if(!r.ok)throw new Error(r.message);await loadHealth();refreshThemes();await loadDetail();let msg=`검색 결과 ${r.fetched}건 · 신규 저장 ${r.new_saved}건 · 상태 ${r.status||"확인 필요"}`;if(r.errors?.length)msg+="\\n일부 오류: "+r.errors.join("\\n");alert(msg)}catch(e){alert(e.message)}finally{const btn=document.getElementById("collect");if(btn){btn.disabled=false;btn.textContent="뉴스·공시 수집 및 분석"}}}
+loadHealth();refreshThemes();
+</script></body></html>

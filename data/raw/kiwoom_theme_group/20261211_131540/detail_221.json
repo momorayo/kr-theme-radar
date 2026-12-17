@@ -1,0 +1,73 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-11T13:15:55+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "221",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "221",
+    "thema_nm": "조선_해양플랜트기자재",
+    "stk_num": "3",
+    "flu_sig": "5",
+    "flu_rt": "-3.43",
+    "rising_stk_num": "0",
+    "fall_stk_num": "3",
+    "dt_prft_rt": "+6.54",
+    "main_stk": "오리엔탈정공, 대양전기공업"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 3,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 3,
+  "rows": [
+    {
+      "stk_cd": "014940",
+      "stk_nm": "오리엔탈정공",
+      "cur_prc": "-3450",
+      "flu_sig": "5",
+      "pred_pre": "-45",
+      "flu_rt": "-1.29",
+      "acc_trde_qty": "47188",
+      "sel_bid": "-3450",
+      "sel_req": "262",
+      "buy_bid": "-3445",
+      "buy_req": "873",
+      "dt_prft_rt_n": "-0.58"
+    },
+    {
+      "stk_cd": "108380",
+      "stk_nm": "대양전기공업",
+      "cur_prc": "-17050",
+      "flu_sig": "5",
+      "pred_pre": "-760",
+      "flu_rt": "-4.27",
+      "acc_trde_qty": "33045",
+      "sel_bid": "-17060",
+      "sel_req": "59",
+      "buy_bid": "-17050",
+      "buy_req": "335",
+      "dt_prft_rt_n": "-3.45"
+    },
+    {
+      "stk_cd": "100090",
+      "stk_nm": "SK오션플랜트",
+      "cur_prc": "-9700",
+      "flu_sig": "5",
+      "pred_pre": "-480",
+      "flu_rt": "-4.72",
+      "acc_trde_qty": "190875",
+      "sel_bid": "-9700",
+      "sel_req": "2390",
+      "buy_bid": "-9690",
+      "buy_req": "1102",
+      "dt_prft_rt_n": "0.00"
+    }
+  ]
+}

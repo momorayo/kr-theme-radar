@@ -1,0 +1,101 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-11T13:16:03+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "501",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "501",
+    "thema_nm": "FPCB(연성회로기판)",
+    "stk_num": "5",
+    "flu_sig": "5",
+    "flu_rt": "-3.54",
+    "rising_stk_num": "1",
+    "fall_stk_num": "4",
+    "dt_prft_rt": "+4.33",
+    "main_stk": "비에이치, 이녹스"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 5,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 5,
+  "rows": [
+    {
+      "stk_cd": "090460",
+      "stk_nm": "비에이치",
+      "cur_prc": "+16370",
+      "flu_sig": "2",
+      "pred_pre": "+50",
+      "flu_rt": "+0.31",
+      "acc_trde_qty": "211124",
+      "sel_bid": "+16380",
+      "sel_req": "99",
+      "buy_bid": "+16370",
+      "buy_req": "152",
+      "dt_prft_rt_n": "+2.50"
+    },
+    {
+      "stk_cd": "088390",
+      "stk_nm": "이녹스",
+      "cur_prc": "-5930",
+      "flu_sig": "5",
+      "pred_pre": "-120",
+      "flu_rt": "-1.98",
+      "acc_trde_qty": "3485",
+      "sel_bid": "-5940",
+      "sel_req": "8",
+      "buy_bid": "-5920",
+      "buy_req": "5",
+      "dt_prft_rt_n": "-3.58"
+    },
+    {
+      "stk_cd": "085670",
+      "stk_nm": "뉴프렉스",
+      "cur_prc": "-3055",
+      "flu_sig": "5",
+      "pred_pre": "-145",
+      "flu_rt": "-4.53",
+      "acc_trde_qty": "292388",
+      "sel_bid": "-3070",
+      "sel_req": "19",
+      "buy_bid": "-3060",
+      "buy_req": "151",
+      "dt_prft_rt_n": "-7.00"
+    },
+    {
+      "stk_cd": "131400",
+      "stk_nm": "이브이첨단소재",
+      "cur_prc": "-6490",
+      "flu_sig": "5",
+      "pred_pre": "-330",
+      "flu_rt": "-4.84",
+      "acc_trde_qty": "13032",
+      "sel_bid": "-6500",
+      "sel_req": "118",
+      "buy_bid": "-6480",
+      "buy_req": "132",
+      "dt_prft_rt_n": "-5.12"
+    },
+    {
+      "stk_cd": "051370",
+      "stk_nm": "인터플렉스",
+      "cur_prc": "-5320",
+      "flu_sig": "5",
+      "pred_pre": "-380",
+      "flu_rt": "-6.67",
+      "acc_trde_qty": "67120",
+      "sel_bid": "-5340",
+      "sel_req": "445",
+      "buy_bid": "-5310",
+      "buy_req": "956",
+      "dt_prft_rt_n": "-6.50"
+    }
+  ]
+}

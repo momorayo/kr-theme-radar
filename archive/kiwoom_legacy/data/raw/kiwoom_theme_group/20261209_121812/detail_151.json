@@ -1,0 +1,157 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:25+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "151",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "151",
+    "thema_nm": "합성섬유_원료",
+    "stk_num": "9",
+    "flu_sig": "2",
+    "flu_rt": "+0.57",
+    "rising_stk_num": "5",
+    "fall_stk_num": "3",
+    "dt_prft_rt": "+15.95",
+    "main_stk": "카프로, 효성"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 9,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 9,
+  "rows": [
+    {
+      "stk_cd": "006380",
+      "stk_nm": "카프로",
+      "cur_prc": "+162",
+      "flu_sig": "2",
+      "pred_pre": "+5",
+      "flu_rt": "+3.18",
+      "acc_trde_qty": "5661",
+      "sel_bid": "+168",
+      "sel_req": "150",
+      "buy_bid": "+161",
+      "buy_req": "153",
+      "dt_prft_rt_n": "+3.18"
+    },
+    {
+      "stk_cd": "004800",
+      "stk_nm": "효성",
+      "cur_prc": "+154500",
+      "flu_sig": "2",
+      "pred_pre": "+4600",
+      "flu_rt": "+3.07",
+      "acc_trde_qty": "39788",
+      "sel_bid": "+154500",
+      "sel_req": "22",
+      "buy_bid": "+154400",
+      "buy_req": "18",
+      "dt_prft_rt_n": "+2.39"
+    },
+    {
+      "stk_cd": "010950",
+      "stk_nm": "S-Oil",
+      "cur_prc": "+102800",
+      "flu_sig": "2",
+      "pred_pre": "+2000",
+      "flu_rt": "+1.98",
+      "acc_trde_qty": "76714",
+      "sel_bid": "+102900",
+      "sel_req": "538",
+      "buy_bid": "+102800",
+      "buy_req": "31",
+      "dt_prft_rt_n": "+1.68"
+    },
+    {
+      "stk_cd": "003240",
+      "stk_nm": "태광산업",
+      "cur_prc": "+1070000",
+      "flu_sig": "2",
+      "pred_pre": "+15000",
+      "flu_rt": "+1.42",
+      "acc_trde_qty": "2719",
+      "sel_bid": "+1077000",
+      "sel_req": "13",
+      "buy_bid": "+1071000",
+      "buy_req": "2",
+      "dt_prft_rt_n": "+8.85"
+    },
+    {
+      "stk_cd": "078930",
+      "stk_nm": "GS",
+      "cur_prc": "+91500",
+      "flu_sig": "2",
+      "pred_pre": "+100",
+      "flu_rt": "+0.11",
+      "acc_trde_qty": "176255",
+      "sel_bid": "+91500",
+      "sel_req": "205",
+      "buy_bid": "-91300",
+      "buy_req": "30",
+      "dt_prft_rt_n": "-0.33"
+    },
+    {
+      "stk_cd": "096770",
+      "stk_nm": "SK이노베이션",
+      "cur_prc": "-99000",
+      "flu_sig": "5",
+      "pred_pre": "-100",
+      "flu_rt": "-0.10",
+      "acc_trde_qty": "126709",
+      "sel_bid": "-99000",
+      "sel_req": "9",
+      "buy_bid": "-98900",
+      "buy_req": "255",
+      "dt_prft_rt_n": "+1.75"
+    },
+    {
+      "stk_cd": "011170",
+      "stk_nm": "롯데케미칼",
+      "cur_prc": "-49150",
+      "flu_sig": "5",
+      "pred_pre": "-550",
+      "flu_rt": "-1.11",
+      "acc_trde_qty": "36080",
+      "sel_bid": "-49200",
+      "sel_req": "23",
+      "buy_bid": "-49150",
+      "buy_req": "11",
+      "dt_prft_rt_n": "+7.79"
+    },
+    {
+      "stk_cd": "104480",
+      "stk_nm": "티케이케미칼",
+      "cur_prc": "-1975",
+      "flu_sig": "5",
+      "pred_pre": "-25",
+      "flu_rt": "-1.25",
+      "acc_trde_qty": "232192",
+      "sel_bid": "-1975",
+      "sel_req": "655",
+      "buy_bid": "-1970",
+      "buy_req": "252",
+      "dt_prft_rt_n": "+0.46"
+    },
+    {
+      "stk_cd": "079980",
+      "stk_nm": "휴비스",
+      "cur_prc": "-1598",
+      "flu_sig": "5",
+      "pred_pre": "-34",
+      "flu_rt": "-2.08",
+      "acc_trde_qty": "32216",
+      "sel_bid": "-1599",
+      "sel_req": "391",
+      "buy_bid": "-1598",
+      "buy_req": "53",
+      "dt_prft_rt_n": "-1.30"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T16:24:18+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "481",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "481",
+    "thema_nm": "통신장비",
+    "stk_num": "9",
+    "flu_sig": "5",
+    "flu_rt": "-1.16",
+    "rising_stk_num": "4",
+    "fall_stk_num": "4",
+    "dt_prft_rt": "+17.37",
+    "main_stk": "아이티센씨티에스, 기산텔레콤"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 9,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 9,
+  "rows": [
+    {
+      "stk_cd": "031820",
+      "stk_nm": "아이티센씨티에스",
+      "cur_prc": "+6400",
+      "flu_sig": "2",
+      "pred_pre": "+340",
+      "flu_rt": "+5.61",
+      "acc_trde_qty": "372605",
+      "sel_bid": "+6430",
+      "sel_req": "50",
+      "buy_bid": "+6400",
+      "buy_req": "4",
+      "dt_prft_rt_n": "+7.38"
+    },
+    {
+      "stk_cd": "035460",
+      "stk_nm": "기산텔레콤",
+      "cur_prc": "+1972",
+      "flu_sig": "2",
+      "pred_pre": "+49",
+      "flu_rt": "+2.55",
+      "acc_trde_qty": "30683",
+      "sel_bid": "+1962",
+      "sel_req": "18",
+      "buy_bid": "-1894",
+      "buy_req": "147",
+      "dt_prft_rt_n": "+1.70"
+    },
+    {
+      "stk_cd": "088800",
+      "stk_nm": "에이스테크",
+      "cur_prc": "+1990",
+      "flu_sig": "2",
+      "pred_pre": "+33",
+      "flu_rt": "+1.69",
+      "acc_trde_qty": "76850",
+      "sel_bid": "+1989",
+      "sel_req": "673",
+      "buy_bid": "-1953",
+      "buy_req": "1100",
+      "dt_prft_rt_n": "+1.48"
+    },
+    {
+      "stk_cd": "093920",
+      "stk_nm": "서원인텍",
+      "cur_prc": "+4400",
+      "flu_sig": "2",
+      "pred_pre": "+55",
+      "flu_rt": "+1.27",
+      "acc_trde_qty": "10613",
+      "sel_bid": "+4400",
+      "sel_req": "2",
+      "buy_bid": "-4330",
+      "buy_req": "1",
+      "dt_prft_rt_n": "+1.62"
+    },
+    {
+      "stk_cd": "038950",
+      "stk_nm": "파인디지털",
+      "cur_prc": "2950",
+      "flu_sig": "3",
+      "pred_pre": "0",
+      "flu_rt": "0.00",
+      "acc_trde_qty": "3042",
+      "sel_bid": "0",
+      "sel_req": "0",
+      "buy_bid": "2950",
+      "buy_req": "1",
+      "dt_prft_rt_n": "-1.17"
+    },
+    {
+      "stk_cd": "033790",
+      "stk_nm": "피노",
+      "cur_prc": "-7450",
+      "flu_sig": "5",
+      "pred_pre": "-150",
+      "flu_rt": "-1.97",
+      "acc_trde_qty": "456996",
+      "sel_bid": "-7470",
+      "sel_req": "319",
+      "buy_bid": "-7450",
+      "buy_req": "415",
+      "dt_prft_rt_n": "+1.92"
+    },
+    {
+      "stk_cd": "073540",
+      "stk_nm": "에프알텍",
+      "cur_prc": "-2180",
+      "flu_sig": "5",
+      "pred_pre": "-45",
+      "flu_rt": "-2.02",
+      "acc_trde_qty": "6131",
+      "sel_bid": "-2220",
+      "sel_req": "44",
+      "buy_bid": "-2180",
+      "buy_req": "1008",
+      "dt_prft_rt_n": "+2.83"
+    },
+    {
+      "stk_cd": "032500",
+      "stk_nm": "케이엠더블유",
+      "cur_prc": "-22000",
+      "flu_sig": "5",
+      "pred_pre": "-2050",
+      "flu_rt": "-8.52",
+      "acc_trde_qty": "575627",
+      "sel_bid": "-22000",
+      "sel_req": "31",
+      "buy_bid": "-21950",
+      "buy_req": "1079",
+      "dt_prft_rt_n": "-1.79"
+    },
+    {
+      "stk_cd": "073490",
+      "stk_nm": "LIG아큐버",
+      "cur_prc": "-40500",
+      "flu_sig": "5",
+      "pred_pre": "-4050",
+      "flu_rt": "-9.09",
+      "acc_trde_qty": "334439",
+      "sel_bid": "-40700",
+      "sel_req": "437",
+      "buy_bid": "-40450",
+      "buy_req": "97",
+      "dt_prft_rt_n": "-7.64"
+    }
+  ]
+}

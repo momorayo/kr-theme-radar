@@ -1,0 +1,129 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-11T13:16:18+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "280",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "280",
+    "thema_nm": "미디어_방송광고",
+    "stk_num": "7",
+    "flu_sig": "5",
+    "flu_rt": "-0.78",
+    "rising_stk_num": "2",
+    "fall_stk_num": "5",
+    "dt_prft_rt": "+0.60",
+    "main_stk": "YTN, SBS"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 7,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 7,
+  "rows": [
+    {
+      "stk_cd": "040300",
+      "stk_nm": "YTN",
+      "cur_prc": "+2390",
+      "flu_sig": "2",
+      "pred_pre": "+15",
+      "flu_rt": "+0.63",
+      "acc_trde_qty": "50975",
+      "sel_bid": "+2390",
+      "sel_req": "381",
+      "buy_bid": "+2380",
+      "buy_req": "903",
+      "dt_prft_rt_n": "+0.42"
+    },
+    {
+      "stk_cd": "034120",
+      "stk_nm": "SBS",
+      "cur_prc": "+13240",
+      "flu_sig": "2",
+      "pred_pre": "+80",
+      "flu_rt": "+0.61",
+      "acc_trde_qty": "6017",
+      "sel_bid": "+13250",
+      "sel_req": "144",
+      "buy_bid": "+13240",
+      "buy_req": "2",
+      "dt_prft_rt_n": "0.00"
+    },
+    {
+      "stk_cd": "058400",
+      "stk_nm": "KNN",
+      "cur_prc": "-6180",
+      "flu_sig": "5",
+      "pred_pre": "-20",
+      "flu_rt": "-0.32",
+      "acc_trde_qty": "6359",
+      "sel_bid": "-6180",
+      "sel_req": "84",
+      "buy_bid": "-6130",
+      "buy_req": "120",
+      "dt_prft_rt_n": "+0.16"
+    },
+    {
+      "stk_cd": "033830",
+      "stk_nm": "티비씨",
+      "cur_prc": "-1674",
+      "flu_sig": "5",
+      "pred_pre": "-8",
+      "flu_rt": "-0.48",
+      "acc_trde_qty": "9779",
+      "sel_bid": "-1677",
+      "sel_req": "1193",
+      "buy_bid": "-1673",
+      "buy_req": "1",
+      "dt_prft_rt_n": "-1.06"
+    },
+    {
+      "stk_cd": "036420",
+      "stk_nm": "콘텐트리중앙",
+      "cur_prc": "-1437",
+      "flu_sig": "5",
+      "pred_pre": "-11",
+      "flu_rt": "-0.76",
+      "acc_trde_qty": "5198",
+      "sel_bid": "-1437",
+      "sel_req": "71",
+      "buy_bid": "-1423",
+      "buy_req": "15",
+      "dt_prft_rt_n": "-1.84"
+    },
+    {
+      "stk_cd": "052220",
+      "stk_nm": "iMBC",
+      "cur_prc": "-1413",
+      "flu_sig": "5",
+      "pred_pre": "-27",
+      "flu_rt": "-1.88",
+      "acc_trde_qty": "20730",
+      "sel_bid": "-1414",
+      "sel_req": "107",
+      "buy_bid": "-1403",
+      "buy_req": "284",
+      "dt_prft_rt_n": "-2.48"
+    },
+    {
+      "stk_cd": "030000",
+      "stk_nm": "제일기획",
+      "cur_prc": "-18950",
+      "flu_sig": "5",
+      "pred_pre": "-650",
+      "flu_rt": "-3.32",
+      "acc_trde_qty": "950013",
+      "sel_bid": "-18960",
+      "sel_req": "577",
+      "buy_bid": "-18950",
+      "buy_req": "327",
+      "dt_prft_rt_n": "-3.90"
+    }
+  ]
+}

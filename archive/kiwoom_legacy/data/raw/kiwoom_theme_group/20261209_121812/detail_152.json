@@ -1,0 +1,59 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:19+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "152",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "152",
+    "thema_nm": "합성고무",
+    "stk_num": "2",
+    "flu_sig": "2",
+    "flu_rt": "+2.64",
+    "rising_stk_num": "1",
+    "fall_stk_num": "1",
+    "dt_prft_rt": "+18.80",
+    "main_stk": "LG화학, 금호석유화학"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 2,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 2,
+  "rows": [
+    {
+      "stk_cd": "051910",
+      "stk_nm": "LG화학",
+      "cur_prc": "+261500",
+      "flu_sig": "2",
+      "pred_pre": "+14000",
+      "flu_rt": "+5.66",
+      "acc_trde_qty": "175433",
+      "sel_bid": "+262000",
+      "sel_req": "1060",
+      "buy_bid": "+261500",
+      "buy_req": "67",
+      "dt_prft_rt_n": "+15.96"
+    },
+    {
+      "stk_cd": "011780",
+      "stk_nm": "금호석유화학",
+      "cur_prc": "-100700",
+      "flu_sig": "5",
+      "pred_pre": "-600",
+      "flu_rt": "-0.59",
+      "acc_trde_qty": "15466",
+      "sel_bid": "-100700",
+      "sel_req": "29",
+      "buy_bid": "-100500",
+      "buy_req": "12",
+      "dt_prft_rt_n": "+4.57"
+    }
+  ]
+}

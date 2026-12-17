@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KR Theme Performance Analyzer</title>
+<style>
+:root{--bg:#0b1020;--panel:#131d30;--line:#293750;--text:#edf3ff;--muted:#9aabc5;--blue:#70a7ff;--green:#45d6a0;--red:#ff7d8d}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 15% 0,#172647 0,transparent 35%),var(--bg);color:var(--text);font:14px/1.5 Inter,"Malgun Gothic",sans-serif}.wrap{max-width:1500px;margin:auto;padding:28px}.top{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-bottom:22px}.eyebrow{color:var(--blue);font-size:11px;letter-spacing:.16em;font-weight:800}.title{font-size:28px;font-weight:800;margin:4px 0}.sub,.muted{color:var(--muted)}button{border:0;border-radius:10px;background:var(--blue);color:#071225;font-weight:800;padding:11px 16px;cursor:pointer}button:disabled{opacity:.5;cursor:wait}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:14px}.card,.panel{background:linear-gradient(145deg,#17233a,#111a2b);border:1px solid var(--line);border-radius:16px}.card{padding:16px}.label{font-size:12px;color:var(--muted)}.num{font-size:26px;font-weight:800;margin-top:4px}.layout{display:grid;grid-template-columns:1fr;gap:14px}.panel{overflow:hidden}.panel-head{padding:16px 18px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.search-row{display:flex;gap:7px;align-items:center}.search-row .search{min-width:180px}.search-row button{white-space:nowrap}.controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.search,select{background:#0d1628;border:1px solid var(--line);border-radius:9px;color:var(--text);padding:10px 12px}.table-wrap{overflow:auto;max-height:70vh}table{width:100%;border-collapse:collapse;min-width:1040px}th,td{padding:11px 12px;border-bottom:1px solid #25334a;text-align:right;white-space:nowrap}th{color:var(--muted);font-size:12px;position:sticky;top:0;background:#131d30;cursor:pointer}td:first-child,th:first-child,td:nth-child(2),th:nth-child(2){text-align:left}tbody tr:hover{background:#1c2a42}.positive{color:var(--green)}.negative{color:var(--red)}.stock-link{color:#9fc2ff;text-decoration:none;font-weight:700}.stock-link:hover{text-decoration:underline;color:#d4e4ff}.pill{display:inline-block;background:#202f49;border:1px solid #334866;border-radius:99px;padding:4px 8px;color:#bcd0ee;font-size:11px}.status{margin-top:14px;padding:12px 15px;background:#101a2b;border:1px solid var(--line);border-radius:12px;color:var(--muted);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}.detail{padding:16px 18px;border-top:1px solid var(--line);display:none}.detail table{min-width:650px}.detail th,.detail td{position:static}.small{font-size:12px}.note{padding:13px 16px;color:var(--muted);font-size:12px}.empty{padding:35px;text-align:center;color:var(--muted)}@media(max-width:850px){.wrap{padding:15px}.top{align-items:flex-start;flex-direction:column}.cards{grid-template-columns:repeat(2,1fr)}.title{font-size:23px}}
+.range-controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 16px;padding:12px 14px;background:var(--panel);border:1px solid var(--line);border-radius:12px}.range-btn{background:#243653;color:var(--text);border:1px solid #3a5278;padding:8px 16px;border-radius:8px;font-weight:800;cursor:pointer}.range-btn.active{background:var(--blue);color:#071326;border-color:var(--blue)}.range-btn:disabled{opacity:.45;cursor:wait}
+.admin-panel{margin:0 0 18px;padding:16px 18px;background:linear-gradient(145deg,#17233a,#111a2b);border:1px solid var(--line);border-radius:16px}.admin-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px}.admin-actions{display:flex;gap:8px;flex-wrap:wrap}.admin-actions button{padding:9px 13px}.admin-actions .secondary{background:#243653;color:var(--text);border:1px solid #3a5278}.admin-actions .danger{background:#512b3b;color:#ffe1e6;border:1px solid #854556}.admin-state{padding:10px 12px;background:#0d1628;border:1px solid var(--line);border-radius:9px;color:var(--muted)}.admin-state strong{color:var(--text)}.admin-actions button:disabled{opacity:.5;cursor:wait}
+</style></head><body><main class="wrap">
+<header class="top"><div><div class="eyebrow">KR THEME ROTATION RADAR · PROJECT 02</div><div class="title">테마 등락 분석기</div><div class="sub">토스 공식 섹터 랭킹으로 상위 테마를 찾고, 해당 테마 구성 종목의 현재가만 조회합니다.</div></div></header>
+<section class="admin-panel" aria-label="P2 관리 기능"><div class="admin-head"><div><b>P2 관리 기능</b><div class="small muted">전일 종가 대상은 마지막 P1 테마 마스터 기준입니다. 최신 구성으로 사전 수집하려면 테마를 먼저 갱신하세요.</div></div><div class="admin-actions"><button type="button" class="secondary" id="refreshThemesBtn" onclick="runAdminTask('/api/admin/theme-refresh')">테마 갱신하기</button><button type="button" class="secondary" id="prefetchClosesBtn" onclick="runAdminTask('/api/admin/previous-closes')">전일종가 불러오기</button><button type="button" class="danger" id="clearCacheBtn" onclick="clearDailyCache()">테스트용 캐시 지우기</button></div></div><div class="admin-state"><strong id="adminMessage">관리 기능 상태 확인 중</strong><div class="small" id="adminDetails"></div></div></section>
+<section class="cards">
+<div class="card"><div class="label">분석 테마</div><div class="num" id="themeCount">—</div></div>
+<div class="card"><div class="label">고유 종목</div><div class="num" id="stockCount">—</div></div>
+<div class="card"><div class="label">테마-종목 연결</div><div class="num" id="mappingCount">—</div></div>
+<div class="card"><div class="label">분석 기준 시각</div><div class="num" id="asOf" style="font-size:16px">—</div></div>
+</section>
+<section class="panel">
+<div class="range-controls" aria-label="분석 대상 테마 범위"><span class="small muted">분석 범위</span><button type="button" class="range-btn" data-scope="T10" onclick="recalculate('T10')">T10</button><button type="button" class="range-btn" data-scope="T30" onclick="recalculate('T30')">T30</button><button type="button" class="range-btn" data-scope="T50" onclick="recalculate('T50')">T50</button><button type="button" class="range-btn" data-scope="ALL" onclick="recalculate('ALL')">전체 랭킹</button><span class="small muted" id="scopeLabel">분석 범위를 선택하세요. · 전체 랭킹은 최대 100개</span></div>
+<div class="panel-head"><div><b>토스 상위 테마 순위</b><div class="small muted">토스 섹터 랭킹 기준 · 행을 누르면 구성 종목별 현재가와 등락률을 확인합니다.</div></div><div class="controls"><div class="search-row"><input id="search" class="search" placeholder="테마명·테마코드·회사명 검색" onkeydown="if(event.key==='Enter'){applySearch()}"><button type="button" onclick="applySearch()">검색</button></div><select id="sort" onchange="render()"><option value="return">토스 테마 순위</option><option value="amount">거래대금 순</option></select></div></div>
+<div class="table-wrap"><table><thead><tr><th>순위</th><th>테마</th><th>테마 등락률</th><th>구성 종목 평균</th><th>상승 비율</th><th>거래대금</th><th>구성 종목</th><th>현재가 수신</th></tr></thead><tbody id="rows"></tbody></table><div class="empty" id="empty">분석 데이터를 불러오는 중입니다.</div></div>
+<div class="detail" id="detail"><div class="panel-head" style="padding:0 0 12px;border:0"><div><b id="detailTitle">종목 상세</b><div class="small muted" id="detailSub"></div></div><button onclick="closeDetail()" style="padding:7px 11px">닫기</button></div><div class="table-wrap" style="max-height:360px"><table><thead><tr><th>종목코드</th><th>종목명</th><th>현재가</th><th>개별 등락률</th><th>시세 기준시각</th><th>상태</th></tr></thead><tbody id="members"></tbody></table></div></div>
+<div class="note">테마 순위·등락률은 토스 공식 섹터 랭킹(TOP_GAINERS, KR, 1d)을 사용합니다. 구성 종목의 현재가와 시세 기준시각은 /api/v1/prices 응답을 표시합니다. 개별 등락률은 분석 완료 후 백그라운드에서 화면 대상 테마의 중복 제거 종목을 공유 API 제한 안에서 최대 4개 작업자로 조회하고, 진행 중 구성 종목 평균과 상승 비율을 갱신합니다. 테마 상세를 열어도 별도 중복 호출하지 않으며 종목별·거래일별 캐시를 재사용합니다. 시세 기준시각은 초를 제외하고 분까지만 표시합니다. 중복 종목은 시세를 한 번만 조회하고 각 테마에는 각각 연결합니다. ALL은 300개 분류 전체가 아니라 섹터 랭킹 응답 전체(최대 100개)입니다.</div>
+</section>
+<div class="status"><span id="status">분석 결과 로딩 중</span><span id="source"></span></div>
+</main><script>
+let result=null, appliedQuery="", activeScope=null, detailRequestSeq=0, memberWatchToken=0;
+const num=n=>Number(n||0).toLocaleString("ko-KR");
+const pct=n=>n==null?"—":`${n>=0?"+":""}${Number(n).toFixed(2)}%`;
+const ratio=n=>n==null?"—":`${Number(n).toFixed(1)}%`;
+const cls=n=>n>0?"positive":n<0?"negative":"";
+function minuteTime(value){if(!value)return "—";const s=String(value);const iso=s.match(/^(\d{4}-\d{2}-\d{2})[T ](\d{2}:\d{2})/);if(iso)return `${iso[1]} ${iso[2]}`;return s.replace(/(:\d{2}):\d{2}(?=([+Z]|$))/,"$1");}
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function render(){
+ if(!result)return;
+ const q=appliedQuery, mode=document.getElementById("sort").value;
+ let items=result.themes.filter(t=>t.name.toLowerCase().includes(q)||t.code.toLowerCase().includes(q)||t.members.some(m=>m.name.toLowerCase().includes(q)||m.code.toLowerCase().includes(q)));
+ items.sort((a,b)=>mode==="amount"?(b.trading_amount??-1)-(a.trading_amount??-1):a.source_rank-b.source_rank);
+ document.getElementById("rows").innerHTML=items.map((t,i)=>`<tr onclick="showDetail('${t.code}')" style="cursor:pointer"><td>${t.source_rank}</td><td>${esc(t.name)} <span class="pill">${t.member_count}종목</span></td><td class="${cls(t.sector_change_pct)}"><b>${pct(t.sector_change_pct)}</b></td><td class="${cls(t.member_mean_return)}">${pct(t.member_mean_return)}</td><td>${ratio(t.up_ratio)}</td><td>${t.trading_amount==null?"—":num(t.trading_amount)+"원"}</td><td>${num(t.member_count)}</td><td>${num(t.valid_count)} / ${num(t.member_count)}</td></tr>`).join("");
+ document.getElementById("empty").style.display=items.length?"none":"block";
+ document.getElementById("empty").textContent="검색 결과가 없습니다.";
+}
+function applySearch(){appliedQuery=document.getElementById("search").value.trim().toLowerCase();render()}
+async function showDetail(code){
+ const t=result?.themes.find(x=>x.code===code);if(!t)return;
+ const requestSeq=++detailRequestSeq;
+ document.getElementById("detail").style.display="block";document.getElementById("detailTitle").textContent=t.name;document.getElementById("detailTitle").dataset.code=t.code;
+ document.getElementById("detailSub").textContent=`테마코드 ${t.code} · 구성 ${t.member_count}개 · 개별 등락률 조회 중… · 토스 순위 ${t.source_rank}위`;
+ const ms=[...t.members].sort((a,b)=>a.name.localeCompare(b.name,"ko"));
+ const drawMembers=()=>{document.getElementById("members").innerHTML=ms.map(m=>`<tr><td>${esc(m.code)}</td><td><a class="stock-link" href="https://finance.naver.com/item/main.naver?code=${encodeURIComponent(m.code)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">${esc(m.name)}</a></td><td>${m.price==null?"—":num(m.price)+(m.currency==="KRW"?"원":" "+esc(m.currency))}</td><td class="${cls(m.change_pct)}">${pct(m.change_pct)}</td><td>${esc(minuteTime(m.timestamp))}</td><td>${esc(m.return_status||m.quote_status||"missing")}</td></tr>`).join("");};
+ drawMembers();
+ document.getElementById("detail").scrollIntoView({behavior:"smooth",block:"nearest"});
+ try{
+  const response=await fetch("/api/member-returns",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({theme_code:t.code}),cache:"no-store"});
+  const payload=await response.json();
+  if(!response.ok)throw new Error(payload.error||"개별 등락률 조회 실패");
+  if(requestSeq!==detailRequestSeq)return;
+  for(const m of ms){
+   const item=payload.returns?.[m.code];
+   if(item){m.change_pct=item.change_pct;m.return_status=item.status;m.previous_close=item.previous_close;m.previous_session=item.previous_session;}
+   else{m.change_pct=null;m.return_status="no_return_data";}
+  }
+  // Reflect the lazy constituent-return calculation in the ranking row immediately.
+  if(payload.summary){
+   Object.assign(t,payload.summary);
+   render();
+  }
+  document.getElementById("detailSub").textContent=`테마코드 ${t.code} · 구성 ${t.member_count}개 · 등락률 확인 ${payload.success_count??0}개 · 평균 ${pct(t.member_mean_return)} · 상승 비율 ${ratio(t.up_ratio)} · 전일 종가 대비 · 토스 순위 ${t.source_rank}위`;
+  drawMembers();
+ }catch(error){
+  if(requestSeq!==detailRequestSeq)return;
+  document.getElementById("detailSub").textContent=`테마코드 ${t.code} · 개별 등락률 조회 실패: ${error.message} · 토스 순위 ${t.source_rank}위`;
+ }
+}
+function closeDetail(){detailRequestSeq++;document.getElementById("detail").style.display="none"}
+async function load(){
+ const r=await fetch("/api/results",{cache:"no-store"}),j=await r.json();if(!r.ok)throw new Error(j.error||"분석 결과 로딩 실패");
+ if(j.available===false){document.getElementById("status").textContent=j.message;return;}
+ result=j; activeScope=j.scope||null;
+ document.getElementById("themeCount").textContent=`${num(j.theme_count)} / ${j.scope||"—"}`;
+ document.getElementById("scopeLabel").textContent=`${j.scope} · 실제 분석 ${j.theme_count}개 테마`;
+ document.querySelectorAll(".range-btn").forEach(x=>x.classList.toggle("active",x.dataset.scope===j.scope));
+ document.getElementById("stockCount").textContent=num(j.unique_stock_count);
+ document.getElementById("mappingCount").textContent=num(j.membership_count);
+ document.getElementById("asOf").textContent=(j.generated_at||"").replace("T"," ").slice(0,16);
+ document.getElementById("status").textContent=`분석 완료 · 토스 섹터랭킹 ${j.ranking_type}/${j.ranking_duration} · 중복 종목 시세 통합 조회`;
+ document.getElementById("source").textContent=`테마: ${j.source_file} · 시세: ${j.quote_source||"—"} · ${j.quote_success_count??0}성공/${j.quote_failure_count??0}실패 · API ${j.quote_request_count??0}회 · CSV: ${j.csv_file}`;
+ render();
+ watchMemberSummary();
+}
+async function watchMemberSummary(){
+ const token=++memberWatchToken;
+ for(let i=0;i<1800;i++){
+  await new Promise(resolve=>setTimeout(resolve,2000));
+  if(token!==memberWatchToken||!result)return;
+  try{
+   const sr=await fetch("/api/member-return-status",{cache:"no-store"});
+   if(!sr.ok)break;
+   const state=await sr.json();
+   if(state.scope&&activeScope&&state.scope!==activeScope)break;
+   if(state.running){
+    document.getElementById("status").textContent=state.message||"구성 종목 등락률 자동 집계 중…";
+   }
+   const rr=await fetch("/api/results",{cache:"no-store"});
+   if(rr.ok){
+    const updated=await rr.json();
+    if(updated&&updated.themes&&updated.scope===activeScope){
+     result=updated; render();
+     const detailCode=document.getElementById("detailTitle").dataset.code;
+     if(detailCode&&document.getElementById("detail").style.display==="block"){
+      const dt=result.themes.find(t=>t.code===detailCode);
+      if(dt){document.getElementById("detailSub").textContent=`테마코드 ${dt.code} · 구성 ${dt.member_count}개 · 등락률 확인 ${dt.return_success_count??0}개 · 평균 ${pct(dt.member_mean_return)} · 상승 비율 ${ratio(dt.up_ratio)} · 전일 종가 대비 · 토스 순위 ${dt.source_rank}위`;
+       document.getElementById("members").innerHTML=[...dt.members].sort((a,b)=>a.name.localeCompare(b.name,"ko")).map(m=>`<tr><td>${esc(m.code)}</td><td><a class="stock-link" href="https://finance.naver.com/item/main.naver?code=${encodeURIComponent(m.code)}" target="_blank" rel="noopener noreferrer">${esc(m.name)}</a></td><td>${m.price==null?"—":num(m.price)+(m.currency==="KRW"?"원":" "+esc(m.currency))}</td><td class="${cls(m.change_pct)}">${pct(m.change_pct)}</td><td>${esc(minuteTime(m.timestamp))}</td><td>${esc(m.return_status||m.quote_status||"missing")}</td></tr>`).join("");}
+     }
+    }
+   }
+   if(!state.running){
+    if(state.total){
+     const t=result?.timings||{};
+     const parts=[state.message,`성공 ${state.success}/${state.total}`,`캐시 재사용 ${num(state.cache_hit_symbol_count||0)}`,`신규 조회 ${num(state.candle_lookup_symbol_count||0)}`,`전일종가 조회 ${Number(state.previous_close_lookup_seconds||0).toFixed(3)}s`,`등락률 계산 ${Number(state.return_calculation_seconds||0).toFixed(3)}s`,`테마 요약 반영 ${Number(state.theme_summary_apply_seconds||0).toFixed(3)}s`];
+     if(t.analysis_complete_seconds!=null)parts.push(`전체 분석 ${Number(t.analysis_complete_seconds).toFixed(3)}s`);
+     document.getElementById("status").textContent=parts.join(" · ");
+    }
+    break;
+   }
+  }catch(_){break;}
+ }
+}
+async function recalculate(scope){
+ memberWatchToken++;
+ result=null; document.getElementById("themeCount").textContent="—";document.getElementById("stockCount").textContent="—";document.getElementById("mappingCount").textContent="—";document.getElementById("asOf").textContent="—";document.getElementById("source").textContent="";
+ const buttons=[...document.querySelectorAll(".range-btn")];buttons.forEach(x=>x.disabled=true);
+ const b=document.getElementById("recalc");if(b){b.disabled=true;if(b)b.textContent="시세 수집 중…";}
+ document.getElementById("scopeLabel").textContent=`${scope} 토스 섹터 랭킹 조회 중…`;
+ document.getElementById("rows").innerHTML="";document.getElementById("empty").style.display="block";document.getElementById("empty").textContent=`${scope} 분석을 준비하고 있습니다.`;closeDetail();
+ try{
+  const r=await fetch("/api/recalculate",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({scope}),cache:"no-store"});const accepted=await r.json();if(!r.ok)throw new Error(accepted.error||"시세 수집 요청 실패");
+  document.getElementById("status").textContent="토스 테마 랭킹 및 선택 테마 구성 종목 조회 시작";
+  let finished=false;const started=Date.now();
+  while(!finished){await new Promise(resolve=>setTimeout(resolve,700));const sr=await fetch("/api/status",{cache:"no-store"});if(!sr.ok)throw new Error("분석 상태 조회 실패");const s=await sr.json();document.getElementById("status").textContent=s.message||"시세 수집 중…";if(b)b.textContent="시세 수집 중…";
+   if(s.error)throw new Error(s.error);
+   if(!s.running&&s.result){await load();finished=true;}
+   if(Date.now()-started>15*60*1000)throw new Error("시세 수집이 15분을 초과했습니다. 서버 로그를 확인하세요.");
+  }
+ }catch(e){result=null;document.getElementById("scopeLabel").textContent=`${scope} 분석 실패`;document.getElementById("empty").style.display="block";document.getElementById("empty").textContent="분석에 실패했습니다. 오류 내용을 확인한 뒤 다시 실행하세요.";document.getElementById("status").textContent="실패: "+e.message;}
+ finally{buttons.forEach(x=>x.disabled=false);if(b){b.disabled=false;b.textContent="↻ 최신 데이터로 재분석";}}
+}
+function setAdminBusy(busy){for(const id of ["refreshThemesBtn","prefetchClosesBtn","clearCacheBtn"]){const b=document.getElementById(id);if(b)b.disabled=busy;}}
+function showAdminState(state){
+ const info=state.daily_return_cache||{};
+ document.getElementById("adminMessage").textContent=state.message||"관리 작업 대기 중";
+ const parts=[];
+ if(state.total)parts.push(`${num(state.done)} / ${num(state.total)} 처리`);
+ if(state.success!=null&&state.total)parts.push(`성공 ${num(state.success)}`);
+ if(state.failed)parts.push(`실패 ${num(state.failed)}`);
+ if(info.cache_file_count!=null)parts.push(`전일 종가 캐시 ${num(info.cache_file_count)}개 · ${num(info.size_bytes||0)} bytes`);
+ const result=state.result;
+ if(result){
+  if(result.p2_sector_cache)parts.push(`테마 ${num(result.p2_sector_cache.theme_count)}개 · 구성 ${num(result.p2_sector_cache.membership_count)}건 P2 동기화`);
+  if(result.universe_symbol_count!=null)parts.push(`대상 ${num(result.universe_symbol_count)} · 현재가 ${result.current_price_seconds}s · 전일종가 조회 ${result.previous_close_lookup_seconds}s · 계산 ${result.return_calculation_seconds}s · 총 ${result.total_seconds}s · 캐시 ${num(result.cache_hit_symbol_count)} · 신규 ${num(result.candle_lookup_symbol_count)} · 실패 ${num(result.failed_count)} · HTTP ${num(result.current_price_http_attempt_count+result.candle_http_attempt_count)}회`);
+  if(result.deleted_count!=null)parts.push(`삭제 ${num(result.deleted_count)}개 · 잔여 ${num(result.remaining_count)}개 · 검증 ${result.verified_empty?"완료":"실패"}`);
+  if(result.theme_count!=null&&!result.p2_sector_cache)parts.push(`테마 ${num(result.theme_count)}개 · 고유 종목 ${num(result.unique_stocks)}개 갱신`);
+ }
+ if(state.error)parts.push(`오류: ${state.error}`);
+ document.getElementById("adminDetails").textContent=parts.join(" · ");
+ setAdminBusy(Boolean(state.running));
+}
+async function loadAdminStatus(){
+ try{const r=await fetch("/api/admin/status",{cache:"no-store"});const state=await r.json();if(r.ok)showAdminState(state);}
+ catch(e){document.getElementById("adminMessage").textContent="관리 상태를 불러오지 못했습니다.";}
+}
+async function runAdminTask(path){
+ setAdminBusy(true);document.getElementById("adminMessage").textContent="관리 작업을 시작합니다.";
+ try{
+  const response=await fetch(path,{method:"POST",headers:{"Content-Type":"application/json"},body:"{}",cache:"no-store"});
+  const accepted=await response.json();if(!response.ok)throw new Error(accepted.error||"관리 작업을 시작하지 못했습니다.");
+  const started=Date.now();let running=true;
+  while(running){
+   await new Promise(resolve=>setTimeout(resolve,1000));
+   const sr=await fetch("/api/admin/status",{cache:"no-store"});const state=await sr.json();
+   if(!sr.ok)throw new Error(state.error||"관리 작업 상태 조회 실패");
+   showAdminState(state);running=Boolean(state.running);
+   if(Date.now()-started>30*60*1000)throw new Error("관리 작업이 30분을 초과했습니다. 서버 상태를 확인하세요.");
+  }
+  const final=await (await fetch("/api/admin/status",{cache:"no-store"})).json();showAdminState(final);
+ }catch(e){document.getElementById("adminMessage").textContent="관리 작업 실패";document.getElementById("adminDetails").textContent=e.message;setAdminBusy(false);}
+}
+async function clearDailyCache(){
+ setAdminBusy(true);
+ try{
+  const infoResponse=await fetch("/api/admin/cache-info",{cache:"no-store"});const info=await infoResponse.json();
+  if(!infoResponse.ok)throw new Error(info.error||"캐시 목록을 확인하지 못했습니다.");
+  const count=Number(info.target_file_count||0);
+  if(!confirm(`전일 종가 캐시 ${count}개(${num(info.size_bytes||0)} bytes)를 삭제할까요?\n대상: ${info.cache_path}\n현재가·분석결과·테마 마스터는 삭제하지 않습니다.`)){setAdminBusy(false);return;}
+  document.getElementById("adminMessage").textContent="전일 종가 캐시 삭제 및 확인 중";
+  const response=await fetch("/api/admin/cache-clear",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({confirmed_count:count,confirm:"DELETE_PREVIOUS_CLOSE_CACHE"}),cache:"no-store"});
+  const payload=await response.json();if(!response.ok)throw new Error(payload.error||"캐시 삭제 실패");
+  await loadAdminStatus();
+ }catch(e){document.getElementById("adminMessage").textContent="캐시 삭제 실패";document.getElementById("adminDetails").textContent=e.message;}
+ finally{setAdminBusy(false);}
+}
+load().catch(e=>document.getElementById("status").textContent=e.message);
+loadAdminStatus();
+</script></body></html>

@@ -1,0 +1,129 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-11T13:15:42+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "458",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "458",
+    "thema_nm": "SI(시스템통합)",
+    "stk_num": "7",
+    "flu_sig": "5",
+    "flu_rt": "-3.81",
+    "rising_stk_num": "0",
+    "fall_stk_num": "7",
+    "dt_prft_rt": "+19.35",
+    "main_stk": "효성ITX, 다우기술"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 7,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 7,
+  "rows": [
+    {
+      "stk_cd": "094280",
+      "stk_nm": "효성ITX",
+      "cur_prc": "-11360",
+      "flu_sig": "5",
+      "pred_pre": "-50",
+      "flu_rt": "-0.44",
+      "acc_trde_qty": "888",
+      "sel_bid": "-11390",
+      "sel_req": "1",
+      "buy_bid": "-11370",
+      "buy_req": "5",
+      "dt_prft_rt_n": "-0.26"
+    },
+    {
+      "stk_cd": "023590",
+      "stk_nm": "다우기술",
+      "cur_prc": "-34450",
+      "flu_sig": "5",
+      "pred_pre": "-250",
+      "flu_rt": "-0.72",
+      "acc_trde_qty": "32649",
+      "sel_bid": "-34500",
+      "sel_req": "22",
+      "buy_bid": "-34400",
+      "buy_req": "34",
+      "dt_prft_rt_n": "-1.85"
+    },
+    {
+      "stk_cd": "034730",
+      "stk_nm": "SK",
+      "cur_prc": "-589000",
+      "flu_sig": "5",
+      "pred_pre": "-13000",
+      "flu_rt": "-2.16",
+      "acc_trde_qty": "100227",
+      "sel_bid": "-589000",
+      "sel_req": "244",
+      "buy_bid": "-588000",
+      "buy_req": "13",
+      "dt_prft_rt_n": "+0.17"
+    },
+    {
+      "stk_cd": "022100",
+      "stk_nm": "포스코DX",
+      "cur_prc": "-25650",
+      "flu_sig": "5",
+      "pred_pre": "-700",
+      "flu_rt": "-2.66",
+      "acc_trde_qty": "188658",
+      "sel_bid": "-25650",
+      "sel_req": "36",
+      "buy_bid": "-25600",
+      "buy_req": "626",
+      "dt_prft_rt_n": "+0.79"
+    },
+    {
+      "stk_cd": "035510",
+      "stk_nm": "신세계 I&C",
+      "cur_prc": "-16220",
+      "flu_sig": "5",
+      "pred_pre": "-900",
+      "flu_rt": "-5.26",
+      "acc_trde_qty": "120478",
+      "sel_bid": "-16270",
+      "sel_req": "102",
+      "buy_bid": "-16220",
+      "buy_req": "110",
+      "dt_prft_rt_n": "+0.56"
+    },
+    {
+      "stk_cd": "010280",
+      "stk_nm": "아이티센엔텍",
+      "cur_prc": "-10100",
+      "flu_sig": "5",
+      "pred_pre": "-720",
+      "flu_rt": "-6.65",
+      "acc_trde_qty": "642714",
+      "sel_bid": "-10100",
+      "sel_req": "184",
+      "buy_bid": "-10070",
+      "buy_req": "159",
+      "dt_prft_rt_n": "+11.97"
+    },
+    {
+      "stk_cd": "012030",
+      "stk_nm": "DB",
+      "cur_prc": "-2285",
+      "flu_sig": "5",
+      "pred_pre": "-220",
+      "flu_rt": "-8.78",
+      "acc_trde_qty": "2547689",
+      "sel_bid": "-2290",
+      "sel_req": "1279",
+      "buy_bid": "-2285",
+      "buy_req": "1555",
+      "dt_prft_rt_n": "-13.12"
+    }
+  ]
+}

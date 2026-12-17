@@ -1,0 +1,73 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T16:24:18+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "363",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "363",
+    "thema_nm": "바이오_유전체분석",
+    "stk_num": "3",
+    "flu_sig": "5",
+    "flu_rt": "-0.45",
+    "rising_stk_num": "2",
+    "fall_stk_num": "1",
+    "dt_prft_rt": "+17.99",
+    "main_stk": "테라젠이텍스, 마크로젠"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 3,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 3,
+  "rows": [
+    {
+      "stk_cd": "066700",
+      "stk_nm": "테라젠이텍스",
+      "cur_prc": "+2030",
+      "flu_sig": "2",
+      "pred_pre": "+10",
+      "flu_rt": "+0.50",
+      "acc_trde_qty": "24982",
+      "sel_bid": "+2045",
+      "sel_req": "133",
+      "buy_bid": "2020",
+      "buy_req": "1",
+      "dt_prft_rt_n": "+0.25"
+    },
+    {
+      "stk_cd": "038290",
+      "stk_nm": "마크로젠",
+      "cur_prc": "+11890",
+      "flu_sig": "2",
+      "pred_pre": "+40",
+      "flu_rt": "+0.34",
+      "acc_trde_qty": "6960",
+      "sel_bid": "+11890",
+      "sel_req": "25",
+      "buy_bid": "-11790",
+      "buy_req": "10",
+      "dt_prft_rt_n": "+1.62"
+    },
+    {
+      "stk_cd": "127120",
+      "stk_nm": "제이에스링크",
+      "cur_prc": "-20050",
+      "flu_sig": "5",
+      "pred_pre": "-450",
+      "flu_rt": "-2.20",
+      "acc_trde_qty": "137616",
+      "sel_bid": "-20150",
+      "sel_req": "200",
+      "buy_bid": "-20000",
+      "buy_req": "112",
+      "dt_prft_rt_n": "+3.03"
+    }
+  ]
+}

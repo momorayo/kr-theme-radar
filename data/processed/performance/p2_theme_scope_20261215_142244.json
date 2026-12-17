@@ -1,0 +1,98 @@
+{
+  "scope": "ALL",
+  "ranking_request_seconds": 0.7217,
+  "ranking_request": {
+    "path": "/api/v1/sectors/rankings",
+    "attempts": 1,
+    "retry_count": 0,
+    "rate_limiter_wait_seconds": 0.0,
+    "http_elapsed_seconds": 0.3761,
+    "client_total_seconds": 0.7216,
+    "status_code": 200
+  },
+  "member_fetch_wall_seconds": 4.0354,
+  "member_http_elapsed_seconds": 0.8896,
+  "member_rate_limiter_wait_seconds": 0.0,
+  "member_normalize_seconds": 0.0005,
+  "cache_read_seconds": 0.1704,
+  "cache_write_seconds": 0.0097,
+  "member_api_calls": 8,
+  "member_cache_hits": 88,
+  "member_cache_misses": 8,
+  "member_retry_count": 0,
+  "member_requests": [
+    {
+      "path": "/api/v1/sectors/171/stocks",
+      "attempts": 1,
+      "retry_count": 0,
+      "rate_limiter_wait_seconds": 0.0,
+      "http_elapsed_seconds": 0.2068,
+      "client_total_seconds": 0.6062,
+      "status_code": 200
+    },
+    {
+      "path": "/api/v1/sectors/83/stocks",
+      "attempts": 1,
+      "retry_count": 0,
+      "rate_limiter_wait_seconds": 0.0,
+      "http_elapsed_seconds": 0.1415,
+      "client_total_seconds": 0.6092,
+      "status_code": 200
+    },
+    {
+      "path": "/api/v1/sectors/543/stocks",
+      "attempts": 1,
+      "retry_count": 0,
+      "rate_limiter_wait_seconds": 0.0,
+      "http_elapsed_seconds": 0.1446,
+      "client_total_seconds": 0.5637,
+      "status_code": 200
+    },
+    {
+      "path": "/api/v1/sectors/179/stocks",
+      "attempts": 1,
+      "retry_count": 0,
+      "rate_limiter_wait_seconds": 0.0,
+      "http_elapsed_seconds": 0.0762,
+      "client_total_seconds": 0.4548,
+      "status_code": 200
+    },
+    {
+      "path": "/api/v1/sectors/79/stocks",
+      "attempts": 1,
+      "retry_count": 0,
+      "rate_limiter_wait_seconds": 0.0,
+      "http_elapsed_seconds": 0.0856,
+      "client_total_seconds": 0.4431,
+      "status_code": 200
+    },
+    {
+      "path": "/api/v1/sectors/331/stocks",
+      "attempts": 1,
+      "retry_count": 0,
+      "rate_limiter_wait_seconds": 0.0,
+      "http_elapsed_seconds": 0.0802,
+      "client_total_seconds": 0.4839,
+      "status_code": 200
+    },
+    {
+      "path": "/api/v1/sectors/91/stocks",
+      "attempts": 1,
+      "retry_count": 0,
+      "rate_limiter_wait_seconds": 0.0,
+      "http_elapsed_seconds": 0.0606,
+      "client_total_seconds": 0.4423,
+      "status_code": 200
+    },
+    {
+      "path": "/api/v1/sectors/683/stocks",
+      "attempts": 1,
+      "retry_count": 0,
+      "rate_limiter_wait_seconds": 0.0,
+      "http_elapsed_seconds": 0.0941,
+      "client_total_seconds": 0.4318,
+      "status_code": 200
+    }
+  ],
+  "total_seconds": 4.9415
+}

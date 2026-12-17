@@ -1,0 +1,73 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-14T14:12:45+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "361",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "361",
+    "thema_nm": "바이오_줄기세포치료제",
+    "stk_num": "3",
+    "flu_sig": "2",
+    "flu_rt": "+5.84",
+    "rising_stk_num": "3",
+    "fall_stk_num": "0",
+    "dt_prft_rt": "+2.51",
+    "main_stk": "차바이오텍, 메디포스트"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 3,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 3,
+  "rows": [
+    {
+      "stk_cd": "078160",
+      "stk_nm": "메디포스트",
+      "cur_prc": "+10790",
+      "flu_sig": "2",
+      "pred_pre": "+740",
+      "flu_rt": "+7.36",
+      "acc_trde_qty": "66579",
+      "sel_bid": "+10790",
+      "sel_req": "34",
+      "buy_bid": "+10750",
+      "buy_req": "140",
+      "dt_prft_rt_n": "+2.37"
+    },
+    {
+      "stk_cd": "085660",
+      "stk_nm": "차바이오텍",
+      "cur_prc": "+7880",
+      "flu_sig": "2",
+      "pred_pre": "+540",
+      "flu_rt": "+7.36",
+      "acc_trde_qty": "293349",
+      "sel_bid": "+7880",
+      "sel_req": "778",
+      "buy_bid": "+7870",
+      "buy_req": "62",
+      "dt_prft_rt_n": "+1.16"
+    },
+    {
+      "stk_cd": "005690",
+      "stk_nm": "파미셀",
+      "cur_prc": "+9190",
+      "flu_sig": "2",
+      "pred_pre": "+260",
+      "flu_rt": "+2.91",
+      "acc_trde_qty": "226290",
+      "sel_bid": "+9190",
+      "sel_req": "76",
+      "buy_bid": "+9180",
+      "buy_req": "222",
+      "dt_prft_rt_n": "-0.54"
+    }
+  ]
+}

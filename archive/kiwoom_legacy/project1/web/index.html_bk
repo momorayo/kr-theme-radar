@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KR Theme Data Viewer</title>
+<style>
+:root{--bg:#0b1020;--panel:#131b2e;--panel2:#19243a;--line:#293750;--text:#edf3ff;--muted:#9aabc5;--blue:#70a7ff;--green:#45d6a0;--red:#ff7d8d}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 20% 0,#172647 0,transparent 35%),var(--bg);color:var(--text);font:14px/1.5 Inter,"Malgun Gothic",sans-serif}
+.wrap{max-width:1440px;margin:auto;padding:28px}.top{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-bottom:24px}.eyebrow{color:var(--blue);font-size:11px;letter-spacing:.16em;font-weight:800}.title{font-size:28px;font-weight:800;margin:4px 0}.sub{color:var(--muted)}button{border:0;border-radius:10px;background:var(--blue);color:#071225;font-weight:800;padding:11px 17px;cursor:pointer}button:disabled{opacity:.5;cursor:wait}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}.card,.panel{background:linear-gradient(145deg,#17233a,#111a2b);border:1px solid var(--line);border-radius:16px}.card{padding:16px}.label{color:var(--muted);font-size:12px}.num{font-size:26px;font-weight:800;margin-top:4px}.layout{display:grid;grid-template-columns:370px 1fr;gap:14px;min-height:620px}.panel{overflow:hidden}.panel-head{padding:17px 18px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}.panel-title{font-size:15px;font-weight:800}.search{margin:12px 14px;width:calc(100% - 28px);padding:11px 12px;background:#0d1628;border:1px solid var(--line);border-radius:10px;color:var(--text);outline:none}.theme-list{max-height:610px;overflow:auto;padding:0 8px 10px}.theme{width:100%;text-align:left;background:transparent;color:var(--text);padding:12px;border-radius:10px;display:flex;justify-content:space-between;gap:10px;font-weight:500}.theme:hover,.theme.active{background:#223451;color:white}.theme small{color:var(--muted);white-space:nowrap}.detail-meta{display:flex;gap:8px;flex-wrap:wrap;padding:14px 18px}.pill{background:#202f49;border:1px solid #334866;border-radius:99px;padding:5px 9px;color:#bcd0ee;font-size:12px}.table-wrap{overflow:auto;padding:0 16px 16px}table{width:100%;border-collapse:collapse;min-width:580px}th,td{text-align:left;padding:11px 10px;border-bottom:1px solid #25334a}th{color:var(--muted);font-size:12px;font-weight:600;position:sticky;top:0;background:#131d30}td.numcell{text-align:right;font-variant-numeric:tabular-nums}.positive{color:var(--green)}.negative{color:var(--red)}.empty{padding:42px 20px;text-align:center;color:var(--muted)}.status{margin-top:14px;padding:12px 15px;background:#101a2b;border:1px solid var(--line);border-radius:12px;color:var(--muted);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}.error{color:#ff9ca7}.footer{margin-top:16px;color:#7486a3;font-size:11px}.mobile-only{display:none}
+@media(max-width:850px){.wrap{padding:16px}.top{align-items:flex-start;flex-direction:column}.cards{grid-template-columns:repeat(2,1fr)}.layout{grid-template-columns:1fr}.theme-list{max-height:300px}.title{font-size:23px}}
+</style></head><body><div class="wrap">
+<header class="top"><div><div class="eyebrow">KR THEME ROTATION RADAR · PROJECT 01</div><div class="title">테마 데이터 조회기</div><div class="sub">키움 테마 그룹과 구성 종목을 확인하는 기본 데이터 뷰어</div></div><button id="refreshBtn" onclick="refreshData()">↻ 최신 데이터 수집</button></header>
+<section class="cards">
+<div class="card"><div class="label">테마 그룹</div><div class="num" id="themeCount">—</div></div>
+<div class="card"><div class="label">고유 종목</div><div class="num" id="stockCount">—</div></div>
+<div class="card"><div class="label">테마-종목 연결</div><div class="num" id="mappingCount">—</div></div>
+<div class="card"><div class="label">데이터 기준</div><div class="num" id="dataDate" style="font-size:17px">—</div></div>
+</section>
+<div class="layout">
+<section class="panel"><div class="panel-head"><div class="panel-title">테마 목록</div><span class="label" id="themeShown">0개</span></div><input class="search" id="themeSearch" placeholder="테마명 또는 테마코드 검색" oninput="renderThemes()"><div class="theme-list" id="themeList"></div></section>
+<section class="panel"><div class="panel-head"><div><div class="panel-title" id="detailTitle">테마를 선택하세요</div><div class="label" id="detailSub">좌측 목록에서 테마를 선택하면 구성 종목이 표시됩니다.</div></div><input id="stockSearch" class="search" style="max-width:250px;margin:0" placeholder="종목명·코드 검색" oninput="renderStocks()"></div>
+<div class="detail-meta" id="detailMeta"></div><div class="table-wrap"><table><thead><tr><th>종목코드</th><th>종목명 (키움 표기)</th><th style="text-align:right">현재가</th><th style="text-align:right">등락률</th><th style="text-align:right">거래량</th></tr></thead><tbody id="stockRows"></tbody></table><div class="empty" id="stockEmpty">테마를 선택해 주세요.</div></div></section>
+</div>
+<div class="status"><span id="statusText">데이터를 불러오는 중입니다.</span><span id="updatedAt"> </span></div>
+<div class="footer">데이터 출처: 키움 REST API · 테마그룹 ka90001 / 구성종목 ka90002 · 읽기 전용 조회 · 종목명은 키움 API 표기</div>
+</div>
+<script>
+let data=null, selectedCode=null;
+const fmt=n=>Number(n||0).toLocaleString("ko-KR");
+function pctClass(v){let n=parseFloat(String(v).replace(/,/g,""));return n>0?"positive":n<0?"negative":""}
+function renderThemes(){
+ if(!data?.themes)return;
+ const q=document.getElementById("themeSearch").value.trim().toLowerCase();
+ const list=data.themes.filter(t=>t.name.toLowerCase().includes(q)||t.code.includes(q));
+ document.getElementById("themeShown").textContent=`${list.length}개`;
+ document.getElementById("themeList").innerHTML=list.map(t=>`<button class="theme ${t.code===selectedCode?"active":""}" onclick="selectTheme('${t.code}')"><span>${escapeHtml(t.name)}</span><small>${t.members.length}종목 · ${t.code}</small></button>`).join("")||'<div class="empty">검색 결과가 없습니다.</div>';
+}
+function selectTheme(code){selectedCode=code;document.getElementById("stockSearch").value="";renderThemes();renderStocks()}
+function renderStocks(){
+ if(!data?.themes)return;
+ const t=data.themes.find(x=>x.code===selectedCode);
+ const empty=document.getElementById("stockEmpty"), rows=document.getElementById("stockRows");
+ if(!t){document.getElementById("detailTitle").textContent="테마를 선택하세요";document.getElementById("detailSub").textContent="좌측 목록에서 테마를 선택하면 구성 종목이 표시됩니다.";document.getElementById("detailMeta").innerHTML="";rows.innerHTML="";empty.style.display="block";return}
+ const q=document.getElementById("stockSearch").value.trim().toLowerCase();
+ const members=t.members.filter(m=>m.name.toLowerCase().includes(q)||m.code.includes(q));
+ document.getElementById("detailTitle").textContent=t.name;
+ document.getElementById("detailSub").textContent=`테마코드 ${t.code} · 구성 종목 ${t.members.length}개`;
+ document.getElementById("detailMeta").innerHTML=`<span class="pill">테마코드 ${t.code}</span><span class="pill">전체 ${t.members.length}종목</span><span class="pill">검색 ${members.length}종목</span>`;
+ rows.innerHTML=members.map(m=>`<tr><td>${m.code}</td><td>${escapeHtml(m.name)}</td><td class="numcell">${fmt(m.price)}</td><td class="numcell ${pctClass(m.change_pct)}">${m.change_pct||"—"}%</td><td class="numcell">${fmt(m.volume)}</td></tr>`).join("");
+ empty.style.display=members.length?"none":"block";empty.textContent="검색 결과가 없습니다.";
+}
+function escapeHtml(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+async function loadData(){
+ const r=await fetch("/api/data",{cache:"no-store"});const j=await r.json();if(!j.available){document.getElementById("statusText").textContent=j.message||"데이터 없음";return}
+ data=j;
+ const stocks=new Set(data.themes.flatMap(t=>t.members.map(m=>m.code)));
+ document.getElementById("themeCount").textContent=fmt(data.themes.length);
+ document.getElementById("stockCount").textContent=fmt(stocks.size);
+ document.getElementById("mappingCount").textContent=fmt(data.members);
+ document.getElementById("dataDate").textContent=(data.meta.collected_at||"").replace("T"," ").slice(0,16)||"기존 데이터";
+ document.getElementById("statusText").textContent=`데이터 로드 완료 · ${data.meta.source||"저장된 수집 데이터"}`;
+ document.getElementById("updatedAt").textContent=`최근 수집: ${data.meta.collected_at||"시각 미상"}`;
+ if(!selectedCode&&data.themes.length)selectedCode=data.themes[0].code;
+ renderThemes();renderStocks();
+}
+async function refreshData(){
+ const b=document.getElementById("refreshBtn");b.disabled=true;b.textContent="수집 요청 중…";
+ try{const r=await fetch("/api/refresh",{method:"POST"});const j=await r.json();if(!r.ok)throw new Error(j.message);document.getElementById("statusText").textContent="키움 API 수집을 시작했습니다.";}
+ catch(e){document.getElementById("statusText").textContent=e.message;}
+ const timer=setInterval(async()=>{try{const s=await (await fetch("/api/status")).json();document.getElementById("statusText").textContent=s.message+(s.total?` (${s.done}/${s.total})`:"");if(s.error){document.getElementById("statusText").className="error";clearInterval(timer);b.disabled=false;b.textContent="↻ 최신 데이터 수집";}else if(!s.running&&s.last_result){clearInterval(timer);await loadData();b.disabled=false;b.textContent="↻ 최신 데이터 수집";}}catch(e){clearInterval(timer);b.disabled=false;b.textContent="↻ 최신 데이터 수집";}},1500);
+}
+loadData().catch(e=>document.getElementById("statusText").textContent="데이터 로드 오류: "+e.message);
+</script></body></html>

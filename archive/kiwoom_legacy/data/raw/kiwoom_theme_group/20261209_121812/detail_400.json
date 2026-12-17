@@ -1,0 +1,129 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:48+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "400",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "400",
+    "thema_nm": "은행",
+    "stk_num": "7",
+    "flu_sig": "2",
+    "flu_rt": "+0.69",
+    "rising_stk_num": "5",
+    "fall_stk_num": "2",
+    "dt_prft_rt": "+6.31",
+    "main_stk": "신한지주, 기업은행"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 7,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 7,
+  "rows": [
+    {
+      "stk_cd": "055550",
+      "stk_nm": "신한지주",
+      "cur_prc": "+93100",
+      "flu_sig": "2",
+      "pred_pre": "+1900",
+      "flu_rt": "+2.08",
+      "acc_trde_qty": "524511",
+      "sel_bid": "+93100",
+      "sel_req": "700",
+      "buy_bid": "+93000",
+      "buy_req": "4559",
+      "dt_prft_rt_n": "+4.61"
+    },
+    {
+      "stk_cd": "086790",
+      "stk_nm": "하나금융지주",
+      "cur_prc": "+127800",
+      "flu_sig": "2",
+      "pred_pre": "+1200",
+      "flu_rt": "+0.95",
+      "acc_trde_qty": "275700",
+      "sel_bid": "+127800",
+      "sel_req": "1260",
+      "buy_bid": "+127700",
+      "buy_req": "134",
+      "dt_prft_rt_n": "+3.40"
+    },
+    {
+      "stk_cd": "024110",
+      "stk_nm": "기업은행",
+      "cur_prc": "+19470",
+      "flu_sig": "2",
+      "pred_pre": "+180",
+      "flu_rt": "+0.93",
+      "acc_trde_qty": "310846",
+      "sel_bid": "+19480",
+      "sel_req": "3417",
+      "buy_bid": "+19470",
+      "buy_req": "1033",
+      "dt_prft_rt_n": "+2.31"
+    },
+    {
+      "stk_cd": "138930",
+      "stk_nm": "BNK금융지주",
+      "cur_prc": "+13870",
+      "flu_sig": "2",
+      "pred_pre": "+120",
+      "flu_rt": "+0.87",
+      "acc_trde_qty": "283982",
+      "sel_bid": "+13870",
+      "sel_req": "147",
+      "buy_bid": "+13860",
+      "buy_req": "3",
+      "dt_prft_rt_n": "+4.68"
+    },
+    {
+      "stk_cd": "139130",
+      "stk_nm": "iM금융지주",
+      "cur_prc": "+16650",
+      "flu_sig": "2",
+      "pred_pre": "+100",
+      "flu_rt": "+0.60",
+      "acc_trde_qty": "95342",
+      "sel_bid": "+16650",
+      "sel_req": "541",
+      "buy_bid": "+16640",
+      "buy_req": "231",
+      "dt_prft_rt_n": "+2.40"
+    },
+    {
+      "stk_cd": "105560",
+      "stk_nm": "KB금융",
+      "cur_prc": "-154600",
+      "flu_sig": "5",
+      "pred_pre": "-100",
+      "flu_rt": "-0.06",
+      "acc_trde_qty": "261630",
+      "sel_bid": "-154600",
+      "sel_req": "807",
+      "buy_bid": "-154500",
+      "buy_req": "499",
+      "dt_prft_rt_n": "+3.27"
+    },
+    {
+      "stk_cd": "006220",
+      "stk_nm": "제주은행",
+      "cur_prc": "-9050",
+      "flu_sig": "5",
+      "pred_pre": "-20",
+      "flu_rt": "-0.22",
+      "acc_trde_qty": "26383",
+      "sel_bid": "-9060",
+      "sel_req": "185",
+      "buy_bid": "-9040",
+      "buy_req": "136",
+      "dt_prft_rt_n": "+1.46"
+    }
+  ]
+}

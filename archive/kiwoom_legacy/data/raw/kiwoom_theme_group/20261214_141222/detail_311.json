@@ -1,0 +1,73 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-14T14:12:47+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "311",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "311",
+    "thema_nm": "육계",
+    "stk_num": "3",
+    "flu_sig": "2",
+    "flu_rt": "+0.02",
+    "rising_stk_num": "1",
+    "fall_stk_num": "2",
+    "dt_prft_rt": "+1.83",
+    "main_stk": "하림, 마니커"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 3,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 3,
+  "rows": [
+    {
+      "stk_cd": "136480",
+      "stk_nm": "하림",
+      "cur_prc": "+2645",
+      "flu_sig": "2",
+      "pred_pre": "+15",
+      "flu_rt": "+0.57",
+      "acc_trde_qty": "50844",
+      "sel_bid": "+2645",
+      "sel_req": "10570",
+      "buy_bid": "+2640",
+      "buy_req": "3177",
+      "dt_prft_rt_n": "-0.19"
+    },
+    {
+      "stk_cd": "088910",
+      "stk_nm": "동우팜투테이블",
+      "cur_prc": "-1893",
+      "flu_sig": "5",
+      "pred_pre": "-6",
+      "flu_rt": "-0.32",
+      "acc_trde_qty": "23534",
+      "sel_bid": "-1893",
+      "sel_req": "393",
+      "buy_bid": "-1892",
+      "buy_req": "8",
+      "dt_prft_rt_n": "-1.35"
+    },
+    {
+      "stk_cd": "027740",
+      "stk_nm": "마니커",
+      "cur_prc": "-1112",
+      "flu_sig": "5",
+      "pred_pre": "-8",
+      "flu_rt": "-0.71",
+      "acc_trde_qty": "20074",
+      "sel_bid": "-1117",
+      "sel_req": "41",
+      "buy_bid": "-1112",
+      "buy_req": "22",
+      "dt_prft_rt_n": "-0.89"
+    }
+  ]
+}

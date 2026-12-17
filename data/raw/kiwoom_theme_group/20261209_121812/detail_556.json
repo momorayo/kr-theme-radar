@@ -1,0 +1,129 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:26+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "556",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "556",
+    "thema_nm": "반도체_전공정소재",
+    "stk_num": "7",
+    "flu_sig": "5",
+    "flu_rt": "-2.04",
+    "rising_stk_num": "1",
+    "fall_stk_num": "6",
+    "dt_prft_rt": "+15.65",
+    "main_stk": "이엔에프테크놀로지, 디엔에프"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 7,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 7,
+  "rows": [
+    {
+      "stk_cd": "102710",
+      "stk_nm": "이엔에프테크놀로지",
+      "cur_prc": "+47050",
+      "flu_sig": "2",
+      "pred_pre": "+200",
+      "flu_rt": "+0.43",
+      "acc_trde_qty": "28381",
+      "sel_bid": "+47100",
+      "sel_req": "98",
+      "buy_bid": "+47000",
+      "buy_req": "20",
+      "dt_prft_rt_n": "+6.45"
+    },
+    {
+      "stk_cd": "092070",
+      "stk_nm": "디엔에프",
+      "cur_prc": "-10660",
+      "flu_sig": "5",
+      "pred_pre": "-120",
+      "flu_rt": "-1.11",
+      "acc_trde_qty": "13233",
+      "sel_bid": "-10660",
+      "sel_req": "5",
+      "buy_bid": "-10610",
+      "buy_req": "42",
+      "dt_prft_rt_n": "+2.11"
+    },
+    {
+      "stk_cd": "036830",
+      "stk_nm": "솔브레인홀딩스",
+      "cur_prc": "-36900",
+      "flu_sig": "5",
+      "pred_pre": "-800",
+      "flu_rt": "-2.12",
+      "acc_trde_qty": "18806",
+      "sel_bid": "-36900",
+      "sel_req": "202",
+      "buy_bid": "-36750",
+      "buy_req": "7",
+      "dt_prft_rt_n": "+9.01"
+    },
+    {
+      "stk_cd": "036830",
+      "stk_nm": "솔브레인홀딩스",
+      "cur_prc": "-36900",
+      "flu_sig": "5",
+      "pred_pre": "-800",
+      "flu_rt": "-2.12",
+      "acc_trde_qty": "18806",
+      "sel_bid": "-36900",
+      "sel_req": "202",
+      "buy_bid": "-36750",
+      "buy_req": "7",
+      "dt_prft_rt_n": "+9.01"
+    },
+    {
+      "stk_cd": "104830",
+      "stk_nm": "원익머트리얼즈",
+      "cur_prc": "-33150",
+      "flu_sig": "5",
+      "pred_pre": "-950",
+      "flu_rt": "-2.79",
+      "acc_trde_qty": "14205",
+      "sel_bid": "-33200",
+      "sel_req": "5",
+      "buy_bid": "-33150",
+      "buy_req": "3",
+      "dt_prft_rt_n": "0.00"
+    },
+    {
+      "stk_cd": "005290",
+      "stk_nm": "동진쎄미켐",
+      "cur_prc": "-35950",
+      "flu_sig": "5",
+      "pred_pre": "-1050",
+      "flu_rt": "-2.84",
+      "acc_trde_qty": "95316",
+      "sel_bid": "-35950",
+      "sel_req": "12",
+      "buy_bid": "-35900",
+      "buy_req": "98",
+      "dt_prft_rt_n": "+0.42"
+    },
+    {
+      "stk_cd": "074600",
+      "stk_nm": "원익QnC",
+      "cur_prc": "-26200",
+      "flu_sig": "5",
+      "pred_pre": "-900",
+      "flu_rt": "-3.32",
+      "acc_trde_qty": "117163",
+      "sel_bid": "-26250",
+      "sel_req": "197",
+      "buy_bid": "-26150",
+      "buy_req": "338",
+      "dt_prft_rt_n": "-1.69"
+    }
+  ]
+}

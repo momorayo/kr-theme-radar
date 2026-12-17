@@ -1,0 +1,59 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-14T14:12:59+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "351",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "351",
+    "thema_nm": "의료기기",
+    "stk_num": "2",
+    "flu_sig": "2",
+    "flu_rt": "+2.64",
+    "rising_stk_num": "1",
+    "fall_stk_num": "1",
+    "dt_prft_rt": "-1.57",
+    "main_stk": "인바디, 피제이전자"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 2,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 2,
+  "rows": [
+    {
+      "stk_cd": "041830",
+      "stk_nm": "인바디",
+      "cur_prc": "+45250",
+      "flu_sig": "2",
+      "pred_pre": "+2350",
+      "flu_rt": "+5.48",
+      "acc_trde_qty": "16088",
+      "sel_bid": "+45300",
+      "sel_req": "378",
+      "buy_bid": "+45250",
+      "buy_req": "7",
+      "dt_prft_rt_n": "+1.80"
+    },
+    {
+      "stk_cd": "006140",
+      "stk_nm": "피제이전자",
+      "cur_prc": "-5040",
+      "flu_sig": "5",
+      "pred_pre": "-20",
+      "flu_rt": "-0.40",
+      "acc_trde_qty": "32346",
+      "sel_bid": "-5050",
+      "sel_req": "794",
+      "buy_bid": "-5030",
+      "buy_req": "557",
+      "dt_prft_rt_n": "-2.89"
+    }
+  ]
+}
