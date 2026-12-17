@@ -5,6 +5,7 @@ from pathlib import Path
 from statistics import mean, median
 from quote_collector import collect_quotes
 from theme_scope_collector import collect_theme_scope
+from quote_freshness import summarize_quote_freshness
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "data" / "processed"
@@ -75,6 +76,8 @@ def analyze(scope="T10"):
                 "price": quote.get("cur_prc"),
                 "change_pct": _number(quote.get("change_pct")),
                 "timestamp": quote.get("timestamp"),
+                "timestamp_status": quote.get("timestamp_status", "missing"),
+                "timestamp_age_seconds": quote.get("timestamp_age_seconds"),
                 "currency": quote.get("currency", "KRW"),
                 "quote_status": quote.get("status", "missing"),
             })
@@ -136,6 +139,7 @@ def analyze(scope="T10"):
         "source_file": "Toss /api/v1/sectors/rankings + /api/v1/sectors/{sectorId}/stocks",
         "source_type": "live_toss_sector_ranking", "quote_source": "Toss REST API /api/v1/prices",
         "quote_collected_at": quote_result["collected_at"],
+        "quote_freshness": quote_result.get("quote_freshness", summarize_quote_freshness(quotes)),
         "quote_success_count": quote_result["success_count"], "quote_failure_count": quote_result["failure_count"],
         "quote_request_count": quote_result.get("request_count", 0),
         "theme_count": len(results), "selected_theme_count": len(results),
