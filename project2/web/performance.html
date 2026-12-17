@@ -125,8 +125,9 @@ async function watchMemberSummary(){
    if(!state.running){
     if(state.total){
      const t=result?.timings||{};
-     const parts=[state.message,`성공 ${state.success}/${state.total}`,`캐시 재사용 ${num(state.cache_hit_symbol_count||0)}`,`신규 조회 ${num(state.candle_lookup_symbol_count||0)}`,`전일종가 조회 ${Number(state.previous_close_lookup_seconds||0).toFixed(3)}s`,`등락률 계산 ${Number(state.return_calculation_seconds||0).toFixed(3)}s`,`테마 요약 반영 ${Number(state.theme_summary_apply_seconds||0).toFixed(3)}s`];
-     if(t.analysis_complete_seconds!=null)parts.push(`전체 분석 ${Number(t.analysis_complete_seconds).toFixed(3)}s`);
+     const parts=[state.message,`성공 ${state.success}/${state.total}`,`캐시 재사용 ${num(state.cache_hit_symbol_count||0)}`,`신규 조회 ${num(state.candle_lookup_symbol_count||0)}`,`캐시 읽기 ${Number(state.cache_read_seconds||0).toFixed(3)}s`,`전일종가 조회 ${Number(state.previous_close_lookup_seconds||0).toFixed(3)}s`,`등락률 계산 ${Number(state.return_calculation_seconds||0).toFixed(3)}s`,`테마 요약 반영 ${Number(state.theme_summary_apply_seconds||0).toFixed(3)}s`,`등락률 집계 ${Number(state.member_return_processing_seconds||0).toFixed(3)}s`];
+     if(t.analysis_total_seconds!=null)parts.push(`테마·시세 분석 ${Number(t.analysis_total_seconds).toFixed(3)}s`);
+     if(t.analysis_complete_seconds!=null)parts.push(`전체 완료 ${Number(t.analysis_complete_seconds).toFixed(3)}s`);
      document.getElementById("status").textContent=parts.join(" · ");
     }
     break;
