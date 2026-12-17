@@ -45,7 +45,7 @@ async function showDetail(code){
  const requestSeq=++detailRequestSeq;
  document.getElementById("detail").style.display="block";document.getElementById("detailTitle").textContent=t.name;document.getElementById("detailTitle").dataset.code=t.code;
  document.getElementById("detailSub").textContent=`테마코드 ${t.code} · 구성 ${t.member_count}개 · 개별 등락률 조회 중… · 토스 순위 ${t.source_rank}위`;
- const ms=[...t.members].sort((a,b)=>a.name.localeCompare(b.name,"ko"));
+ const ms=[...t.members].sort((a,b)=>{const av=a.change_pct,bv=b.change_pct; if(av==null&&bv==null)return a.name.localeCompare(b.name,"ko"); if(av==null)return 1; if(bv==null)return -1; return Number(bv)-Number(av)||a.name.localeCompare(b.name,"ko")});
  const drawMembers=()=>{document.getElementById("members").innerHTML=ms.map(m=>`<tr><td>${esc(m.code)}</td><td><a class="stock-link" href="https://finance.naver.com/item/main.naver?code=${encodeURIComponent(m.code)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">${esc(m.name)}</a></td><td>${m.price==null?"—":num(m.price)+(m.currency==="KRW"?"원":" "+esc(m.currency))}</td><td class="${cls(m.change_pct)}">${pct(m.change_pct)}</td><td>${esc(minuteTime(m.timestamp))}</td><td>${esc(m.return_status||m.quote_status||"missing")}</td></tr>`).join("");};
  drawMembers();
  document.getElementById("detail").scrollIntoView({behavior:"smooth",block:"nearest"});
@@ -109,7 +109,7 @@ async function watchMemberSummary(){
      if(detailCode&&document.getElementById("detail").style.display==="block"){
       const dt=result.themes.find(t=>t.code===detailCode);
       if(dt){document.getElementById("detailSub").textContent=`테마코드 ${dt.code} · 구성 ${dt.member_count}개 · 등락률 확인 ${dt.return_success_count??0}개 · 평균 ${pct(dt.member_mean_return)} · 상승 비율 ${ratio(dt.up_ratio)} · 전일 종가 대비 · 토스 순위 ${dt.source_rank}위`;
-       document.getElementById("members").innerHTML=[...dt.members].sort((a,b)=>a.name.localeCompare(b.name,"ko")).map(m=>`<tr><td>${esc(m.code)}</td><td><a class="stock-link" href="https://finance.naver.com/item/main.naver?code=${encodeURIComponent(m.code)}" target="_blank" rel="noopener noreferrer">${esc(m.name)}</a></td><td>${m.price==null?"—":num(m.price)+(m.currency==="KRW"?"원":" "+esc(m.currency))}</td><td class="${cls(m.change_pct)}">${pct(m.change_pct)}</td><td>${esc(minuteTime(m.timestamp))}</td><td>${esc(m.return_status||m.quote_status||"missing")}</td></tr>`).join("");}
+       document.getElementById("members").innerHTML=[...dt.members].sort((a,b)=>{const av=a.change_pct,bv=b.change_pct; if(av==null&&bv==null)return a.name.localeCompare(b.name,"ko"); if(av==null)return 1; if(bv==null)return -1; return Number(bv)-Number(av)||a.name.localeCompare(b.name,"ko")}).map(m=>`<tr><td>${esc(m.code)}</td><td><a class="stock-link" href="https://finance.naver.com/item/main.naver?code=${encodeURIComponent(m.code)}" target="_blank" rel="noopener noreferrer">${esc(m.name)}</a></td><td>${m.price==null?"—":num(m.price)+(m.currency==="KRW"?"원":" "+esc(m.currency))}</td><td class="${cls(m.change_pct)}">${pct(m.change_pct)}</td><td>${esc(minuteTime(m.timestamp))}</td><td>${esc(m.return_status||m.quote_status||"missing")}</td></tr>`).join("");}
      }
     }
    }
@@ -126,7 +126,10 @@ async function watchMemberSummary(){
  }
 }
 async function recalculate(scope){
+ // 범위 버튼은 검색 필터와 무관하게 선택 범위 전체를 새로 분석한다.
  memberWatchToken++;
+ appliedQuery="";
+ document.getElementById("search").value="";
  result=null; document.getElementById("themeCount").textContent="—";document.getElementById("stockCount").textContent="—";document.getElementById("mappingCount").textContent="—";document.getElementById("asOf").textContent="—";document.getElementById("source").textContent="";
  const buttons=[...document.querySelectorAll(".range-btn")];buttons.forEach(x=>x.disabled=true);
  const b=document.getElementById("recalc");if(b){b.disabled=true;if(b)b.textContent="시세 수집 중…";}
