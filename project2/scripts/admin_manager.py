@@ -197,8 +197,11 @@ def clear_daily_return_cache(
 def _default_quote_fetcher(stocks, *, persist=False, progress_callback=None):
     if str(ROOT / "project2" / "scripts") not in sys.path:
         sys.path.insert(0, str(ROOT / "project2" / "scripts"))
-    from quote_collector import collect_quotes
-    return collect_quotes(stocks, persist=persist, progress_callback=progress_callback)
+    import quote_collector
+    print(f"[P2-QUOTE-SOURCE] module={Path(quote_collector.__file__).resolve()}", flush=True)
+    return quote_collector.collect_quotes(
+        stocks, persist=persist, progress_callback=progress_callback
+    )
 
 
 def _default_toss_client_factory():
@@ -248,11 +251,29 @@ def prefetch_previous_closes(
 
     quotes = {}
     cached_symbols = set()
-    price_missing = len(stocks) - len(quote_result.get("quotes", {}))
-    for symbol, quote in quote_result.get("quotes", {}).items():
+    quote_rows = quote_result.get("quotes", {})
+    missing_symbols = sorted(set(stocks) - set(quote_rows))
+    missing_price_symbols = []
+    missing_timestamp_symbols = []
+    invalid_quote_details = []
+    for symbol, quote in quote_rows.items():
         quote_date = returns_collector._as_date(quote.get("timestamp"))
-        if returns_collector._number(quote.get("cur_prc")) is None or quote_date is None:
-            price_missing += 1
+        price_value = returns_collector._number(quote.get("cur_prc"))
+        if price_value is None or quote_date is None:
+            reasons = []
+            if price_value is None:
+                missing_price_symbols.append(symbol)
+                reasons.append("missing_or_invalid_current_price")
+            if quote_date is None:
+                missing_timestamp_symbols.append(symbol)
+                reasons.append("missing_or_invalid_timestamp")
+            invalid_quote_details.append({
+                "stk_cd": symbol,
+                "stk_nm": stocks.get(symbol, quote.get("stk_nm", "")),
+                "reasons": reasons,
+                "cur_prc_present": quote.get("cur_prc") not in (None, ""),
+                "timestamp_present": quote.get("timestamp") not in (None, ""),
+            })
             continue
         cache = returns_collector._read_cache(
             returns_collector._cache_path(symbol, quote_date),
@@ -269,6 +290,7 @@ def prefetch_previous_closes(
             "change_pct": None,
         }
 
+    price_missing = len(missing_symbols) + len(invalid_quote_details)
     symbols = list(quotes)
     cold_symbol_count = sum(1 for symbol in symbols if symbol not in cached_symbols)
     worker_clients = []
@@ -344,6 +366,18 @@ def prefetch_previous_closes(
         "master_last_modified": time.strftime("%Y-%m-%dT%H:%M:%S%z", time.localtime(Path(master_path).stat().st_mtime)),
         "current_price_success_count": len(symbols),
         "current_price_failure_count": max(0, len(stocks) - len(symbols)),
+        "current_price_matched_symbol_count": len(quote_rows),
+        "current_price_unmatched_symbol_count": len(missing_symbols),
+        "current_price_missing_price_count": len(missing_price_symbols),
+        "current_price_missing_timestamp_count": len(missing_timestamp_symbols),
+        "current_price_missing_both_count": len(set(missing_price_symbols) & set(missing_timestamp_symbols)),
+        "current_price_invalid_quote_details": invalid_quote_details,
+        "current_price_unmatched_symbols": missing_symbols,
+        "current_price_collector_diagnostics": quote_result.get("diagnostics", {}),
+        "current_price_collector_module": str(
+            Path(sys.modules["quote_collector"].__file__).resolve()
+        ) if "quote_collector" in sys.modules else None,
+        "current_price_count_invariant": len(symbols) + price_missing == len(stocks),
         "current_price_request_count": quote_result.get("request_count", 0),
         "current_price_http_attempt_count": quote_result.get("request_attempt_count", 0),
         "current_price_retry_count": quote_result.get("retry_count", 0),
@@ -366,7 +400,17 @@ def prefetch_previous_closes(
             if item.get("change_pct") is None
         ],
         "total_seconds": round(time.perf_counter() - started, 4),
-        "errors": quote_result.get("errors", []),
+        "errors": (
+            list(quote_result.get("errors", []))
+            + [
+                {
+                    "stk_cd": item["stk_cd"],
+                    "stk_nm": item["stk_nm"],
+                    "error": ",".join(item["reasons"]),
+                }
+                for item in invalid_quote_details
+            ]
+        ),
     }
     if progress_callback:
         progress_callback({
