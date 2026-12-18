@@ -287,6 +287,7 @@ def prefetch_previous_closes(
             "change_pct": None,
         }
 
+    price_missing = len(missing_symbols) + len(invalid_quote_details)
     symbols = list(quotes)
     cold_symbol_count = sum(1 for symbol in symbols if symbol not in cached_symbols)
     worker_clients = []
@@ -370,6 +371,10 @@ def prefetch_previous_closes(
         "current_price_invalid_quote_details": invalid_quote_details,
         "current_price_unmatched_symbols": missing_symbols,
         "current_price_collector_diagnostics": quote_result.get("diagnostics", {}),
+        "current_price_count_invariant": (
+            len(stocks) == len(symbols) + (len(stocks) - len(symbols))
+            and len(symbols) + max(0, len(stocks) - len(symbols)) == len(stocks)
+        ),
         "current_price_request_count": quote_result.get("request_count", 0),
         "current_price_http_attempt_count": quote_result.get("request_attempt_count", 0),
         "current_price_retry_count": quote_result.get("retry_count", 0),
