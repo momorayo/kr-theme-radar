@@ -80,12 +80,19 @@ def collect_quotes(
     quotes: dict[str, dict[str, Any]] = {}
     errors: list[dict[str, str]] = []
     request_count = 0
+    batch_diagnostics: list[dict[str, Any]] = []
+    unmatched_code_count = 0
+    unmatched_code_samples: list[str] = []
+    raw_response_row_count = 0
     for offset in range(0, len(codes), 200):
         batch = codes[offset:offset + 200]
         request_count += 1
         try:
             payload = client.prices(batch)
             rows = _records(payload)
+            raw_response_row_count += len(rows)
+            batch_matched: set[str] = set()
+            batch_unmatched = 0
             if not rows:
                 raise RuntimeError("토스 prices 응답의 result 배열을 찾지 못했습니다.")
             for row in rows:
@@ -93,7 +100,12 @@ def collect_quotes(
                 if code.isdigit():
                     code = code.zfill(6)
                 if code not in stocks:
+                    batch_unmatched += 1
+                    unmatched_code_count += 1
+                    if len(unmatched_code_samples) < 20 and code:
+                        unmatched_code_samples.append(code)
                     continue
+                batch_matched.add(code)
                 quotes[code] = {
                     "stk_cd": code,
                     "stk_nm": str(row.get("name") or row.get("stockName") or stocks[code]),
@@ -103,14 +115,35 @@ def collect_quotes(
                     "currency": row.get("currency", "KRW"),
                     "status": "ok" if row.get("lastPrice") not in (None, "") else "missing_price",
                 }
+            batch_diagnostics.append({
+                "batch_index": request_count,
+                "requested_count": len(batch),
+                "raw_response_row_count": len(rows),
+                "matched_symbol_count": len(batch_matched),
+                "missing_requested_count": len(set(batch) - batch_matched),
+                "unmatched_response_row_count": batch_unmatched,
+                "error": None,
+            })
         except Exception as exc:
             errors.extend({"stk_cd": code, "stk_nm": stocks.get(code, ""), "error": str(exc)} for code in batch)
+            batch_diagnostics.append({
+                "batch_index": request_count,
+                "requested_count": len(batch),
+                "raw_response_row_count": 0,
+                "matched_symbol_count": 0,
+                "missing_requested_count": len(batch),
+                "unmatched_response_row_count": 0,
+                "error": str(exc),
+            })
         if progress_callback:
             progress_callback(min(offset + len(batch), len(codes)), len(codes), len(quotes), len(errors))
 
+    error_codes = {item["stk_cd"] for item in errors}
+    missing_symbols = []
     for code in codes:
-        if code not in quotes and not any(e["stk_cd"] == code for e in errors):
+        if code not in quotes and code not in error_codes:
             errors.append({"stk_cd": code, "stk_nm": stocks.get(code, ""), "error": "토스 응답에서 종목을 찾지 못함"})
+            missing_symbols.append(code)
     if progress_callback and codes:
         progress_callback(len(codes), len(codes), len(quotes), len(errors))
 
@@ -119,6 +152,28 @@ def collect_quotes(
     for quote in quotes.values():
         quote.update(quote_timestamp_diagnostic(quote.get("timestamp"), collected_dt))
     freshness = summarize_quote_freshness(quotes)
+    missing_price_symbols = [code for code, item in quotes.items() if _number(item.get("cur_prc")) is None]
+    missing_timestamp_symbols = [code for code, item in quotes.items() if not item.get("timestamp")]
+    valid_quote_symbols = [
+        code for code, item in quotes.items()
+        if _number(item.get("cur_prc")) is not None and bool(item.get("timestamp"))
+    ]
+    diagnostic = {
+        "requested_symbol_count": len(codes),
+        "raw_response_row_count": raw_response_row_count,
+        "matched_symbol_count": len(quotes),
+        "valid_price_and_timestamp_count": len(valid_quote_symbols),
+        "missing_price_count": len(missing_price_symbols),
+        "missing_timestamp_count": len(missing_timestamp_symbols),
+        "missing_both_count": len(set(missing_price_symbols) & set(missing_timestamp_symbols)),
+        "not_matched_count": len(missing_symbols),
+        "request_error_count": sum(1 for item in errors if item.get("error") != "토스 응답에서 종목을 찾지 못함"),
+        "unmatched_response_row_count": unmatched_code_count,
+        "unmatched_response_code_samples": unmatched_code_samples,
+        "missing_symbol_samples": missing_symbols[:50],
+        "batch_diagnostics": batch_diagnostics,
+        "count_invariant": len(codes) == len(valid_quote_symbols) + len(set(codes) - set(valid_quote_symbols)),
+    }
     csv_file = None
     request_attempt_count = 0
     retry_count = 0
@@ -140,7 +195,7 @@ def collect_quotes(
             "run_id": run_id, "collected_at": collected, "provider": "Toss Invest",
             "endpoint": "GET /api/v1/prices", "requested_count": len(codes),
             "request_count": request_count, "success_count": len(quotes),
-            "failure_count": len(errors), "errors": errors, "quote_freshness": freshness,
+            "failure_count": len(errors), "errors": errors, "quote_freshness": freshness, "diagnostics": diagnostic,
         }
         (out / f"stock_quotes_{run_id}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
         csv_file = str(csv_path.relative_to(ROOT))
@@ -152,7 +207,7 @@ def collect_quotes(
         flush=True,
     )
     return {
-        "quotes": quotes, "collected_at": collected, "quote_freshness": freshness,
+        "quotes": quotes, "collected_at": collected, "quote_freshness": freshness, "diagnostics": diagnostic,
         "success_count": len(quotes), "failure_count": len(errors),
         "errors": errors, "request_count": request_count,
         "request_attempt_count": request_attempt_count, "retry_count": retry_count,
