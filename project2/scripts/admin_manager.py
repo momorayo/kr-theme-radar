@@ -197,8 +197,11 @@ def clear_daily_return_cache(
 def _default_quote_fetcher(stocks, *, persist=False, progress_callback=None):
     if str(ROOT / "project2" / "scripts") not in sys.path:
         sys.path.insert(0, str(ROOT / "project2" / "scripts"))
-    from quote_collector import collect_quotes
-    return collect_quotes(stocks, persist=persist, progress_callback=progress_callback)
+    import quote_collector
+    print(f"[P2-QUOTE-SOURCE] module={Path(quote_collector.__file__).resolve()}", flush=True)
+    return quote_collector.collect_quotes(
+        stocks, persist=persist, progress_callback=progress_callback
+    )
 
 
 def _default_toss_client_factory():
@@ -371,6 +374,9 @@ def prefetch_previous_closes(
         "current_price_invalid_quote_details": invalid_quote_details,
         "current_price_unmatched_symbols": missing_symbols,
         "current_price_collector_diagnostics": quote_result.get("diagnostics", {}),
+        "current_price_collector_module": str(
+            Path(sys.modules["quote_collector"].__file__).resolve()
+        ) if "quote_collector" in sys.modules else None,
         "current_price_count_invariant": len(symbols) + price_missing == len(stocks),
         "current_price_request_count": quote_result.get("request_count", 0),
         "current_price_http_attempt_count": quote_result.get("request_attempt_count", 0),
