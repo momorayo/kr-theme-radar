@@ -22,9 +22,9 @@ class DiagnosticPriceClient:
 class QuoteCollectorDiagnosticsTests(unittest.TestCase):
     def test_counts_matched_rows_invalid_fields_and_unmatched_rows(self):
         stocks = {"000001": "one", "000002": "two", "000003": "three"}
-        with patch.object(quote_collector, "TossClient", DiagnosticPriceClient), \\
-             patch.object(quote_collector, "ROOT", Path(tempfile.mkdtemp())):
-            result = quote_collector.collect_quotes(stocks, persist=False)
+        with patch.object(quote_collector, "TossClient", DiagnosticPriceClient):
+            with patch.object(quote_collector, "ROOT", Path(tempfile.mkdtemp())):
+                result = quote_collector.collect_quotes(stocks, persist=False)
 
         diagnostic = result["diagnostics"]
         self.assertEqual(diagnostic["requested_symbol_count"], 3)
