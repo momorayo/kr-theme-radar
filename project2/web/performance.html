@@ -9,7 +9,7 @@
 
 </style></head><body><main class="wrap">
 <header class="top"><div><div class="eyebrow">KR THEME ROTATION RADAR · PROJECT 02</div><div class="title">테마 등락 분석기</div><div class="sub">토스 공식 섹터 랭킹으로 상위 테마를 찾고, 구성 종목 현재가와 KRX 기준 전일 종가는 LS증권 REST API(t8407)로 조회합니다.</div></div></header>
-<section class="admin-panel" aria-label="P2 관리 기능"><div class="admin-head"><div><b>P2 관리 기능</b><div class="small muted">현재가와 KRX 기준 전일 종가는 LS증권 REST API(t8407)로 조회합니다.</div></div><div class="admin-actions"><button type="button" class="secondary" id="refreshThemesBtn" onclick="runAdminTask('/api/admin/theme-refresh')">테마 갱신하기</button><button type="button" class="secondary" id="prefetchClosesBtn" onclick="runAdminTask('/api/admin/previous-closes')">전일종가 불러오기</button><button type="button" class="danger" id="clearCacheBtn" onclick="clearDailyCache()">테스트용 캐시 지우기</button></div></div><div class="admin-state"><strong id="adminMessage">관리 기능 상태 확인 중</strong><div class="small" id="adminDetails"></div></div><div class="close-history" aria-label="전일 종가 수집 이력"><div class="close-history-item"><div class="close-history-label">마지막 수집 일시</div><div class="close-history-value" id="closeHistoryAt">—</div></div><div class="close-history-item"><div class="close-history-label">대상 종목 수</div><div class="close-history-value" id="closeHistoryTarget">—</div></div><div class="close-history-item"><div class="close-history-label">성공 / 실패</div><div class="close-history-value" id="closeHistoryCounts">—</div></div><div class="close-history-item"><div class="close-history-label">전체 소요시간</div><div class="close-history-value" id="closeHistoryDuration">—</div></div><div class="close-history-item"><div class="close-history-label">다음 자동 수집 예정</div><div class="close-history-value" id="closeHistoryNext">자동 예약 없음</div></div></div></section>
+<section class="admin-panel" aria-label="P2 관리 기능"><div class="admin-head"><div><b>P2 관리 기능</b><div class="small muted">현재가와 KRX 기준 전일 종가는 LS증권 REST API(t8407)로 조회합니다.</div></div><div class="admin-actions"><button type="button" class="secondary" id="refreshThemesBtn" onclick="runAdminTask('/api/admin/theme-refresh')">테마 갱신하기</button><button type="button" class="secondary" id="prefetchClosesBtn" onclick="runAdminTask('/api/admin/previous-closes')">전일종가 불러오기</button><button type="button" class="danger" id="clearCacheBtn" onclick="clearDailyCache()">테스트용 캐시 지우기</button></div></div><div class="admin-state"><strong id="adminMessage" hidden></strong><div class="small" id="adminDetails"></div></div><div class="close-history" aria-label="전일 종가 수집 이력"><div class="close-history-item"><div class="close-history-label">마지막 수집 일시</div><div class="close-history-value" id="closeHistoryAt">—</div></div><div class="close-history-item"><div class="close-history-label">대상 종목 수</div><div class="close-history-value" id="closeHistoryTarget">—</div></div><div class="close-history-item"><div class="close-history-label">성공 / 실패</div><div class="close-history-value" id="closeHistoryCounts">—</div></div><div class="close-history-item"><div class="close-history-label">전체 소요시간</div><div class="close-history-value" id="closeHistoryDuration">—</div></div><div class="close-history-item"><div class="close-history-label">다음 자동 수집 예정</div><div class="close-history-value" id="closeHistoryNext">자동 예약 없음</div></div></div></section>
 <section class="cards">
 <div class="card"><div class="label">분석 테마</div><div class="num" id="themeCount">—</div></div>
 <div class="card"><div class="label">고유 종목</div><div class="num" id="stockCount">—</div></div>
@@ -176,12 +176,12 @@ function showPreviousCloseHistory(history){
 function showAdminState(state){
  showPreviousCloseHistory(state.previous_close_history||null);
  const info=state.daily_return_cache||{};
- document.getElementById("adminMessage").textContent=state.message||"관리 작업 대기 중";
+ console.debug("[P2 admin status]",{message:state.message||null,daily_return_cache:info});
+ document.getElementById("adminMessage").textContent="";
  const parts=[];
  if(state.total)parts.push(`${num(state.done)} / ${num(state.total)} 처리`);
  if(state.success!=null&&state.total)parts.push(`성공 ${num(state.success)}`);
  if(state.failed)parts.push(`실패 ${num(state.failed)}`);
- if(info.cache_file_count!=null)parts.push(`전일 종가 캐시 ${num(info.cache_file_count)}개 · ${num(info.size_bytes||0)} bytes`);
  const result=state.result;
  if(result){
   if(result.p2_sector_cache)parts.push(`테마 ${num(result.p2_sector_cache.theme_count)}개 · 구성 ${num(result.p2_sector_cache.membership_count)}건 P2 동기화`);
