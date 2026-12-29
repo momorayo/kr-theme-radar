@@ -135,6 +135,7 @@ def collect_naver(
     themes_by_id: dict[str, dict[str, Any]] = {}
     list_pages: list[dict[str, Any]] = []
     total_count: int | None = None
+    listed_count = 0
 
     for page in range(1, MAX_THEME_PAGES + 1):
         payload = _naver_api_json(
@@ -146,6 +147,7 @@ def collect_naver(
                 f"Naver theme list 'groups' is not an array: {type(groups).__name__}"
             )
         found = 0
+        listed_count += len(groups)
         for group in groups:
             if not isinstance(group, dict):
                 continue
@@ -164,16 +166,22 @@ def collect_naver(
         list_pages.append({
             "page": page,
             "theme_count": found,
+            "listed_count": listed_count,
+            "unique_theme_count": len(themes_by_id),
             "total_count": total_count,
             "source": "m.stock.naver.com/api/stocks/theme",
         })
         print(
             f"[NAVER] 테마 목록 {page}페이지: {found}개 / "
-            f"누적 {len(themes_by_id)}개"
+            f"API 누적 {listed_count}개 / 고유 테마 {len(themes_by_id)}개"
+            + (f" / totalCount {total_count}개" if total_count is not None else "")
         )
+        # totalCount is the number of list entries, while themes_by_id is
+        # deduplicated by theme ID. Compare it with listed_count, not the
+        # unique count. A short page is also a reliable end-of-list signal.
         if found == 0 or (
-            total_count is not None and len(themes_by_id) >= total_count
-        ):
+            total_count is not None and listed_count >= total_count
+        ) or len(groups) < 100:
             break
         time.sleep(REQUEST_DELAY)
 
