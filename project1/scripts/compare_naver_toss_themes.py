@@ -181,6 +181,10 @@ def _naver_theme_members_api(
         if len(rows) < 100 or page_count == 0:
             break
         time.sleep(REQUEST_DELAY)
+    if not members:
+        raise RuntimeError(
+            f"Naver sector item API returned no parseable stocks for sectorCode={theme_id}"
+        )
     return [
         {"code": code, "name": name}
         for code, name in sorted(members.items())
