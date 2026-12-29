@@ -49,7 +49,8 @@ class LSQuoteClientTests(unittest.TestCase):
         self.assertEqual([len(c[1]["json"]["t8407InBlock"]["shcode"])//6 for c in session.calls], [50, 50, 1])
         self.assertEqual(result[0]["stk_cd"], "0004V0")
         self.assertEqual(result[0]["previous_close"], 95.0)
-        self.assertEqual(result[0]["change_pct_source"], "ls_t8407_diff")
+        self.assertEqual(result[0]["change_pct_source"], "ls_t8407_jnilclose")
+        self.assertAlmostEqual(result[0]["changePct"], (100 - 95) / 95 * 100)
         self.assertEqual(session.calls[0][0], "https://openapi.ls-sec.co.kr:8080/stock/market-data")
 
     def test_auth_env_missing_fails_without_secrets(self):
