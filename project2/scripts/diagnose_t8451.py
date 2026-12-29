@@ -106,7 +106,12 @@ def main() -> int:
                     stopped_on_429 = True
                     print("HTTP 429 received; stopping immediately to avoid further load.", file=sys.stderr)
                     break
-                response.raise_for_status()
+                if response.status_code >= 400:
+                    item["error"] = f"HTTP {response.status_code}"
+                    if response.status_code == 429:
+                        stopped_on_429 = True
+                        print("HTTP 429 received; stopping immediately to avoid further load.", file=sys.stderr)
+                        break
             except Exception as exc:
                 item.setdefault("error", f"{type(exc).__name__}: {str(exc)[:500]}")
                 payloads.append(item)
