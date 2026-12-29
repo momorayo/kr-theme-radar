@@ -111,7 +111,9 @@ def main() -> int:
                 item["rsp_cd"] = rsp_cd
                 item["rsp_msg"] = rsp_msg
 
-                app_error = bool(rsp_cd and rsp_cd != "00000") or bool(rsp_msg)
+                # LS returns a descriptive rsp_msg on successful responses too.
+                # Treat the response code as authoritative; require actual candle rows.
+                app_error = rsp_cd != "00000"
                 has_rows = isinstance(out_block1, list) and len(out_block1) > 0
                 is_success = response.status_code < 400 and not app_error and has_rows
                 item["success"] = is_success
