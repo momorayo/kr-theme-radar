@@ -14,8 +14,8 @@ class FakeResponse:
         pass
     def json(self):
         return {"t8407OutBlock1": [
-            {"shcode": "005930", "hname": "삼성전자", "price": "183700", "jnilclose": "180000", "diff": "2.06"},
-            {"shcode": "0004V0", "hname": "테스트", "price": "4695", "jnilclose": "4600", "diff": "2.07"},
+            {"shcode": "005930", "hname": "삼성전자", "price": "183700", "jnilclose": "180000", "diff": "99.99"},
+            {"shcode": "0004V0", "hname": "테스트", "price": "4695", "jnilclose": "4600", "diff": "99.99"},
         ]}
 
 
