@@ -95,250 +95,123 @@ def naver_stock_code(href: str) -> str | None:
     return None
 
 
-def _naver_front_json(
-    session: requests.Session, path: str, params: dict[str, Any], referer_path: str
+def _naver_api_json(
+    session: requests.Session, path: str
 ) -> Any:
-    url = f"https://m.stock.naver.com/front-api{path}"
+    url = f"https://m.stock.naver.com{path}"
     response = session.get(
         url,
-        params=params,
         headers={
-            "Accept": "application/json, text/plain, */*",
-            "Referer": f"https://m.stock.naver.com{referer_path}",
+            "Accept": "application/json",
+            "Accept-Language": "ko-KR,ko;q=0.9",
+            "Referer": "https://m.stock.naver.com/",
         },
         timeout=TIMEOUT,
     )
-    response.raise_for_status()
-    payload = response.json()
-    if isinstance(payload, dict) and "isSuccess" in payload:
-        if payload.get("isSuccess") is True and "result" in payload:
-            return payload["result"]
-        detail = payload.get("detailCode") or payload.get("code") or "unknown"
-        message = payload.get("message") or payload.get("error") or "Naver front-api request failed"
-        raise RuntimeError(f"Naver front-api error {detail}: {message}")
-    return payload
-
-
-def _find_dict_list(payload: Any, keys: tuple[str, ...]) -> list[dict[str, Any]]:
-    if isinstance(payload, list):
-        if all(isinstance(item, dict) for item in payload):
-            return payload
-        for item in payload:
-            found = _find_dict_list(item, keys)
-            if found:
-                return found
-    elif isinstance(payload, dict):
-        for key in keys:
-            value = payload.get(key)
-            if isinstance(value, list):
-                return [item for item in value if isinstance(item, dict)]
-        for value in payload.values():
-            if isinstance(value, (dict, list)):
-                found = _find_dict_list(value, keys)
-                if found:
-                    return found
-    return []
-
-
-def _naver_theme_members_api(
-    session: requests.Session, theme_id: str
-) -> list[dict[str, str]]:
-    members: dict[str, str] = {}
-    for page in range(1, MAX_MEMBER_PAGES + 1):
-        payload = _naver_front_json(
-            session,
-            "/domestic/sector/item/list",
-            {
-                "sectorCode": theme_id,
-                "sectorType": "theme",
-                "sectorSortType": "CHANGE_RATE",
-                "page": page,
-                "pageSize": 100,
-            },
-            "/domestic/home/theme/daily",
-        )
-        rows = _find_dict_list(
-            payload, ("stocks", "items", "result", "sectorItems", "itemList")
-        )
-        page_count = 0
-        for stock in rows:
-            code = str(
-                stock.get("itemCode") or stock.get("stockCode")
-                or stock.get("code") or stock.get("symbol") or ""
-            ).strip().upper()
-            if code.startswith("A") and len(code) == 7:
-                code = code[1:]
-            if code.isdigit() and len(code) <= 6:
-                code = code.zfill(6)
-            name = str(
-                stock.get("stockName") or stock.get("itemName")
-                or stock.get("name") or stock.get("stock_name") or ""
-            ).strip()
-            if re.fullmatch(r"\d{6}", code) and name:
-                if code not in members:
-                    members[code] = name
-                    page_count += 1
-        if len(rows) < 100 or page_count == 0:
-            break
-        time.sleep(REQUEST_DELAY)
-    if not members:
+    if not response.ok:
+        preview = response.text[:300].replace("\n", " ")
         raise RuntimeError(
-            f"Naver sector item API returned no parseable stocks for sectorCode={theme_id}"
+            f"Naver API HTTP {response.status_code}; "
+            f"url={response.url}; content_type={response.headers.get('Content-Type', '')}; "
+            f"body={preview}"
         )
-    return [
-        {"code": code, "name": name}
-        for code, name in sorted(members.items())
-    ]
-
-
-def _collect_naver_pc(
-    session: requests.Session,
-) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
-    themes_by_id: dict[str, dict[str, Any]] = {}
-    list_pages: list[dict[str, Any]] = []
-    for page in range(1, MAX_THEME_PAGES + 1):
-        url = f"{NAVER_THEME_LIST}?page={page}"
-        html = get_html(session, url)
-        found = 0
-        for anchor in parse_anchors(html):
-            theme_id = naver_theme_id(anchor["href"])
-            name = anchor["text"]
-            if theme_id and name:
-                themes_by_id.setdefault(theme_id, {"id": theme_id, "name": name, "members": []})
-                found += 1
-        list_pages.append({"page": page, "theme_links": found, "url": url})
-        print(f"[NAVER-PC] 테마 목록 {page}페이지: 링크 {found}개 / 누적 {len(themes_by_id)}개")
-        if found == 0:
-            break
-        time.sleep(REQUEST_DELAY)
-    if not themes_by_id:
+    try:
+        return response.json()
+    except ValueError as exc:
+        preview = response.text[:300].replace("\n", " ")
         raise RuntimeError(
-            "네이버 모바일 JSON과 PC HTML 모두 테마 목록을 찾지 못했습니다. "
-            "응답 차단 또는 API 응답 구조 변경을 확인하세요."
-        )
-    themes = list(themes_by_id.values())
-    for index, theme in enumerate(themes, 1):
-        members: dict[str, str] = {}
-        for page in range(1, MAX_MEMBER_PAGES + 1):
-            url = (
-                f"{NAVER_BASE}/sise/sise_group_detail.naver"
-                f"?type=theme&no={theme['id']}&page={page}"
-            )
-            html = get_html(session, url)
-            page_codes = 0
-            for anchor in parse_anchors(html):
-                code = naver_stock_code(anchor["href"])
-                name = anchor["text"]
-                if code and name:
-                    members.setdefault(code, name)
-                    page_codes += 1
-            if page_codes == 0:
-                break
-            time.sleep(REQUEST_DELAY)
-        theme["members"] = [
-            {"code": code, "name": name} for code, name in sorted(members.items())
-        ]
-        if index % 20 == 0 or index == len(themes):
-            print(f"[NAVER-PC] 구성종목 {index}/{len(themes)} 테마 완료")
-        time.sleep(REQUEST_DELAY)
-    return themes, list_pages
+            f"Naver API returned non-JSON; url={response.url}; "
+            f"content_type={response.headers.get('Content-Type', '')}; body={preview}"
+        ) from exc
 
 
 def collect_naver(
     session: requests.Session,
 ) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    # finance.naver.com PC theme pages now redirect to the stock.naver.com SPA.
+    # Use the currently observed mobile JSON endpoints instead:
+    # /api/stocks/theme?page=N&pageSize=100
+    # /api/stocks/theme/{no}?pageSize=100
     themes_by_id: dict[str, dict[str, Any]] = {}
     list_pages: list[dict[str, Any]] = []
-    api_error: str | None = None
+    total_count: int | None = None
 
-    try:
-        for page in range(1, MAX_THEME_PAGES + 1):
-            payload = _naver_front_json(
-                session,
-                "/stock/sectors/all",
-                {
-                    "nationType": "domestic",
-                    "sectorType": "theme",
-                    "sectorSortType": "CHANGE_RATE",
-                    "businessDayCategory": "daily",
-                    "page": page,
-                    "pageSize": 100,
-                },
-                "/domestic/home/theme/daily",
+    for page in range(1, MAX_THEME_PAGES + 1):
+        payload = _naver_api_json(
+            session, f"/api/stocks/theme?page={page}&pageSize=100"
+        )
+        groups = payload.get("groups", []) if isinstance(payload, dict) else []
+        if not isinstance(groups, list):
+            raise RuntimeError(
+                f"Naver theme list 'groups' is not an array: {type(groups).__name__}"
             )
-            rows = _find_dict_list(payload, ("sectors", "items", "result", "sectorList"))
-            found = 0
-            for row in rows:
-                theme_id = str(
-                    row.get("sectorCode") or row.get("sectorId")
-                    or row.get("id") or ""
-                ).strip()
-                name = str(
-                    row.get("sectorName") or row.get("name")
-                    or row.get("sector_name") or ""
-                ).strip()
-                if theme_id and name:
-                    themes_by_id.setdefault(
-                        theme_id, {"id": theme_id, "name": name, "members": []}
-                    )
-                    found += 1
-            list_pages.append({
-                "page": page,
-                "theme_links": found,
-                "source": "Naver mobile front-api JSON",
-            })
-            print(
-                f"[NAVER-API] 테마 목록 {page}페이지: {found}개 / "
-                f"누적 {len(themes_by_id)}개"
-            )
-            if found < 100:
-                break
-            time.sleep(REQUEST_DELAY)
-        if not themes_by_id:
-            raise RuntimeError("모바일 JSON 응답에서 테마 목록을 찾지 못했습니다.")
-    except Exception as exc:
-        api_error = f"{type(exc).__name__}: {exc}"
-        print(f"[NAVER] 모바일 JSON 수집 실패, PC HTML fallback 시도: {api_error}")
-        return _collect_naver_pc(session)
+        found = 0
+        for group in groups:
+            if not isinstance(group, dict):
+                continue
+            theme_id = str(group.get("no") or "").strip()
+            name = str(group.get("name") or "").strip()
+            if theme_id and name:
+                themes_by_id.setdefault(
+                    theme_id, {"id": theme_id, "name": name, "members": []}
+                )
+                found += 1
+        if isinstance(payload, dict) and payload.get("totalCount") is not None:
+            try:
+                total_count = int(payload["totalCount"])
+            except (TypeError, ValueError):
+                pass
+        list_pages.append({
+            "page": page,
+            "theme_count": found,
+            "total_count": total_count,
+            "source": "m.stock.naver.com/api/stocks/theme",
+        })
+        print(
+            f"[NAVER] 테마 목록 {page}페이지: {found}개 / "
+            f"누적 {len(themes_by_id)}개"
+        )
+        if found == 0 or (
+            total_count is not None and len(themes_by_id) >= total_count
+        ):
+            break
+        time.sleep(REQUEST_DELAY)
+
+    if not themes_by_id:
+        raise RuntimeError(
+            "네이버 테마 목록 API 응답에서 groups를 찾지 못했습니다. "
+            "HTTP 상태·응답 본문·Content-Type을 확인하세요."
+        )
 
     themes = list(themes_by_id.values())
     for index, theme in enumerate(themes, 1):
-        try:
-            theme["members"] = _naver_theme_members_api(session, theme["id"])
-            member_source = "Naver mobile front-api JSON"
-        except Exception as exc:
-            member_source = "PC HTML fallback"
-            print(
-                f"[NAVER] {theme['name']} 구성종목 API 실패, PC HTML fallback: "
-                f"{type(exc).__name__}: {exc}"
+        payload = _naver_api_json(
+            session, f"/api/stocks/theme/{theme['id']}?pageSize=100"
+        )
+        stocks = payload.get("stocks", []) if isinstance(payload, dict) else []
+        if not isinstance(stocks, list):
+            raise RuntimeError(
+                f"Naver theme detail stocks is not an array: theme={theme['name']}"
             )
-            members: dict[str, str] = {}
-            for page in range(1, MAX_MEMBER_PAGES + 1):
-                url = (
-                    f"{NAVER_BASE}/sise/sise_group_detail.naver"
-                    f"?type=theme&no={theme['id']}&page={page}"
-                )
-                html = get_html(session, url)
-                page_codes = 0
-                for anchor in parse_anchors(html):
-                    code = naver_stock_code(anchor["href"])
-                    name = anchor["text"]
-                    if code and name:
-                        members.setdefault(code, name)
-                        page_codes += 1
-                if page_codes == 0:
-                    break
-                time.sleep(REQUEST_DELAY)
-            theme["members"] = [
-                {"code": code, "name": name} for code, name in sorted(members.items())
-            ]
-        theme["member_source"] = member_source
+        members: dict[str, str] = {}
+        for stock in stocks:
+            if not isinstance(stock, dict):
+                continue
+            code = str(stock.get("itemCode") or "").strip().upper()
+            name = str(stock.get("stockName") or "").strip()
+            if re.fullmatch(r"[0-9A-Z]{6}", code) and name:
+                members.setdefault(code, name)
+        theme["members"] = [
+            {"code": code, "name": name} for code, name in sorted(members.items())
+        ]
+        theme["member_source"] = "m.stock.naver.com/api/stocks/theme/{no}"
         if index % 20 == 0 or index == len(themes):
-            print(f"[NAVER] 구성종목 {index}/{len(themes)} 테마 완료")
+            print(
+                f"[NAVER] 구성종목 {index}/{len(themes)} 테마 완료 "
+                f"(현재 {theme['name']}: {len(members)}종목)"
+            )
         time.sleep(REQUEST_DELAY)
 
-    if api_error:
-        list_pages.append({"fallback_reason": api_error})
     return themes, list_pages
 
 
@@ -529,7 +402,7 @@ def main() -> int:
     result.update({
         "run_id": run_id,
         "collected_at": datetime.now().astimezone().isoformat(timespec="seconds"),
-        "naver_source": "Naver mobile front-api JSON, with PC HTML fallback (unofficial public endpoints/pages)",
+        "naver_source": "Naver mobile JSON: m.stock.naver.com/api/stocks/theme and /api/stocks/theme/{no} (unofficial public endpoints)",
         "naver_list_pages": naver_pages,
         "toss_source": toss_meta,
         "matching_rule": "정규화 테마명 완전 일치; 종목코드 기준 구성 비교; 별도 이름 유사 후보는 Jaccard 30% 이상 및 공통 2종목 이상",
