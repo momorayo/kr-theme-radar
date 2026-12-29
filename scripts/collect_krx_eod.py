@@ -34,7 +34,7 @@ from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_BASE_URL = "https://openapi.krx.co.kr"
+DEFAULT_BASE_URL = "https://data-dbg.krx.co.kr"
 MARKETS = {
     "KOSPI": "stk_bydd_trd",
     "KOSDAQ": "ksq_bydd_trd",
