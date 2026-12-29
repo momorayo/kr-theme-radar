@@ -207,14 +207,19 @@ class LSQuoteClient:
                     continue
                 price = _num(item.get("price"))
                 previous_close = _num(item.get("jnilclose"))
-                pct = _num(item.get("diff"))
+                current_price = abs(price) if price is not None else None
+                pct = (
+                    (current_price - previous_close) / previous_close * 100.0
+                    if current_price is not None and previous_close is not None and previous_close > 0
+                    else None
+                )
                 rows.append({
                     "stk_cd": code, "stk_nm": str(item.get("hname") or ""),
-                    "cur_prc": abs(price) if price is not None else None,
+                    "cur_prc": current_price,
                     "cur_prc_raw": item.get("price"),
                     "previous_close": previous_close,
                     "changePct": pct,
-                    "change_pct_source": "ls_t8407_diff" if pct is not None else None,
+                    "change_pct_source": "ls_t8407_jnilclose" if pct is not None else None,
                     "source_timestamp": None, "received_at": _now_iso(),
                     "base_pric": previous_close, "flu_rt": pct,
                     "http_status": 200, "return_code": "0", "_error_category": None,
