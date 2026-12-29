@@ -3,7 +3,8 @@ from __future__ import annotations
 """Small, sequential live diagnostic for LS t8451 (KRX daily candles).
 
 Uses the existing project .env via ls_quote_client. Never prints credentials.
-Default spacing is deliberately conservative (1.05s); stop immediately on HTTP 429.
+Default spacing is deliberately conservative (1.05s). Stops on HTTP 429,
+LS transaction-limit errors, or any application-level response error.
 """
 
 import argparse
@@ -21,10 +22,11 @@ from ls_quote_client import LSQuoteClient  # noqa: E402
 
 
 DEFAULT_SYMBOLS = ["005930", "000660", "035420", "035720", "005380"]
+RATE_LIMIT_CODES = {"IGW00201"}
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Measure LS t8451 KRX daily-chart response and safe request spacing.")
+    parser = argparse.ArgumentParser(description="Validate LS t8451 KRX daily-chart response and conservative request spacing.")
     parser.add_argument("--symbols", nargs="+", default=DEFAULT_SYMBOLS, help="6-character stock codes (default: 5 large-cap examples)")
     parser.add_argument("--interval", type=float, default=1.05, help="minimum seconds between calls; default 1.05")
     parser.add_argument("--count", type=int, default=5, help="daily rows requested per symbol (default: 5)")
@@ -33,7 +35,7 @@ def main() -> int:
     args = parser.parse_args()
 
     if args.interval < 1.0:
-        parser.error("--interval must be >= 1.0 to avoid deliberately probing below the documented 1 req/sec limit")
+        parser.error("--interval must be >= 1.0; do not probe below the conservative 1 req/sec interval")
     if not 1 <= args.count <= 500:
         parser.error("--count must be between 1 and 500")
     symbols = list(dict.fromkeys(s.strip() for s in args.symbols))
@@ -46,7 +48,8 @@ def main() -> int:
     payloads: list[dict[str, Any]] = []
     timings: list[float] = []
     last_start = 0.0
-    stopped_on_429 = False
+    stopped_reason = ""
+    successful_calls = 0
 
     try:
         for index, symbol in enumerate(symbols):
@@ -62,6 +65,7 @@ def main() -> int:
                     "qrycnt": args.count,
                     "sdate": (today - timedelta(days=args.days_back)).strftime("%Y%m%d"),
                     "edate": today.strftime("%Y%m%d"),
+                    "comp_yn": "N",
                     "sujung": "N",
                     "exchgubun": "K",
                 }
@@ -89,63 +93,91 @@ def main() -> int:
                 except ValueError:
                     data = {"_non_json_body": response.text[:2000]}
                 item["response"] = data
+
+                out_block1 = None
                 if isinstance(data, dict):
                     item["top_level_keys"] = list(data.keys())
                     for key, value in data.items():
                         if key.endswith("OutBlock") and isinstance(value, dict):
                             item[f"{key}_keys"] = list(value.keys())
                         elif key.endswith("OutBlock1") and isinstance(value, list):
+                            out_block1 = value
                             item[f"{key}_count"] = len(value)
                             item[f"{key}_first_row_keys"] = list(value[0].keys()) if value and isinstance(value[0], dict) else []
-                            item[f"{key}_first_row"] = value[0] if value else None
-                    item["rsp_cd"] = data.get("rsp_cd")
-                    item["rsp_msg"] = data.get("rsp_msg")
+                            item[f"{key}_first_row"] = value[0] if value and isinstance(value[0], dict) else None
+
+                rsp_cd = data.get("rsp_cd") if isinstance(data, dict) else None
+                rsp_msg = data.get("rsp_msg") if isinstance(data, dict) else None
+                item["rsp_cd"] = rsp_cd
+                item["rsp_msg"] = rsp_msg
+
+                app_error = bool(rsp_cd and rsp_cd != "00000") or bool(rsp_msg)
+                has_rows = isinstance(out_block1, list) and len(out_block1) > 0
+                is_success = response.status_code < 400 and not app_error and has_rows
+                item["success"] = is_success
                 payloads.append(item)
-                print(f"[{index + 1}/{len(symbols)}] {symbol}: HTTP {response.status_code}, {elapsed_ms:.0f} ms, rsp_cd={item.get('rsp_cd')!r}")
+
+                print(
+                    f"[{index + 1}/{len(symbols)}] {symbol}: HTTP {response.status_code}, "
+                    f"{elapsed_ms:.0f} ms, rsp_cd={rsp_cd!r}, rows={len(out_block1) if isinstance(out_block1, list) else 0}, "
+                    f"success={is_success}"
+                )
+
                 if response.status_code == 429:
-                    stopped_on_429 = True
-                    print("HTTP 429 received; stopping immediately to avoid further load.", file=sys.stderr)
+                    stopped_reason = "HTTP_429"
+                elif rsp_cd in RATE_LIMIT_CODES:
+                    stopped_reason = f"RATE_LIMIT_{rsp_cd}"
+                elif response.status_code >= 400:
+                    stopped_reason = f"HTTP_{response.status_code}"
+                elif app_error:
+                    stopped_reason = f"APPLICATION_ERROR_{rsp_cd or 'UNKNOWN'}"
+                elif not has_rows:
+                    stopped_reason = "EMPTY_OUTBLOCK1"
+
+                if stopped_reason:
+                    print(f"Stopping immediately: {stopped_reason}", file=sys.stderr)
                     break
-                if response.status_code >= 400:
-                    item["error"] = f"HTTP {response.status_code}"
-                    if response.status_code == 429:
-                        stopped_on_429 = True
-                        print("HTTP 429 received; stopping immediately to avoid further load.", file=sys.stderr)
-                        break
+
+                successful_calls += 1
+
             except Exception as exc:
                 item.setdefault("error", f"{type(exc).__name__}: {str(exc)[:500]}")
+                item["success"] = False
                 payloads.append(item)
+                stopped_reason = "REQUEST_EXCEPTION"
                 print(f"[{index + 1}/{len(symbols)}] {symbol}: ERROR {item['error']}", file=sys.stderr)
-                # Do not fan out retries during a rate-limit/transport diagnostic.
-                if getattr(getattr(exc, "response", None), "status_code", None) == 429:
-                    stopped_on_429 = True
-                    break
+                break
     finally:
         client.close()
 
+    output = Path(args.output) if args.output else ROOT / "benchmarks" / f"t8451_diagnostic_{datetime.now().strftime('%Y%m%d_%H%M%S')}.json"
+    output.parent.mkdir(parents=True, exist_ok=True)
     result = {
         "diagnostic": "LS t8451 KRX daily candle",
         "created_at": datetime.now().astimezone().isoformat(timespec="seconds"),
         "settings": {
             "tr_cd": "t8451", "path": "/stock/chart", "gubun": "2",
-            "sujung": "N", "exchgubun": "K", "interval_seconds": args.interval,
-            "requested_count": args.count, "symbols": symbols,
+            "comp_yn": "N", "sujung": "N", "exchgubun": "K",
+            "interval_seconds": args.interval, "requested_count": args.count,
+            "symbols": symbols,
         },
         "summary": {
-            "calls_completed": len(payloads),
-            "http_429_seen": stopped_on_429,
+            "calls_attempted": len(payloads),
+            "successful_calls": successful_calls,
+            "failed_calls": len(payloads) - successful_calls,
+            "http_429_seen": any(x.get("http_status") == 429 for x in payloads),
+            "rate_limit_error_seen": any(x.get("rsp_cd") in RATE_LIMIT_CODES for x in payloads),
+            "stopped_reason": stopped_reason or None,
             "avg_elapsed_ms": round(sum(timings) / len(timings), 2) if timings else None,
             "min_elapsed_ms": min(timings) if timings else None,
             "max_elapsed_ms": max(timings) if timings else None,
         },
         "calls": payloads,
     }
-    output = Path(args.output) if args.output else ROOT / "benchmarks" / f"t8451_diagnostic_{datetime.now().strftime('%Y%m%d_%H%M%S')}.json"
-    output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"\nSaved diagnostic output: {output}")
     print(json.dumps(result["summary"], ensure_ascii=False, indent=2))
-    return 2 if stopped_on_429 else (1 if any("error" in x for x in payloads) else 0)
+    return 0 if successful_calls == len(payloads) and not stopped_reason else 1
 
 
 if __name__ == "__main__":
