@@ -578,6 +578,8 @@ class Handler(SimpleHTTPRequestHandler):
                         "currency": m.get("currency", "KRW"),
                         "change_pct": m.get("change_pct"),
                         "change_pct_source": m.get("change_pct_source"),
+                        "previous_close": m.get("previous_close"),
+                        "quote_provider": m.get("quote_provider"),
                     }
                     for m in members
                 }
@@ -613,7 +615,7 @@ class Handler(SimpleHTTPRequestHandler):
                     "requested_count": len(members),
                     "success_count": success_count,
                     "summary": summary,
-                    "source": "Toss /api/v1/candles (interval=1d, adjusted=false)",
+                    "source": "LS t8407 jnilclose (KRX previous close); Toss daily candles for legacy quotes only",
                 })
             except Exception as exc:
                 with LOCK:
