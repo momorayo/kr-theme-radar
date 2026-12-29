@@ -215,6 +215,31 @@ def collect_naver(
     return themes, list_pages
 
 
+def _find_dict_list(payload: Any, keys: tuple[str, ...]) -> list[dict[str, Any]]:
+    """Find the first non-empty list of dictionaries under the preferred response keys.
+
+    Toss responses may wrap the actual array in one or more envelope objects.
+    Check preferred keys at each level before descending into nested values.
+    """
+    if isinstance(payload, dict):
+        for key in keys:
+            value = payload.get(key)
+            if isinstance(value, list):
+                rows = [item for item in value if isinstance(item, dict)]
+                if rows:
+                    return rows
+        for value in payload.values():
+            found = _find_dict_list(value, keys)
+            if found:
+                return found
+    elif isinstance(payload, list):
+        for value in payload:
+            found = _find_dict_list(value, keys)
+            if found:
+                return found
+    return []
+
+
 def first_list(payload: Any, keys: tuple[str, ...]) -> list[dict[str, Any]]:
     return _find_dict_list(payload, keys)
 
