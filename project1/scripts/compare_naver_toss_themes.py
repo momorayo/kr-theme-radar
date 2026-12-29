@@ -193,30 +193,101 @@ def collect_naver(
 
     themes = list(themes_by_id.values())
     for index, theme in enumerate(themes, 1):
-        payload = _naver_api_json(
-            session, f"/api/stocks/theme/{theme['id']}?pageSize=100"
-        )
-        stocks = payload.get("stocks", []) if isinstance(payload, dict) else []
-        if not isinstance(stocks, list):
-            raise RuntimeError(
-                f"Naver theme detail stocks is not an array: theme={theme['name']}"
-            )
         members: dict[str, str] = {}
-        for stock in stocks:
-            if not isinstance(stock, dict):
-                continue
-            code = str(stock.get("itemCode") or "").strip().upper()
-            name = str(stock.get("stockName") or "").strip()
-            if re.fullmatch(r"[0-9A-Z]{6}", code) and name:
-                members.setdefault(code, name)
+        cursor: str | None = None
+        seen_cursors: set[str] = set()
+        page_count = 0
+
+        while True:
+            params = {
+                "sortType": "marketCap",
+                "sortDirection": "desc",
+                "size": 100,
+            }
+            if cursor:
+                params["cursor"] = cursor
+            url = (
+                f"https://stock.naver.com/api/domestic/market/theme/"
+                f"{theme['id']}/stocklist"
+            )
+            response = session.get(
+                url,
+                params=params,
+                headers={
+                    "Accept": "application/json",
+                    "Accept-Language": "ko-KR,ko;q=0.9",
+                    "Referer": "https://stock.naver.com/",
+                },
+                timeout=TIMEOUT,
+            )
+            if not response.ok:
+                preview = response.text[:300].replace("\\n", " ")
+                raise RuntimeError(
+                    f"Naver theme stocklist HTTP {response.status_code}; "
+                    f"theme={theme['name']} ({theme['id']}); url={response.url}; "
+                    f"content_type={response.headers.get('Content-Type', '')}; "
+                    f"body={preview}"
+                )
+            try:
+                payload = response.json()
+            except ValueError as exc:
+                preview = response.text[:300].replace("\\n", " ")
+                raise RuntimeError(
+                    f"Naver theme stocklist returned non-JSON; "
+                    f"theme={theme['name']} ({theme['id']}); url={response.url}; "
+                    f"content_type={response.headers.get('Content-Type', '')}; "
+                    f"body={preview}"
+                ) from exc
+
+            if not isinstance(payload, dict) or not isinstance(payload.get("items"), list):
+                raise RuntimeError(
+                    f"Naver theme stocklist has unexpected response shape: "
+                    f"theme={theme['name']} ({theme['id']}); payload={payload!r}"
+                )
+
+            page_count += 1
+            stocks = payload["items"]
+            for stock in stocks:
+                if not isinstance(stock, dict):
+                    continue
+                code = str(stock.get("itemCode") or "").strip().upper()
+                name = str(stock.get("itemName") or "").strip()
+                if re.fullmatch(r"[0-9A-Z]{6}", code) and name:
+                    members.setdefault(code, name)
+
+            has_next = payload.get("hasNext") is True
+            next_cursor = payload.get("cursor")
+            if not has_next:
+                break
+            if not isinstance(next_cursor, str) or not next_cursor:
+                raise RuntimeError(
+                    f"Naver theme stocklist says hasNext=true without cursor: "
+                    f"theme={theme['name']} ({theme['id']})"
+                )
+            if next_cursor in seen_cursors:
+                raise RuntimeError(
+                    f"Naver theme stocklist repeated cursor: "
+                    f"theme={theme['name']} ({theme['id']}); cursor={next_cursor}"
+                )
+            if page_count >= MAX_MEMBER_PAGES:
+                raise RuntimeError(
+                    f"Naver theme stocklist exceeded {MAX_MEMBER_PAGES} pages: "
+                    f"theme={theme['name']} ({theme['id']})"
+                )
+            seen_cursors.add(next_cursor)
+            cursor = next_cursor
+
         theme["members"] = [
             {"code": code, "name": name} for code, name in sorted(members.items())
         ]
-        theme["member_source"] = "m.stock.naver.com/api/stocks/theme/{no}"
+        theme["member_source"] = (
+            "stock.naver.com/api/domestic/market/theme/{no}/stocklist (cursor pagination)"
+        )
+        theme["member_page_count"] = page_count
         if index % 20 == 0 or index == len(themes):
             print(
                 f"[NAVER] 구성종목 {index}/{len(themes)} 테마 완료 "
-                f"(현재 {theme['name']}: {len(members)}종목)"
+                f"(현재 {theme['name']}: {len(members)}종목, {page_count}페이지)"
             )
         time.sleep(REQUEST_DELAY)
 
@@ -435,7 +506,7 @@ def main() -> int:
     result.update({
         "run_id": run_id,
         "collected_at": datetime.now().astimezone().isoformat(timespec="seconds"),
-        "naver_source": "Naver mobile JSON: m.stock.naver.com/api/stocks/theme and /api/stocks/theme/{no} (unofficial public endpoints)",
+        "naver_source": "Naver mobile JSON theme list plus stock.naver.com/api/domestic/market/theme/{no}/stocklist cursor pagination (unofficial public endpoints)",
         "naver_list_pages": naver_pages,
         "toss_source": toss_meta,
         "matching_rule": "정규화 테마명 완전 일치; 종목코드 기준 구성 비교; 별도 이름 유사 후보는 Jaccard 30% 이상 및 공통 2종목 이상",
