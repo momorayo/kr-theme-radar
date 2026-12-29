@@ -1,0 +1,54 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "005930",
+        "name": "삼성전자",
+        "volume": "11799616",
+        "tradingAmount": "2131036732100",
+        "marketCapitalization": "1200758998382300",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "066570",
+        "name": "LG전자",
+        "volume": "553281",
+        "tradingAmount": "95170518750",
+        "marketCapitalization": "29897264219400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "037070",
+        "name": "파세코",
+        "volume": "21991",
+        "tradingAmount": "158557480",
+        "marketCapitalization": "143400000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "002700",
+        "name": "신일전자",
+        "volume": "126085",
+        "tradingAmount": "126660288",
+        "marketCapitalization": "65875258605",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "067170",
+        "name": "오텍",
+        "volume": "131207",
+        "tradingAmount": "263443467",
+        "marketCapitalization": "60646343517",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "044340",
+        "name": "위닉스",
+        "volume": "17168",
+        "tradingAmount": "49832688",
+        "marketCapitalization": "52726603750",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

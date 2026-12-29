@@ -1,0 +1,115 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T16:24:34+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "170",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "170",
+    "thema_nm": "강관",
+    "stk_num": "6",
+    "flu_sig": "5",
+    "flu_rt": "-5.12",
+    "rising_stk_num": "3",
+    "fall_stk_num": "3",
+    "dt_prft_rt": "+11.79",
+    "main_stk": "하이스틸, 세아제강지주"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 6,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 6,
+  "rows": [
+    {
+      "stk_cd": "071090",
+      "stk_nm": "하이스틸",
+      "cur_prc": "+2820",
+      "flu_sig": "2",
+      "pred_pre": "+30",
+      "flu_rt": "+1.08",
+      "acc_trde_qty": "44264",
+      "sel_bid": "-2770",
+      "sel_req": "20",
+      "buy_bid": "-2730",
+      "buy_req": "35",
+      "dt_prft_rt_n": "+4.64"
+    },
+    {
+      "stk_cd": "003030",
+      "stk_nm": "세아제강지주",
+      "cur_prc": "+129200",
+      "flu_sig": "2",
+      "pred_pre": "+1000",
+      "flu_rt": "+0.78",
+      "acc_trde_qty": "36941",
+      "sel_bid": "+130300",
+      "sel_req": "1",
+      "buy_bid": "+129100",
+      "buy_req": "5",
+      "dt_prft_rt_n": "+8.85"
+    },
+    {
+      "stk_cd": "014280",
+      "stk_nm": "금강공업",
+      "cur_prc": "+4065",
+      "flu_sig": "2",
+      "pred_pre": "+25",
+      "flu_rt": "+0.62",
+      "acc_trde_qty": "27343",
+      "sel_bid": "+4060",
+      "sel_req": "500",
+      "buy_bid": "-4030",
+      "buy_req": "2",
+      "dt_prft_rt_n": "+2.78"
+    },
+    {
+      "stk_cd": "008970",
+      "stk_nm": "KBI동양철관",
+      "cur_prc": "-1109",
+      "flu_sig": "5",
+      "pred_pre": "-2",
+      "flu_rt": "-0.18",
+      "acc_trde_qty": "465092",
+      "sel_bid": "-1109",
+      "sel_req": "1067",
+      "buy_bid": "-1102",
+      "buy_req": "1",
+      "dt_prft_rt_n": "+4.72"
+    },
+    {
+      "stk_cd": "005010",
+      "stk_nm": "휴스틸",
+      "cur_prc": "-3070",
+      "flu_sig": "5",
+      "pred_pre": "-95",
+      "flu_rt": "-3.00",
+      "acc_trde_qty": "430068",
+      "sel_bid": "-3075",
+      "sel_req": "89",
+      "buy_bid": "-3050",
+      "buy_req": "1000",
+      "dt_prft_rt_n": "+9.25"
+    },
+    {
+      "stk_cd": "009730",
+      "stk_nm": "이렘",
+      "cur_prc": "-1155",
+      "flu_sig": "4",
+      "pred_pre": "-495",
+      "flu_rt": "-30.00",
+      "acc_trde_qty": "3906922",
+      "sel_bid": "-1155",
+      "sel_req": "4714",
+      "buy_bid": "0",
+      "buy_req": "0",
+      "dt_prft_rt_n": "-23.15"
+    }
+  ]
+}

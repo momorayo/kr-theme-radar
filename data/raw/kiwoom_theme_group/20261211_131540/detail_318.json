@@ -1,0 +1,73 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-11T13:15:54+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "318",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "318",
+    "thema_nm": "식자재유통",
+    "stk_num": "3",
+    "flu_sig": "5",
+    "flu_rt": "-0.58",
+    "rising_stk_num": "0",
+    "fall_stk_num": "2",
+    "dt_prft_rt": "+6.97",
+    "main_stk": "CJ프레시웨이, 현대지에프홀딩스"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 3,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 3,
+  "rows": [
+    {
+      "stk_cd": "051500",
+      "stk_nm": "CJ프레시웨이",
+      "cur_prc": "21600",
+      "flu_sig": "3",
+      "pred_pre": "0",
+      "flu_rt": "0.00",
+      "acc_trde_qty": "2071",
+      "sel_bid": "+21650",
+      "sel_req": "59",
+      "buy_bid": "21600",
+      "buy_req": "35",
+      "dt_prft_rt_n": "+1.89"
+    },
+    {
+      "stk_cd": "005440",
+      "stk_nm": "현대지에프홀딩스",
+      "cur_prc": "-12350",
+      "flu_sig": "5",
+      "pred_pre": "-110",
+      "flu_rt": "-0.88",
+      "acc_trde_qty": "230103",
+      "sel_bid": "-12360",
+      "sel_req": "69",
+      "buy_bid": "-12350",
+      "buy_req": "56",
+      "dt_prft_rt_n": "-2.37"
+    },
+    {
+      "stk_cd": "001680",
+      "stk_nm": "대상",
+      "cur_prc": "-16640",
+      "flu_sig": "5",
+      "pred_pre": "-170",
+      "flu_rt": "-1.01",
+      "acc_trde_qty": "43814",
+      "sel_bid": "-16650",
+      "sel_req": "12",
+      "buy_bid": "-16640",
+      "buy_req": "241",
+      "dt_prft_rt_n": "+0.48"
+    }
+  ]
+}

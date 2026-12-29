@@ -1,0 +1,54 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "329180",
+        "name": "HD현대중공업",
+        "volume": "94584",
+        "tradingAmount": "25887670250",
+        "marketCapitalization": "29126739937500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "042660",
+        "name": "한화오션",
+        "volume": "556330",
+        "tradingAmount": "28330565225",
+        "marketCapitalization": "15994779166800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "010140",
+        "name": "삼성중공업",
+        "volume": "2111541",
+        "tradingAmount": "32633206345",
+        "marketCapitalization": "13992000000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "439260",
+        "name": "대한조선",
+        "volume": "17318",
+        "tradingAmount": "687387125",
+        "marketCapitalization": "1540689128500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "097230",
+        "name": "HJ중공업",
+        "volume": "179492",
+        "tradingAmount": "2220247255",
+        "marketCapitalization": "1127788846560",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "100090",
+        "name": "SK오션플랜트",
+        "volume": "118350",
+        "tradingAmount": "1156593850",
+        "marketCapitalization": "613535226780",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

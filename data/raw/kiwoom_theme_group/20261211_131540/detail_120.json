@@ -1,0 +1,73 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-11T13:16:22+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "120",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "120",
+    "thema_nm": "화력_발전기자재",
+    "stk_num": "3",
+    "flu_sig": "2",
+    "flu_rt": "+0.74",
+    "rising_stk_num": "1",
+    "fall_stk_num": "2",
+    "dt_prft_rt": "-0.58",
+    "main_stk": "비에이치아이, SNT에너지"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 3,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 3,
+  "rows": [
+    {
+      "stk_cd": "083650",
+      "stk_nm": "비에이치아이",
+      "cur_prc": "+39500",
+      "flu_sig": "2",
+      "pred_pre": "+1900",
+      "flu_rt": "+5.05",
+      "acc_trde_qty": "383468",
+      "sel_bid": "+39550",
+      "sel_req": "157",
+      "buy_bid": "+39500",
+      "buy_req": "134",
+      "dt_prft_rt_n": "+5.33"
+    },
+    {
+      "stk_cd": "100840",
+      "stk_nm": "SNT에너지",
+      "cur_prc": "-25950",
+      "flu_sig": "5",
+      "pred_pre": "-100",
+      "flu_rt": "-0.38",
+      "acc_trde_qty": "60785",
+      "sel_bid": "-25950",
+      "sel_req": "170",
+      "buy_bid": "-25850",
+      "buy_req": "13",
+      "dt_prft_rt_n": "-1.33"
+    },
+    {
+      "stk_cd": "015590",
+      "stk_nm": "DKME",
+      "cur_prc": "-1975",
+      "flu_sig": "5",
+      "pred_pre": "-35",
+      "flu_rt": "-1.74",
+      "acc_trde_qty": "17860",
+      "sel_bid": "-1975",
+      "sel_req": "549",
+      "buy_bid": "-1971",
+      "buy_req": "24",
+      "dt_prft_rt_n": "-3.19"
+    }
+  ]
+}

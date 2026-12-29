@@ -1,0 +1,46 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "475580",
+        "name": "에이럭스",
+        "volume": "101165",
+        "tradingAmount": "666526860",
+        "marketCapitalization": "88561850000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "215100",
+        "name": "로보로보",
+        "volume": "58084",
+        "tradingAmount": "212790928",
+        "marketCapitalization": "73966630290",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "129890",
+        "name": "앱코",
+        "volume": "131657",
+        "tradingAmount": "131472421",
+        "marketCapitalization": "45317873990",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "457600",
+        "name": "벡트로보틱스",
+        "volume": "264446",
+        "tradingAmount": "785708442",
+        "marketCapitalization": "42561787500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "115530",
+        "name": "씨엔플러스",
+        "volume": "10510",
+        "tradingAmount": "16392912",
+        "marketCapitalization": "14237629245",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

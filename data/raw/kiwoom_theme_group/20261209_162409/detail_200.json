@@ -1,0 +1,101 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T16:24:12+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "200",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "200",
+    "thema_nm": "건설_해외건설",
+    "stk_num": "5",
+    "flu_sig": "5",
+    "flu_rt": "-1.62",
+    "rising_stk_num": "0",
+    "fall_stk_num": "5",
+    "dt_prft_rt": "+23.57",
+    "main_stk": "GS건설, DL"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 5,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 5,
+  "rows": [
+    {
+      "stk_cd": "006360",
+      "stk_nm": "GS건설",
+      "cur_prc": "-32100",
+      "flu_sig": "5",
+      "pred_pre": "-200",
+      "flu_rt": "-0.62",
+      "acc_trde_qty": "486015",
+      "sel_bid": "-32100",
+      "sel_req": "756",
+      "buy_bid": "-32050",
+      "buy_req": "129",
+      "dt_prft_rt_n": "-1.68"
+    },
+    {
+      "stk_cd": "000210",
+      "stk_nm": "DL",
+      "cur_prc": "-50600",
+      "flu_sig": "5",
+      "pred_pre": "-400",
+      "flu_rt": "-0.78",
+      "acc_trde_qty": "127777",
+      "sel_bid": "-50900",
+      "sel_req": "2",
+      "buy_bid": "-50600",
+      "buy_req": "8",
+      "dt_prft_rt_n": "+7.32"
+    },
+    {
+      "stk_cd": "047040",
+      "stk_nm": "대우건설",
+      "cur_prc": "-11740",
+      "flu_sig": "5",
+      "pred_pre": "-130",
+      "flu_rt": "-1.10",
+      "acc_trde_qty": "1272254",
+      "sel_bid": "-11750",
+      "sel_req": "1211",
+      "buy_bid": "-11740",
+      "buy_req": "1233",
+      "dt_prft_rt_n": "+0.26"
+    },
+    {
+      "stk_cd": "028050",
+      "stk_nm": "삼성E&A",
+      "cur_prc": "-67200",
+      "flu_sig": "5",
+      "pred_pre": "-1500",
+      "flu_rt": "-2.18",
+      "acc_trde_qty": "1405360",
+      "sel_bid": "-67200",
+      "sel_req": "500",
+      "buy_bid": "-67100",
+      "buy_req": "539",
+      "dt_prft_rt_n": "-0.74"
+    },
+    {
+      "stk_cd": "000720",
+      "stk_nm": "현대건설",
+      "cur_prc": "-79100",
+      "flu_sig": "5",
+      "pred_pre": "-2800",
+      "flu_rt": "-3.42",
+      "acc_trde_qty": "344284",
+      "sel_bid": "-79200",
+      "sel_req": "60",
+      "buy_bid": "-79100",
+      "buy_req": "69",
+      "dt_prft_rt_n": "-3.06"
+    }
+  ]
+}

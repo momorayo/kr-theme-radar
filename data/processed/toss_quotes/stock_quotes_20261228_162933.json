@@ -1,0 +1,270 @@
+{
+  "run_id": "20261228_162933",
+  "collected_at": "2026-12-28T16:29:33+09:00",
+  "provider": "LS Securities OpenAPI",
+  "endpoint": "POST /stock/market-data",
+  "api_id": "t8407",
+  "market": "KRX",
+  "requested_count": 776,
+  "request_count": 16,
+  "success_count": 776,
+  "request_attempt_count": 16,
+  "retry_count": 0,
+  "rate_limiter_wait_seconds": 2.2180000000516884,
+  "request_metrics": [
+    {
+      "tr_cd": "t8407",
+      "symbols": 50,
+      "elapsed_ms": 43.42
+    },
+    {
+      "tr_cd": "t8407",
+      "symbols": 50,
+      "elapsed_ms": 120.44
+    },
+    {
+      "tr_cd": "t8407",
+      "symbols": 50,
+      "elapsed_ms": 50.63
+    },
+    {
+      "tr_cd": "t8407",
+      "symbols": 50,
+      "elapsed_ms": 50.77
+    },
+    {
+      "tr_cd": "t8407",
+      "symbols": 50,
+      "elapsed_ms": 64.3
+    },
+    {
+      "tr_cd": "t8407",
+      "symbols": 50,
+      "elapsed_ms": 48.89
+    },
+    {
+      "tr_cd": "t8407",
+      "symbols": 50,
+      "elapsed_ms": 49.94
+    },
+    {
+      "tr_cd": "t8407",
+      "symbols": 50,
+      "elapsed_ms": 52.83
+    },
+    {
+      "tr_cd": "t8407",
+      "symbols": 50,
+      "elapsed_ms": 33.29
+    },
+    {
+      "tr_cd": "t8407",
+      "symbols": 50,
+      "elapsed_ms": 39.13
+    },
+    {
+      "tr_cd": "t8407",
+      "symbols": 50,
+      "elapsed_ms": 40.36
+    },
+    {
+      "tr_cd": "t8407",
+      "symbols": 50,
+      "elapsed_ms": 47.58
+    },
+    {
+      "tr_cd": "t8407",
+      "symbols": 50,
+      "elapsed_ms": 41.81
+    },
+    {
+      "tr_cd": "t8407",
+      "symbols": 50,
+      "elapsed_ms": 59.39
+    },
+    {
+      "tr_cd": "t8407",
+      "symbols": 50,
+      "elapsed_ms": 34.69
+    },
+    {
+      "tr_cd": "t8407",
+      "symbols": 26,
+      "elapsed_ms": 28.67
+    }
+  ],
+  "failure_count": 0,
+  "errors": [],
+  "quote_freshness": {
+    "timestamp_valid_count": 0,
+    "timestamp_missing_count": 776,
+    "timestamp_invalid_count": 0,
+    "timestamp_future_count": 0,
+    "timestamp_age_min_seconds": null,
+    "timestamp_age_median_seconds": null,
+    "timestamp_age_max_seconds": null,
+    "freshness_policy": "기준시각 나이 진단만 수행하며, 오래된 마지막 체결 시각만으로 시세를 제외하지 않습니다."
+  },
+  "diagnostics": {
+    "requested_symbol_count": 776,
+    "raw_response_row_count": 776,
+    "matched_symbol_count": 776,
+    "valid_price_and_timestamp_count": 0,
+    "valid_price_count": 776,
+    "missing_price_count": 0,
+    "missing_timestamp_count": 776,
+    "missing_both_count": 0,
+    "not_matched_count": 0,
+    "request_error_count": 0,
+    "unmatched_response_row_count": 0,
+    "unmatched_response_code_samples": [],
+    "missing_symbol_samples": [],
+    "batch_diagnostics": [
+      {
+        "batch_index": 1,
+        "requested_count": 50,
+        "raw_response_row_count": 50,
+        "matched_symbol_count": 50,
+        "missing_requested_count": 0,
+        "unmatched_response_row_count": 0,
+        "error": null
+      },
+      {
+        "batch_index": 2,
+        "requested_count": 50,
+        "raw_response_row_count": 50,
+        "matched_symbol_count": 50,
+        "missing_requested_count": 0,
+        "unmatched_response_row_count": 0,
+        "error": null
+      },
+      {
+        "batch_index": 3,
+        "requested_count": 50,
+        "raw_response_row_count": 50,
+        "matched_symbol_count": 50,
+        "missing_requested_count": 0,
+        "unmatched_response_row_count": 0,
+        "error": null
+      },
+      {
+        "batch_index": 4,
+        "requested_count": 50,
+        "raw_response_row_count": 50,
+        "matched_symbol_count": 50,
+        "missing_requested_count": 0,
+        "unmatched_response_row_count": 0,
+        "error": null
+      },
+      {
+        "batch_index": 5,
+        "requested_count": 50,
+        "raw_response_row_count": 50,
+        "matched_symbol_count": 50,
+        "missing_requested_count": 0,
+        "unmatched_response_row_count": 0,
+        "error": null
+      },
+      {
+        "batch_index": 6,
+        "requested_count": 50,
+        "raw_response_row_count": 50,
+        "matched_symbol_count": 50,
+        "missing_requested_count": 0,
+        "unmatched_response_row_count": 0,
+        "error": null
+      },
+      {
+        "batch_index": 7,
+        "requested_count": 50,
+        "raw_response_row_count": 50,
+        "matched_symbol_count": 50,
+        "missing_requested_count": 0,
+        "unmatched_response_row_count": 0,
+        "error": null
+      },
+      {
+        "batch_index": 8,
+        "requested_count": 50,
+        "raw_response_row_count": 50,
+        "matched_symbol_count": 50,
+        "missing_requested_count": 0,
+        "unmatched_response_row_count": 0,
+        "error": null
+      },
+      {
+        "batch_index": 9,
+        "requested_count": 50,
+        "raw_response_row_count": 50,
+        "matched_symbol_count": 50,
+        "missing_requested_count": 0,
+        "unmatched_response_row_count": 0,
+        "error": null
+      },
+      {
+        "batch_index": 10,
+        "requested_count": 50,
+        "raw_response_row_count": 50,
+        "matched_symbol_count": 50,
+        "missing_requested_count": 0,
+        "unmatched_response_row_count": 0,
+        "error": null
+      },
+      {
+        "batch_index": 11,
+        "requested_count": 50,
+        "raw_response_row_count": 50,
+        "matched_symbol_count": 50,
+        "missing_requested_count": 0,
+        "unmatched_response_row_count": 0,
+        "error": null
+      },
+      {
+        "batch_index": 12,
+        "requested_count": 50,
+        "raw_response_row_count": 50,
+        "matched_symbol_count": 50,
+        "missing_requested_count": 0,
+        "unmatched_response_row_count": 0,
+        "error": null
+      },
+      {
+        "batch_index": 13,
+        "requested_count": 50,
+        "raw_response_row_count": 50,
+        "matched_symbol_count": 50,
+        "missing_requested_count": 0,
+        "unmatched_response_row_count": 0,
+        "error": null
+      },
+      {
+        "batch_index": 14,
+        "requested_count": 50,
+        "raw_response_row_count": 50,
+        "matched_symbol_count": 50,
+        "missing_requested_count": 0,
+        "unmatched_response_row_count": 0,
+        "error": null
+      },
+      {
+        "batch_index": 15,
+        "requested_count": 50,
+        "raw_response_row_count": 50,
+        "matched_symbol_count": 50,
+        "missing_requested_count": 0,
+        "unmatched_response_row_count": 0,
+        "error": null
+      },
+      {
+        "batch_index": 16,
+        "requested_count": 26,
+        "raw_response_row_count": 26,
+        "matched_symbol_count": 26,
+        "missing_requested_count": 0,
+        "unmatched_response_row_count": 0,
+        "error": null
+      }
+    ],
+    "count_invariant": true
+  }
+}

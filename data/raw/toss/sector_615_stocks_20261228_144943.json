@@ -1,0 +1,38 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "054050",
+        "name": "NH농우바이오",
+        "volume": "30754",
+        "tradingAmount": "208096125",
+        "marketCapitalization": "109007814800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "186230",
+        "name": "그린플러스",
+        "volume": "8957",
+        "tradingAmount": "34336107",
+        "marketCapitalization": "42315728500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "403490",
+        "name": "우듬지팜",
+        "volume": "38280",
+        "tradingAmount": "90247160",
+        "marketCapitalization": "22323175560",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "154030",
+        "name": "아시아종묘",
+        "volume": "28899",
+        "tradingAmount": "50328364",
+        "marketCapitalization": "20758473107",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:12+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "153",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "153",
+    "thema_nm": "탄소섬유",
+    "stk_num": "2",
+    "flu_sig": "2",
+    "flu_rt": "+2.21",
+    "rising_stk_num": "2",
+    "fall_stk_num": "0",
+    "dt_prft_rt": "+33.47",
+    "main_stk": "효성, 태광산업"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 2,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 2,
+  "rows": [
+    {
+      "stk_cd": "004800",
+      "stk_nm": "효성",
+      "cur_prc": "+154400",
+      "flu_sig": "2",
+      "pred_pre": "+4500",
+      "flu_rt": "+3.00",
+      "acc_trde_qty": "39763",
+      "sel_bid": "+154500",
+      "sel_req": "23",
+      "buy_bid": "+154400",
+      "buy_req": "37",
+      "dt_prft_rt_n": "+2.32"
+    },
+    {
+      "stk_cd": "003240",
+      "stk_nm": "태광산업",
+      "cur_prc": "+1070000",
+      "flu_sig": "2",
+      "pred_pre": "+15000",
+      "flu_rt": "+1.42",
+      "acc_trde_qty": "2719",
+      "sel_bid": "+1077000",
+      "sel_req": "13",
+      "buy_bid": "+1070000",
+      "buy_req": "3",
+      "dt_prft_rt_n": "+8.85"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "004170",
+        "name": "신세계",
+        "volume": "34219",
+        "tradingAmount": "9564100250",
+        "marketCapitalization": "2720212128000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "023530",
+        "name": "롯데쇼핑",
+        "volume": "44821",
+        "tradingAmount": "3333707350",
+        "marketCapitalization": "2118827749500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "069960",
+        "name": "현대백화점",
+        "volume": "40493",
+        "tradingAmount": "3245902550",
+        "marketCapitalization": "1740728083200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "452260",
+        "name": "한화갤러리아",
+        "volume": "191906",
+        "tradingAmount": "385135182",
+        "marketCapitalization": "400282420205",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "037710",
+        "name": "광주신세계",
+        "volume": "7477",
+        "tradingAmount": "266253075",
+        "marketCapitalization": "272290040400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "000050",
+        "name": "경방",
+        "volume": "16410",
+        "tradingAmount": "136293705",
+        "marketCapitalization": "232755642300",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "019010",
+        "name": "베뉴지",
+        "volume": "152111",
+        "tradingAmount": "519928930",
+        "marketCapitalization": "160506000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "006370",
+        "name": "대구백화점",
+        "volume": "25886",
+        "tradingAmount": "60522085",
+        "marketCapitalization": "25322569740",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

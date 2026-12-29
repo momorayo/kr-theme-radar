@@ -1,0 +1,14 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "0011T0",
+        "name": "채비",
+        "volume": "44693",
+        "tradingAmount": "177920641",
+        "marketCapitalization": "192258575145",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "003230",
+        "name": "삼양식품",
+        "volume": "29899",
+        "tradingAmount": "32692466500",
+        "marketCapitalization": "8226050196000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "097950",
+        "name": "CJ제일제당",
+        "volume": "17291",
+        "tradingAmount": "3200115950",
+        "marketCapitalization": "2936137494900",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "004370",
+        "name": "농심",
+        "volume": "23220",
+        "tradingAmount": "8329451000",
+        "marketCapitalization": "2113718095000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "007310",
+        "name": "오뚜기",
+        "volume": "2154",
+        "tradingAmount": "686381500",
+        "marketCapitalization": "1247483443000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001680",
+        "name": "대상",
+        "volume": "64984",
+        "tradingAmount": "1092543075",
+        "marketCapitalization": "599022709240",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "005610",
+        "name": "삼립",
+        "volume": "1098",
+        "tradingAmount": "43595000",
+        "marketCapitalization": "341277305950",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "136480",
+        "name": "하림",
+        "volume": "199253",
+        "tradingAmount": "532024106",
+        "marketCapitalization": "283048855830",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "003960",
+        "name": "사조대림",
+        "volume": "3144",
+        "tradingAmount": "76767200",
+        "marketCapitalization": "224987664850",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "475560",
+        "name": "더본코리아",
+        "volume": "6923",
+        "tradingAmount": "94818050",
+        "marketCapitalization": "206998461200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "136490",
+        "name": "선진",
+        "volume": "45716",
+        "tradingAmount": "369584990",
+        "marketCapitalization": "195702881840",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "101530",
+        "name": "해태제과식품",
+        "volume": "19795",
+        "tradingAmount": "89074730",
+        "marketCapitalization": "131316867220",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "435570",
+        "name": "에르코스",
+        "volume": "2442",
+        "tradingAmount": "21522940",
+        "marketCapitalization": "66420091760",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "005670",
+        "name": "푸드웰",
+        "volume": "6758",
+        "tradingAmount": "42364920",
+        "marketCapitalization": "61740000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "290720",
+        "name": "푸드나무",
+        "volume": "58748",
+        "tradingAmount": "47556624",
+        "marketCapitalization": "31129806768",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "103840",
+        "name": "우양",
+        "volume": "14006",
+        "tradingAmount": "17706076",
+        "marketCapitalization": "21047226408",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "342870",
+        "name": "오아투엑스",
+        "volume": "3042",
+        "tradingAmount": "10807050",
+        "marketCapitalization": "20628995645",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

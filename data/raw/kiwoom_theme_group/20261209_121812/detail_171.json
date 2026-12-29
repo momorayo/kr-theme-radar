@@ -1,0 +1,143 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:13+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "171",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "171",
+    "thema_nm": "비철금속주",
+    "stk_num": "8",
+    "flu_sig": "5",
+    "flu_rt": "-1.38",
+    "rising_stk_num": "0",
+    "fall_stk_num": "8",
+    "dt_prft_rt": "+27.82",
+    "main_stk": "남선알미늄, 이구산업"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 8,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 8,
+  "rows": [
+    {
+      "stk_cd": "008350",
+      "stk_nm": "남선알미늄",
+      "cur_prc": "-1116",
+      "flu_sig": "5",
+      "pred_pre": "-3",
+      "flu_rt": "-0.27",
+      "acc_trde_qty": "162774",
+      "sel_bid": "+1120",
+      "sel_req": "136",
+      "buy_bid": "-1116",
+      "buy_req": "94",
+      "dt_prft_rt_n": "+2.10"
+    },
+    {
+      "stk_cd": "025820",
+      "stk_nm": "이구산업",
+      "cur_prc": "-3525",
+      "flu_sig": "5",
+      "pred_pre": "-15",
+      "flu_rt": "-0.42",
+      "acc_trde_qty": "22455",
+      "sel_bid": "-3530",
+      "sel_req": "94",
+      "buy_bid": "-3525",
+      "buy_req": "20",
+      "dt_prft_rt_n": "+0.71"
+    },
+    {
+      "stk_cd": "012800",
+      "stk_nm": "대창",
+      "cur_prc": "-1010",
+      "flu_sig": "5",
+      "pred_pre": "-5",
+      "flu_rt": "-0.49",
+      "acc_trde_qty": "352085",
+      "sel_bid": "-1012",
+      "sel_req": "991",
+      "buy_bid": "-1010",
+      "buy_req": "417",
+      "dt_prft_rt_n": "+1.92"
+    },
+    {
+      "stk_cd": "103140",
+      "stk_nm": "풍산",
+      "cur_prc": "-54800",
+      "flu_sig": "5",
+      "pred_pre": "-400",
+      "flu_rt": "-0.72",
+      "acc_trde_qty": "27998",
+      "sel_bid": "-54900",
+      "sel_req": "117",
+      "buy_bid": "-54800",
+      "buy_req": "40",
+      "dt_prft_rt_n": "+1.86"
+    },
+    {
+      "stk_cd": "009520",
+      "stk_nm": "포스코엠텍",
+      "cur_prc": "-12120",
+      "flu_sig": "5",
+      "pred_pre": "-100",
+      "flu_rt": "-0.82",
+      "acc_trde_qty": "66013",
+      "sel_bid": "-12120",
+      "sel_req": "4",
+      "buy_bid": "-12110",
+      "buy_req": "17",
+      "dt_prft_rt_n": "+6.32"
+    },
+    {
+      "stk_cd": "000670",
+      "stk_nm": "영풍",
+      "cur_prc": "-30150",
+      "flu_sig": "5",
+      "pred_pre": "-350",
+      "flu_rt": "-1.15",
+      "acc_trde_qty": "16982",
+      "sel_bid": "-30250",
+      "sel_req": "116",
+      "buy_bid": "-30150",
+      "buy_req": "48",
+      "dt_prft_rt_n": "+2.20"
+    },
+    {
+      "stk_cd": "010130",
+      "stk_nm": "고려아연",
+      "cur_prc": "-990000",
+      "flu_sig": "5",
+      "pred_pre": "-22000",
+      "flu_rt": "-2.17",
+      "acc_trde_qty": "6182",
+      "sel_bid": "-990000",
+      "sel_req": "20",
+      "buy_bid": "-989000",
+      "buy_req": "15",
+      "dt_prft_rt_n": "-2.94"
+    },
+    {
+      "stk_cd": "021050",
+      "stk_nm": "서원",
+      "cur_prc": "-1031",
+      "flu_sig": "5",
+      "pred_pre": "-53",
+      "flu_rt": "-4.89",
+      "acc_trde_qty": "237175",
+      "sel_bid": "-1030",
+      "sel_req": "8",
+      "buy_bid": "-1029",
+      "buy_req": "1",
+      "dt_prft_rt_n": "-3.64"
+    }
+  ]
+}

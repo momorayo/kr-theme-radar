@@ -1,0 +1,38 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "005380",
+        "name": "현대차",
+        "volume": "778535",
+        "tradingAmount": "242535544000",
+        "marketCapitalization": "76100895212100",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "000270",
+        "name": "기아",
+        "volume": "399407",
+        "tradingAmount": "43736716150",
+        "marketCapitalization": "43687214476200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "092200",
+        "name": "디아이씨",
+        "volume": "2613532",
+        "tradingAmount": "20227786675",
+        "marketCapitalization": "279608811110",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "0011T0",
+        "name": "채비",
+        "volume": "44693",
+        "tradingAmount": "177920641",
+        "marketCapitalization": "192258575145",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

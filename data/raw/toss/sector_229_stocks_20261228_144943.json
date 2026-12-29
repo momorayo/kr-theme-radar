@@ -1,0 +1,14 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "084680",
+        "name": "이월드",
+        "volume": "9941",
+        "tradingAmount": "20645915",
+        "marketCapitalization": "61118467890",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

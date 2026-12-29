@@ -1,0 +1,78 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "402340",
+        "name": "SK스퀘어",
+        "volume": "201940",
+        "tradingAmount": "140192456500",
+        "marketCapitalization": "93797962578000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "035720",
+        "name": "카카오",
+        "volume": "926492",
+        "tradingAmount": "28798782325",
+        "marketCapitalization": "13666565733500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "037270",
+        "name": "YG PLUS",
+        "volume": "163811",
+        "tradingAmount": "511914119",
+        "marketCapitalization": "197992272100",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "473980",
+        "name": "노머스",
+        "volume": "37567",
+        "tradingAmount": "413980570",
+        "marketCapitalization": "121886822400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "182360",
+        "name": "큐브엔터",
+        "volume": "12247",
+        "tradingAmount": "82188570",
+        "marketCapitalization": "101039809000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "032540",
+        "name": "TJ미디어",
+        "volume": "19114",
+        "tradingAmount": "73949360",
+        "marketCapitalization": "80768501245",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "060570",
+        "name": "드림어스컴퍼니",
+        "volume": "2140",
+        "tradingAmount": "8935165",
+        "marketCapitalization": "64838873750",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "043610",
+        "name": "KT지니뮤직",
+        "volume": "7496",
+        "tradingAmount": "30130225",
+        "marketCapitalization": "47131617785",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "104200",
+        "name": "NHN벅스",
+        "volume": "5670",
+        "tradingAmount": "10024664",
+        "marketCapitalization": "26304073700",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

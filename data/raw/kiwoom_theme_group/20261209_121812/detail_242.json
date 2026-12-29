@@ -1,0 +1,73 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:55+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "242",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "242",
+    "thema_nm": "자동차_블랙박스관련주",
+    "stk_num": "3",
+    "flu_sig": "2",
+    "flu_rt": "+1.22",
+    "rising_stk_num": "2",
+    "fall_stk_num": "1",
+    "dt_prft_rt": "+3.41",
+    "main_stk": "DH오토웨어, 팅크웨어"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 3,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 3,
+  "rows": [
+    {
+      "stk_cd": "025440",
+      "stk_nm": "DH오토웨어",
+      "cur_prc": "+2550",
+      "flu_sig": "2",
+      "pred_pre": "+55",
+      "flu_rt": "+2.20",
+      "acc_trde_qty": "1251",
+      "sel_bid": "+2530",
+      "sel_req": "1",
+      "buy_bid": "+2520",
+      "buy_req": "3",
+      "dt_prft_rt_n": "+4.08"
+    },
+    {
+      "stk_cd": "084730",
+      "stk_nm": "팅크웨어",
+      "cur_prc": "+5100",
+      "flu_sig": "2",
+      "pred_pre": "+90",
+      "flu_rt": "+1.80",
+      "acc_trde_qty": "6938",
+      "sel_bid": "+5100",
+      "sel_req": "154",
+      "buy_bid": "+5070",
+      "buy_req": "4",
+      "dt_prft_rt_n": "+2.72"
+    },
+    {
+      "stk_cd": "038950",
+      "stk_nm": "파인디지털",
+      "cur_prc": "-2940",
+      "flu_sig": "5",
+      "pred_pre": "-10",
+      "flu_rt": "-0.34",
+      "acc_trde_qty": "1641",
+      "sel_bid": "+2960",
+      "sel_req": "1",
+      "buy_bid": "-2935",
+      "buy_req": "1",
+      "dt_prft_rt_n": "-1.51"
+    }
+  ]
+}

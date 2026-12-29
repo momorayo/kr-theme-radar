@@ -1,0 +1,54 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "004170",
+        "name": "신세계",
+        "volume": "34219",
+        "tradingAmount": "9564100250",
+        "marketCapitalization": "2720212128000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "069960",
+        "name": "현대백화점",
+        "volume": "40493",
+        "tradingAmount": "3245902550",
+        "marketCapitalization": "1740728083200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "008770",
+        "name": "호텔신라",
+        "volume": "81526",
+        "tradingAmount": "2896435775",
+        "marketCapitalization": "1442744367650",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "204620",
+        "name": "글로벌텍스프리",
+        "volume": "342555",
+        "tradingAmount": "2105802840",
+        "marketCapitalization": "439270812500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "039130",
+        "name": "하나투어",
+        "volume": "27477",
+        "tradingAmount": "787178675",
+        "marketCapitalization": "426023449950",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "950170",
+        "name": "JTC",
+        "volume": "2178",
+        "tradingAmount": "8560440",
+        "marketCapitalization": "182680830400",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-14T14:12:55+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "421",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "421",
+    "thema_nm": "보험_손해보험",
+    "stk_num": "7",
+    "flu_sig": "5",
+    "flu_rt": "-1.72",
+    "rising_stk_num": "1",
+    "fall_stk_num": "5",
+    "dt_prft_rt": "+0.11",
+    "main_stk": "롯데손해보험, 흥국화재"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 7,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 7,
+  "rows": [
+    {
+      "stk_cd": "000400",
+      "stk_nm": "롯데손해보험",
+      "cur_prc": "+2655",
+      "flu_sig": "2",
+      "pred_pre": "+10",
+      "flu_rt": "+0.38",
+      "acc_trde_qty": "398200",
+      "sel_bid": "+2660",
+      "sel_req": "23681",
+      "buy_bid": "+2655",
+      "buy_req": "36896",
+      "dt_prft_rt_n": "-0.19"
+    },
+    {
+      "stk_cd": "000540",
+      "stk_nm": "흥국화재",
+      "cur_prc": "2940",
+      "flu_sig": "3",
+      "pred_pre": "0",
+      "flu_rt": "0.00",
+      "acc_trde_qty": "54455",
+      "sel_bid": "+2945",
+      "sel_req": "500",
+      "buy_bid": "-2935",
+      "buy_req": "73",
+      "dt_prft_rt_n": "-4.70"
+    },
+    {
+      "stk_cd": "000370",
+      "stk_nm": "한화손해보험",
+      "cur_prc": "-6440",
+      "flu_sig": "5",
+      "pred_pre": "-40",
+      "flu_rt": "-0.62",
+      "acc_trde_qty": "158600",
+      "sel_bid": "-6440",
+      "sel_req": "596",
+      "buy_bid": "-6430",
+      "buy_req": "1068",
+      "dt_prft_rt_n": "-7.07"
+    },
+    {
+      "stk_cd": "001450",
+      "stk_nm": "현대해상",
+      "cur_prc": "-36150",
+      "flu_sig": "5",
+      "pred_pre": "-600",
+      "flu_rt": "-1.63",
+      "acc_trde_qty": "202969",
+      "sel_bid": "-36200",
+      "sel_req": "3491",
+      "buy_bid": "-36150",
+      "buy_req": "1134",
+      "dt_prft_rt_n": "-7.31"
+    },
+    {
+      "stk_cd": "005830",
+      "stk_nm": "DB손해보험",
+      "cur_prc": "-159100",
+      "flu_sig": "5",
+      "pred_pre": "-3400",
+      "flu_rt": "-2.09",
+      "acc_trde_qty": "110425",
+      "sel_bid": "-159200",
+      "sel_req": "1",
+      "buy_bid": "-159000",
+      "buy_req": "237",
+      "dt_prft_rt_n": "-6.52"
+    },
+    {
+      "stk_cd": "003690",
+      "stk_nm": "코리안리",
+      "cur_prc": "-12050",
+      "flu_sig": "5",
+      "pred_pre": "-440",
+      "flu_rt": "-3.52",
+      "acc_trde_qty": "885433",
+      "sel_bid": "-12050",
+      "sel_req": "2408",
+      "buy_bid": "-12040",
+      "buy_req": "178",
+      "dt_prft_rt_n": "-5.86"
+    },
+    {
+      "stk_cd": "000810",
+      "stk_nm": "삼성화재",
+      "cur_prc": "-526000",
+      "flu_sig": "5",
+      "pred_pre": "-22000",
+      "flu_rt": "-4.01",
+      "acc_trde_qty": "85882",
+      "sel_bid": "-526000",
+      "sel_req": "47",
+      "buy_bid": "-525000",
+      "buy_req": "799",
+      "dt_prft_rt_n": "-7.23"
+    }
+  ]
+}

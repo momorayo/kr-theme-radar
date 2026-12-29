@@ -1,0 +1,22 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "071320",
+        "name": "지역난방공사",
+        "volume": "21946",
+        "tradingAmount": "1524953100",
+        "marketCapitalization": "798933336000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "016250",
+        "name": "SGC E&C",
+        "volume": "738",
+        "tradingAmount": "7385560",
+        "marketCapitalization": "51276517480",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

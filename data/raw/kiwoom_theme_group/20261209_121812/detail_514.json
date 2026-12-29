@@ -1,0 +1,157 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:21+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "514",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "514",
+    "thema_nm": "휴대폰_카메라",
+    "stk_num": "9",
+    "flu_sig": "2",
+    "flu_rt": "+1.13",
+    "rising_stk_num": "6",
+    "fall_stk_num": "3",
+    "dt_prft_rt": "+17.88",
+    "main_stk": "캠시스, 세코닉스"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 9,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 9,
+  "rows": [
+    {
+      "stk_cd": "050110",
+      "stk_nm": "캠시스",
+      "cur_prc": "+6980",
+      "flu_sig": "2",
+      "pred_pre": "+420",
+      "flu_rt": "+6.40",
+      "acc_trde_qty": "75016",
+      "sel_bid": "+7000",
+      "sel_req": "397",
+      "buy_bid": "+6980",
+      "buy_req": "58",
+      "dt_prft_rt_n": "+7.72"
+    },
+    {
+      "stk_cd": "053450",
+      "stk_nm": "세코닉스",
+      "cur_prc": "+3025",
+      "flu_sig": "2",
+      "pred_pre": "+85",
+      "flu_rt": "+2.89",
+      "acc_trde_qty": "122729",
+      "sel_bid": "+3025",
+      "sel_req": "32",
+      "buy_bid": "+3015",
+      "buy_req": "217",
+      "dt_prft_rt_n": "+5.22"
+    },
+    {
+      "stk_cd": "126700",
+      "stk_nm": "하이비젼시스템",
+      "cur_prc": "+8240",
+      "flu_sig": "2",
+      "pred_pre": "+190",
+      "flu_rt": "+2.36",
+      "acc_trde_qty": "28029",
+      "sel_bid": "+8240",
+      "sel_req": "19",
+      "buy_bid": "+8230",
+      "buy_req": "16",
+      "dt_prft_rt_n": "+6.60"
+    },
+    {
+      "stk_cd": "082210",
+      "stk_nm": "옵트론텍",
+      "cur_prc": "+1820",
+      "flu_sig": "2",
+      "pred_pre": "+18",
+      "flu_rt": "+1.00",
+      "acc_trde_qty": "15070",
+      "sel_bid": "+1820",
+      "sel_req": "6842",
+      "buy_bid": "+1818",
+      "buy_req": "60",
+      "dt_prft_rt_n": "+1.90"
+    },
+    {
+      "stk_cd": "097520",
+      "stk_nm": "엠씨넥스",
+      "cur_prc": "+16400",
+      "flu_sig": "2",
+      "pred_pre": "+140",
+      "flu_rt": "+0.86",
+      "acc_trde_qty": "22507",
+      "sel_bid": "+16410",
+      "sel_req": "20",
+      "buy_bid": "+16400",
+      "buy_req": "9",
+      "dt_prft_rt_n": "+2.50"
+    },
+    {
+      "stk_cd": "033240",
+      "stk_nm": "자화전자",
+      "cur_prc": "+17530",
+      "flu_sig": "2",
+      "pred_pre": "+140",
+      "flu_rt": "+0.81",
+      "acc_trde_qty": "57879",
+      "sel_bid": "+17530",
+      "sel_req": "34",
+      "buy_bid": "+17520",
+      "buy_req": "5",
+      "dt_prft_rt_n": "+5.16"
+    },
+    {
+      "stk_cd": "091700",
+      "stk_nm": "파트론",
+      "cur_prc": "-3705",
+      "flu_sig": "5",
+      "pred_pre": "-30",
+      "flu_rt": "-0.80",
+      "acc_trde_qty": "68573",
+      "sel_bid": "-3710",
+      "sel_req": "2708",
+      "buy_bid": "-3700",
+      "buy_req": "2086",
+      "dt_prft_rt_n": "+0.41"
+    },
+    {
+      "stk_cd": "009150",
+      "stk_nm": "삼성전기",
+      "cur_prc": "-952000",
+      "flu_sig": "5",
+      "pred_pre": "-16000",
+      "flu_rt": "-1.65",
+      "acc_trde_qty": "230683",
+      "sel_bid": "-953000",
+      "sel_req": "17",
+      "buy_bid": "-952000",
+      "buy_req": "432",
+      "dt_prft_rt_n": "-0.63"
+    },
+    {
+      "stk_cd": "011070",
+      "stk_nm": "LG이노텍",
+      "cur_prc": "-309500",
+      "flu_sig": "5",
+      "pred_pre": "-5500",
+      "flu_rt": "-1.75",
+      "acc_trde_qty": "57747",
+      "sel_bid": "-309500",
+      "sel_req": "126",
+      "buy_bid": "-309000",
+      "buy_req": "75",
+      "dt_prft_rt_n": "-1.43"
+    }
+  ]
+}

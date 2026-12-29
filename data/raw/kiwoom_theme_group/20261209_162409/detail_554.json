@@ -1,0 +1,115 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T16:24:26+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "554",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "554",
+    "thema_nm": "반도체_후공정소재",
+    "stk_num": "6",
+    "flu_sig": "2",
+    "flu_rt": "+0.10",
+    "rising_stk_num": "3",
+    "fall_stk_num": "3",
+    "dt_prft_rt": "+14.99",
+    "main_stk": "심텍홀딩스, 코리아써키트"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 6,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 6,
+  "rows": [
+    {
+      "stk_cd": "036710",
+      "stk_nm": "심텍홀딩스",
+      "cur_prc": "+7230",
+      "flu_sig": "2",
+      "pred_pre": "+200",
+      "flu_rt": "+2.84",
+      "acc_trde_qty": "830852",
+      "sel_bid": "+7230",
+      "sel_req": "730",
+      "buy_bid": "+7200",
+      "buy_req": "9",
+      "dt_prft_rt_n": "+1.83"
+    },
+    {
+      "stk_cd": "007810",
+      "stk_nm": "코리아써키트",
+      "cur_prc": "+73100",
+      "flu_sig": "2",
+      "pred_pre": "+400",
+      "flu_rt": "+0.55",
+      "acc_trde_qty": "207828",
+      "sel_bid": "+73100",
+      "sel_req": "357",
+      "buy_bid": "+72900",
+      "buy_req": "243",
+      "dt_prft_rt_n": "+4.73"
+    },
+    {
+      "stk_cd": "008060",
+      "stk_nm": "대덕",
+      "cur_prc": "+13820",
+      "flu_sig": "2",
+      "pred_pre": "+70",
+      "flu_rt": "+0.51",
+      "acc_trde_qty": "26581",
+      "sel_bid": "-13710",
+      "sel_req": "1",
+      "buy_bid": "-13680",
+      "buy_req": "5",
+      "dt_prft_rt_n": "+2.29"
+    },
+    {
+      "stk_cd": "077360",
+      "stk_nm": "덕산하이메탈",
+      "cur_prc": "-7960",
+      "flu_sig": "5",
+      "pred_pre": "-40",
+      "flu_rt": "-0.50",
+      "acc_trde_qty": "191575",
+      "sel_bid": "-7960",
+      "sel_req": "6",
+      "buy_bid": "-7950",
+      "buy_req": "5",
+      "dt_prft_rt_n": "+0.13"
+    },
+    {
+      "stk_cd": "033160",
+      "stk_nm": "엠케이전자",
+      "cur_prc": "-10590",
+      "flu_sig": "5",
+      "pred_pre": "-140",
+      "flu_rt": "-1.30",
+      "acc_trde_qty": "171175",
+      "sel_bid": "-10590",
+      "sel_req": "27",
+      "buy_bid": "-10580",
+      "buy_req": "56",
+      "dt_prft_rt_n": "+1.24"
+    },
+    {
+      "stk_cd": "098120",
+      "stk_nm": "마이크로컨텍솔",
+      "cur_prc": "-30400",
+      "flu_sig": "5",
+      "pred_pre": "-500",
+      "flu_rt": "-1.62",
+      "acc_trde_qty": "62495",
+      "sel_bid": "-30700",
+      "sel_req": "35",
+      "buy_bid": "-30500",
+      "buy_req": "10",
+      "dt_prft_rt_n": "+2.36"
+    }
+  ]
+}

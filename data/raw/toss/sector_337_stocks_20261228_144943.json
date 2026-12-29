@@ -1,0 +1,102 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "017670",
+        "name": "SK텔레콤",
+        "volume": "367639",
+        "tradingAmount": "27268907600",
+        "marketCapitalization": "16302565022700",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "030200",
+        "name": "KT",
+        "volume": "173576",
+        "tradingAmount": "8219791975",
+        "marketCapitalization": "11996232206000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "003240",
+        "name": "태광산업",
+        "volume": "1248",
+        "tradingAmount": "1238603000",
+        "marketCapitalization": "1128987600000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "035760",
+        "name": "CJ ENM",
+        "volume": "82303",
+        "tradingAmount": "3405602450",
+        "marketCapitalization": "940760706600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "126560",
+        "name": "현대퓨처넷",
+        "volume": "14530",
+        "tradingAmount": "48303625",
+        "marketCapitalization": "358694579040",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "053210",
+        "name": "스카이라이프",
+        "volume": "32266",
+        "tradingAmount": "131294021",
+        "marketCapitalization": "192943197300",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "310200",
+        "name": "애니플러스",
+        "volume": "554223",
+        "tradingAmount": "1296731373",
+        "marketCapitalization": "123625921320",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "040300",
+        "name": "YTN",
+        "volume": "30236",
+        "tradingAmount": "70916080",
+        "marketCapitalization": "111802518100",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "122450",
+        "name": "KX",
+        "volume": "19713",
+        "tradingAmount": "47485990",
+        "marketCapitalization": "108912196620",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "037560",
+        "name": "LG헬로비전",
+        "volume": "107837",
+        "tradingAmount": "146553732",
+        "marketCapitalization": "104166033425",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "048910",
+        "name": "대원미디어",
+        "volume": "134143",
+        "tradingAmount": "1040018695",
+        "marketCapitalization": "100883146920",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "058400",
+        "name": "KNN",
+        "volume": "20162",
+        "tradingAmount": "129248590",
+        "marketCapitalization": "84490161360",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

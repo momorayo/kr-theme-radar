@@ -1,0 +1,46 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "215200",
+        "name": "메가스터디교육",
+        "volume": "17466",
+        "tradingAmount": "744068625",
+        "marketCapitalization": "444667766400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "068930",
+        "name": "디지털대성",
+        "volume": "27154",
+        "tradingAmount": "273510570",
+        "marketCapitalization": "273448910700",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "475580",
+        "name": "에이럭스",
+        "volume": "101170",
+        "tradingAmount": "666559560",
+        "marketCapitalization": "88561850000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "095720",
+        "name": "웅진씽크빅",
+        "volume": "38106",
+        "tradingAmount": "47020899",
+        "marketCapitalization": "70408758315",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "100220",
+        "name": "비상교육",
+        "volume": "34767",
+        "tradingAmount": "185093350",
+        "marketCapitalization": "69272629530",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

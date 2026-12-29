@@ -1,0 +1,70 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "026960",
+        "name": "동서",
+        "volume": "67886",
+        "tradingAmount": "1688861600",
+        "marketCapitalization": "2492500000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "005300",
+        "name": "롯데칠성",
+        "volume": "10231",
+        "tradingAmount": "1058987050",
+        "marketCapitalization": "1008523663000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "005180",
+        "name": "빙그레",
+        "volume": "16990",
+        "tradingAmount": "1400701900",
+        "marketCapitalization": "728564402400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "003920",
+        "name": "남양유업",
+        "volume": "1289",
+        "tradingAmount": "55518400",
+        "marketCapitalization": "295208358900",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "267980",
+        "name": "매일유업",
+        "volume": "2294",
+        "tradingAmount": "77806000",
+        "marketCapitalization": "257163692000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "051780",
+        "name": "큐로홀딩스",
+        "volume": "31215",
+        "tradingAmount": "95877070",
+        "marketCapitalization": "32781286725",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "222980",
+        "name": "한국맥널티",
+        "volume": "3213",
+        "tradingAmount": "7353460",
+        "marketCapitalization": "25758512805",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "407400",
+        "name": "꿈비",
+        "volume": "25228",
+        "tradingAmount": "42073623",
+        "marketCapitalization": "24864073266",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

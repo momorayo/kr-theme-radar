@@ -1,0 +1,70 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "136480",
+        "name": "하림",
+        "volume": "199260",
+        "tradingAmount": "532042796",
+        "marketCapitalization": "283048855830",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "003960",
+        "name": "사조대림",
+        "volume": "3144",
+        "tradingAmount": "76767200",
+        "marketCapitalization": "224987664850",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "208140",
+        "name": "정다운",
+        "volume": "32802",
+        "tradingAmount": "69075170",
+        "marketCapitalization": "69127180290",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "088910",
+        "name": "동우팜투테이블",
+        "volume": "4967",
+        "tradingAmount": "9447570",
+        "marketCapitalization": "49437230408",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "027740",
+        "name": "마니커",
+        "volume": "14496",
+        "tradingAmount": "15506763",
+        "marketCapitalization": "33870633533",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "290720",
+        "name": "푸드나무",
+        "volume": "58750",
+        "tradingAmount": "47558233",
+        "marketCapitalization": "31129806768",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "066360",
+        "name": "체리부로",
+        "volume": "7937",
+        "tradingAmount": "9202533",
+        "marketCapitalization": "28747232393",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "195500",
+        "name": "마니커에프앤지",
+        "volume": "12619",
+        "tradingAmount": "21204326",
+        "marketCapitalization": "27322380000",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

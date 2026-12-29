@@ -1,0 +1,1806 @@
+{
+  "result": {
+    "sectors": [
+      {
+        "sectorId": "1",
+        "name": "운송",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "5",
+        "name": "방위산업물자",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "7",
+        "name": "여행",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "11",
+        "name": "의류",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "17",
+        "name": "전자부품",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "23",
+        "name": "화장품",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "29",
+        "name": "생활용품",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "31",
+        "name": "의료",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "35",
+        "name": "바이오",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "39",
+        "name": "교육",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "47",
+        "name": "종이",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "49",
+        "name": "음식료",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "53",
+        "name": "자동차",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "63",
+        "name": "디스플레이",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "67",
+        "name": "기계",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "77",
+        "name": "스마트폰",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "81",
+        "name": "통신",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "87",
+        "name": "IT",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "91",
+        "name": "전력에너지",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "97",
+        "name": "금융",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "101",
+        "name": "유통",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "111",
+        "name": "가전제품",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "123",
+        "name": "게임",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "129",
+        "name": "화학",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "137",
+        "name": "엔터테인먼트",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "143",
+        "name": "건설",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "147",
+        "name": "금속",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "163",
+        "name": "여가생활",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "169",
+        "name": "반도체",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "183",
+        "name": "지주사",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "249",
+        "name": "원유",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "255",
+        "name": "가스에너지",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "327",
+        "name": "조선",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "557",
+        "name": "리츠",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "571",
+        "name": "수자원",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "615",
+        "name": "농업",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "679",
+        "name": "배터리",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "947",
+        "name": "경영지원",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "951",
+        "name": "탄소저감",
+        "depth": 0,
+        "parentSectorId": null
+      },
+      {
+        "sectorId": "3",
+        "name": "항공사",
+        "depth": 1,
+        "parentSectorId": "1"
+      },
+      {
+        "sectorId": "9",
+        "name": "호텔과 리조트",
+        "depth": 1,
+        "parentSectorId": "7"
+      },
+      {
+        "sectorId": "13",
+        "name": "의류제조",
+        "depth": 1,
+        "parentSectorId": "11"
+      },
+      {
+        "sectorId": "15",
+        "name": "의류브랜드",
+        "depth": 1,
+        "parentSectorId": "11"
+      },
+      {
+        "sectorId": "25",
+        "name": "화장품제조",
+        "depth": 1,
+        "parentSectorId": "23"
+      },
+      {
+        "sectorId": "27",
+        "name": "화장품브랜드",
+        "depth": 1,
+        "parentSectorId": "23"
+      },
+      {
+        "sectorId": "37",
+        "name": "바이오신약",
+        "depth": 1,
+        "parentSectorId": "35"
+      },
+      {
+        "sectorId": "41",
+        "name": "교육서비스",
+        "depth": 1,
+        "parentSectorId": "39"
+      },
+      {
+        "sectorId": "45",
+        "name": "렌터카",
+        "depth": 1,
+        "parentSectorId": "7"
+      },
+      {
+        "sectorId": "51",
+        "name": "식품포장재",
+        "depth": 1,
+        "parentSectorId": "49"
+      },
+      {
+        "sectorId": "55",
+        "name": "자동차부품",
+        "depth": 1,
+        "parentSectorId": "53"
+      },
+      {
+        "sectorId": "59",
+        "name": "전기차부품",
+        "depth": 1,
+        "parentSectorId": "53"
+      },
+      {
+        "sectorId": "65",
+        "name": "LED",
+        "depth": 1,
+        "parentSectorId": "63"
+      },
+      {
+        "sectorId": "69",
+        "name": "산업용 기계",
+        "depth": 1,
+        "parentSectorId": "67"
+      },
+      {
+        "sectorId": "73",
+        "name": "농업용 기계",
+        "depth": 1,
+        "parentSectorId": "67"
+      },
+      {
+        "sectorId": "79",
+        "name": "스마트폰부품",
+        "depth": 1,
+        "parentSectorId": "77"
+      },
+      {
+        "sectorId": "83",
+        "name": "통신장비",
+        "depth": 1,
+        "parentSectorId": "81"
+      },
+      {
+        "sectorId": "85",
+        "name": "우주항공",
+        "depth": 1,
+        "parentSectorId": "1"
+      },
+      {
+        "sectorId": "89",
+        "name": "IT솔루션구축",
+        "depth": 1,
+        "parentSectorId": "87"
+      },
+      {
+        "sectorId": "93",
+        "name": "전기설비",
+        "depth": 1,
+        "parentSectorId": "91"
+      },
+      {
+        "sectorId": "99",
+        "name": "벤처캐피탈",
+        "depth": 1,
+        "parentSectorId": "97"
+      },
+      {
+        "sectorId": "105",
+        "name": "디스플레이부품소재",
+        "depth": 1,
+        "parentSectorId": "63"
+      },
+      {
+        "sectorId": "107",
+        "name": "신재생에너지",
+        "depth": 1,
+        "parentSectorId": "91"
+      },
+      {
+        "sectorId": "113",
+        "name": "생활가전",
+        "depth": 1,
+        "parentSectorId": "111"
+      },
+      {
+        "sectorId": "125",
+        "name": "게임개발",
+        "depth": 1,
+        "parentSectorId": "123"
+      },
+      {
+        "sectorId": "127",
+        "name": "담배",
+        "depth": 1,
+        "parentSectorId": "49"
+      },
+      {
+        "sectorId": "131",
+        "name": "화학제품",
+        "depth": 1,
+        "parentSectorId": "129"
+      },
+      {
+        "sectorId": "139",
+        "name": "방송",
+        "depth": 1,
+        "parentSectorId": "137"
+      },
+      {
+        "sectorId": "145",
+        "name": "건설자재",
+        "depth": 1,
+        "parentSectorId": "143"
+      },
+      {
+        "sectorId": "149",
+        "name": "아연",
+        "depth": 1,
+        "parentSectorId": "147"
+      },
+      {
+        "sectorId": "151",
+        "name": "술",
+        "depth": 1,
+        "parentSectorId": "49"
+      },
+      {
+        "sectorId": "155",
+        "name": "부동산임대개발",
+        "depth": 1,
+        "parentSectorId": "143"
+      },
+      {
+        "sectorId": "157",
+        "name": "산업용 가스",
+        "depth": 1,
+        "parentSectorId": "129"
+      },
+      {
+        "sectorId": "161",
+        "name": "음료",
+        "depth": 1,
+        "parentSectorId": "49"
+      },
+      {
+        "sectorId": "165",
+        "name": "골프",
+        "depth": 1,
+        "parentSectorId": "163"
+      },
+      {
+        "sectorId": "167",
+        "name": "캐릭터",
+        "depth": 1,
+        "parentSectorId": "137"
+      },
+      {
+        "sectorId": "171",
+        "name": "반도체부품소재",
+        "depth": 1,
+        "parentSectorId": "169"
+      },
+      {
+        "sectorId": "173",
+        "name": "반도체장비",
+        "depth": 1,
+        "parentSectorId": "169"
+      },
+      {
+        "sectorId": "177",
+        "name": "반도체패키징",
+        "depth": 1,
+        "parentSectorId": "169"
+      },
+      {
+        "sectorId": "179",
+        "name": "반도체팹리스",
+        "depth": 1,
+        "parentSectorId": "169"
+      },
+      {
+        "sectorId": "185",
+        "name": "건설사",
+        "depth": 1,
+        "parentSectorId": "143"
+      },
+      {
+        "sectorId": "191",
+        "name": "건설장비",
+        "depth": 1,
+        "parentSectorId": "143"
+      },
+      {
+        "sectorId": "193",
+        "name": "광고",
+        "depth": 1,
+        "parentSectorId": "137"
+      },
+      {
+        "sectorId": "197",
+        "name": "돼지고기",
+        "depth": 1,
+        "parentSectorId": "49"
+      },
+      {
+        "sectorId": "203",
+        "name": "스마트폰제조",
+        "depth": 1,
+        "parentSectorId": "77"
+      },
+      {
+        "sectorId": "205",
+        "name": "반도체파운드리",
+        "depth": 1,
+        "parentSectorId": "169"
+      },
+      {
+        "sectorId": "207",
+        "name": "디스플레이패널",
+        "depth": 1,
+        "parentSectorId": "63"
+      },
+      {
+        "sectorId": "209",
+        "name": "컴퓨터와 주변기기",
+        "depth": 1,
+        "parentSectorId": "111"
+      },
+      {
+        "sectorId": "211",
+        "name": "대형마트",
+        "depth": 1,
+        "parentSectorId": "101"
+      },
+      {
+        "sectorId": "213",
+        "name": "백화점",
+        "depth": 1,
+        "parentSectorId": "101"
+      },
+      {
+        "sectorId": "215",
+        "name": "온라인쇼핑",
+        "depth": 1,
+        "parentSectorId": "101"
+      },
+      {
+        "sectorId": "217",
+        "name": "영화",
+        "depth": 1,
+        "parentSectorId": "137"
+      },
+      {
+        "sectorId": "221",
+        "name": "홈쇼핑",
+        "depth": 1,
+        "parentSectorId": "101"
+      },
+      {
+        "sectorId": "223",
+        "name": "편의점",
+        "depth": 1,
+        "parentSectorId": "101"
+      },
+      {
+        "sectorId": "225",
+        "name": "식자재유통",
+        "depth": 1,
+        "parentSectorId": "49"
+      },
+      {
+        "sectorId": "227",
+        "name": "음식점브랜드",
+        "depth": 1,
+        "parentSectorId": "49"
+      },
+      {
+        "sectorId": "229",
+        "name": "테마파크",
+        "depth": 1,
+        "parentSectorId": "163"
+      },
+      {
+        "sectorId": "231",
+        "name": "간편식",
+        "depth": 1,
+        "parentSectorId": "49"
+      },
+      {
+        "sectorId": "235",
+        "name": "면세점",
+        "depth": 1,
+        "parentSectorId": "101"
+      },
+      {
+        "sectorId": "239",
+        "name": "물류",
+        "depth": 1,
+        "parentSectorId": "1"
+      },
+      {
+        "sectorId": "243",
+        "name": "출판",
+        "depth": 1,
+        "parentSectorId": "137"
+      },
+      {
+        "sectorId": "245",
+        "name": "철강",
+        "depth": 1,
+        "parentSectorId": "147"
+      },
+      {
+        "sectorId": "247",
+        "name": "결제서비스",
+        "depth": 1,
+        "parentSectorId": "97"
+      },
+      {
+        "sectorId": "251",
+        "name": "주유소",
+        "depth": 1,
+        "parentSectorId": "249"
+      },
+      {
+        "sectorId": "253",
+        "name": "무역",
+        "depth": 1,
+        "parentSectorId": "101"
+      },
+      {
+        "sectorId": "257",
+        "name": "가스판매",
+        "depth": 1,
+        "parentSectorId": "255"
+      },
+      {
+        "sectorId": "261",
+        "name": "화력발전",
+        "depth": 1,
+        "parentSectorId": "91"
+      },
+      {
+        "sectorId": "265",
+        "name": "해상운송",
+        "depth": 1,
+        "parentSectorId": "1"
+      },
+      {
+        "sectorId": "271",
+        "name": "섬유",
+        "depth": 1,
+        "parentSectorId": "11"
+      },
+      {
+        "sectorId": "273",
+        "name": "은행",
+        "depth": 1,
+        "parentSectorId": "97"
+      },
+      {
+        "sectorId": "275",
+        "name": "철도",
+        "depth": 1,
+        "parentSectorId": "1"
+      },
+      {
+        "sectorId": "279",
+        "name": "버스",
+        "depth": 1,
+        "parentSectorId": "1"
+      },
+      {
+        "sectorId": "281",
+        "name": "사료",
+        "depth": 1,
+        "parentSectorId": "49"
+      },
+      {
+        "sectorId": "283",
+        "name": "폐기물처리",
+        "depth": 1,
+        "parentSectorId": "143"
+      },
+      {
+        "sectorId": "289",
+        "name": "자전거",
+        "depth": 1,
+        "parentSectorId": "163"
+      },
+      {
+        "sectorId": "291",
+        "name": "자동차브랜드",
+        "depth": 1,
+        "parentSectorId": "53"
+      },
+      {
+        "sectorId": "295",
+        "name": "전기차",
+        "depth": 1,
+        "parentSectorId": "53"
+      },
+      {
+        "sectorId": "297",
+        "name": "빵",
+        "depth": 1,
+        "parentSectorId": "49"
+      },
+      {
+        "sectorId": "301",
+        "name": "교육출판",
+        "depth": 1,
+        "parentSectorId": "39"
+      },
+      {
+        "sectorId": "305",
+        "name": "디스플레이장비",
+        "depth": 1,
+        "parentSectorId": "63"
+      },
+      {
+        "sectorId": "309",
+        "name": "연예기획사",
+        "depth": 1,
+        "parentSectorId": "137"
+      },
+      {
+        "sectorId": "311",
+        "name": "바이오시밀러",
+        "depth": 1,
+        "parentSectorId": "35"
+      },
+      {
+        "sectorId": "317",
+        "name": "비료와 농약",
+        "depth": 1,
+        "parentSectorId": "129"
+      },
+      {
+        "sectorId": "329",
+        "name": "조선기자재",
+        "depth": 1,
+        "parentSectorId": "327"
+      },
+      {
+        "sectorId": "331",
+        "name": "조선사",
+        "depth": 1,
+        "parentSectorId": "327"
+      },
+      {
+        "sectorId": "333",
+        "name": "원자력발전",
+        "depth": 1,
+        "parentSectorId": "91"
+      },
+      {
+        "sectorId": "343",
+        "name": "음원",
+        "depth": 1,
+        "parentSectorId": "137"
+      },
+      {
+        "sectorId": "351",
+        "name": "수산물",
+        "depth": 1,
+        "parentSectorId": "49"
+      },
+      {
+        "sectorId": "353",
+        "name": "여행플랫폼",
+        "depth": 1,
+        "parentSectorId": "7"
+      },
+      {
+        "sectorId": "357",
+        "name": "웹툰",
+        "depth": 1,
+        "parentSectorId": "137"
+      },
+      {
+        "sectorId": "359",
+        "name": "인터넷",
+        "depth": 1,
+        "parentSectorId": "87"
+      },
+      {
+        "sectorId": "361",
+        "name": "게임플랫폼",
+        "depth": 1,
+        "parentSectorId": "123"
+      },
+      {
+        "sectorId": "363",
+        "name": "증권",
+        "depth": 1,
+        "parentSectorId": "97"
+      },
+      {
+        "sectorId": "369",
+        "name": "카지노",
+        "depth": 1,
+        "parentSectorId": "7"
+      },
+      {
+        "sectorId": "371",
+        "name": "교육장비",
+        "depth": 1,
+        "parentSectorId": "39"
+      },
+      {
+        "sectorId": "373",
+        "name": "백판지",
+        "depth": 1,
+        "parentSectorId": "47"
+      },
+      {
+        "sectorId": "379",
+        "name": "골판지",
+        "depth": 1,
+        "parentSectorId": "47"
+      },
+      {
+        "sectorId": "385",
+        "name": "가스수입",
+        "depth": 1,
+        "parentSectorId": "255"
+      },
+      {
+        "sectorId": "389",
+        "name": "소프트웨어",
+        "depth": 1,
+        "parentSectorId": "87"
+      },
+      {
+        "sectorId": "395",
+        "name": "그릇",
+        "depth": 1,
+        "parentSectorId": "29"
+      },
+      {
+        "sectorId": "401",
+        "name": "보안",
+        "depth": 1,
+        "parentSectorId": "87"
+      },
+      {
+        "sectorId": "403",
+        "name": "이동통신사",
+        "depth": 1,
+        "parentSectorId": "81"
+      },
+      {
+        "sectorId": "417",
+        "name": "구리",
+        "depth": 1,
+        "parentSectorId": "147"
+      },
+      {
+        "sectorId": "419",
+        "name": "알루미늄",
+        "depth": 1,
+        "parentSectorId": "147"
+      },
+      {
+        "sectorId": "421",
+        "name": "원유정제",
+        "depth": 1,
+        "parentSectorId": "249"
+      },
+      {
+        "sectorId": "423",
+        "name": "화학원료",
+        "depth": 1,
+        "parentSectorId": "129"
+      },
+      {
+        "sectorId": "425",
+        "name": "윤활유",
+        "depth": 1,
+        "parentSectorId": "249"
+      },
+      {
+        "sectorId": "427",
+        "name": "농산물종자",
+        "depth": 1,
+        "parentSectorId": "615"
+      },
+      {
+        "sectorId": "433",
+        "name": "과자",
+        "depth": 1,
+        "parentSectorId": "49"
+      },
+      {
+        "sectorId": "435",
+        "name": "설탕",
+        "depth": 1,
+        "parentSectorId": "49"
+      },
+      {
+        "sectorId": "437",
+        "name": "밀가루",
+        "depth": 1,
+        "parentSectorId": "49"
+      },
+      {
+        "sectorId": "439",
+        "name": "콩",
+        "depth": 1,
+        "parentSectorId": "49"
+      },
+      {
+        "sectorId": "443",
+        "name": "식품첨가물",
+        "depth": 1,
+        "parentSectorId": "49"
+      },
+      {
+        "sectorId": "447",
+        "name": "아이스크림",
+        "depth": 1,
+        "parentSectorId": "49"
+      },
+      {
+        "sectorId": "453",
+        "name": "닭고기",
+        "depth": 1,
+        "parentSectorId": "49"
+      },
+      {
+        "sectorId": "459",
+        "name": "카드",
+        "depth": 1,
+        "parentSectorId": "97"
+      },
+      {
+        "sectorId": "461",
+        "name": "금융기기",
+        "depth": 1,
+        "parentSectorId": "97"
+      },
+      {
+        "sectorId": "463",
+        "name": "금융그룹",
+        "depth": 1,
+        "parentSectorId": "97"
+      },
+      {
+        "sectorId": "465",
+        "name": "신용평가",
+        "depth": 1,
+        "parentSectorId": "97"
+      },
+      {
+        "sectorId": "467",
+        "name": "보험",
+        "depth": 1,
+        "parentSectorId": "97"
+      },
+      {
+        "sectorId": "469",
+        "name": "부동산신탁",
+        "depth": 1,
+        "parentSectorId": "143"
+      },
+      {
+        "sectorId": "473",
+        "name": "저축은행",
+        "depth": 1,
+        "parentSectorId": "97"
+      },
+      {
+        "sectorId": "475",
+        "name": "클라우드",
+        "depth": 1,
+        "parentSectorId": "87"
+      },
+      {
+        "sectorId": "543",
+        "name": "마스크",
+        "depth": 1,
+        "parentSectorId": "29"
+      },
+      {
+        "sectorId": "545",
+        "name": "동영상플랫폼",
+        "depth": 1,
+        "parentSectorId": "137"
+      },
+      {
+        "sectorId": "547",
+        "name": "음식배달플랫폼",
+        "depth": 1,
+        "parentSectorId": "49"
+      },
+      {
+        "sectorId": "549",
+        "name": "원유개발",
+        "depth": 1,
+        "parentSectorId": "249"
+      },
+      {
+        "sectorId": "551",
+        "name": "천연가스개발",
+        "depth": 1,
+        "parentSectorId": "255"
+      },
+      {
+        "sectorId": "553",
+        "name": "종합반도체",
+        "depth": 1,
+        "parentSectorId": "169"
+      },
+      {
+        "sectorId": "561",
+        "name": "자동차유통",
+        "depth": 1,
+        "parentSectorId": "53"
+      },
+      {
+        "sectorId": "565",
+        "name": "금융상품거래소",
+        "depth": 1,
+        "parentSectorId": "97"
+      },
+      {
+        "sectorId": "605",
+        "name": "암호화폐",
+        "depth": 1,
+        "parentSectorId": "97"
+      },
+      {
+        "sectorId": "607",
+        "name": "오토바이",
+        "depth": 1,
+        "parentSectorId": "53"
+      },
+      {
+        "sectorId": "609",
+        "name": "드론",
+        "depth": 1,
+        "parentSectorId": "1"
+      },
+      {
+        "sectorId": "613",
+        "name": "대마초",
+        "depth": 1,
+        "parentSectorId": "49"
+      },
+      {
+        "sectorId": "619",
+        "name": "지역난방",
+        "depth": 1,
+        "parentSectorId": "255"
+      },
+      {
+        "sectorId": "623",
+        "name": "수소차",
+        "depth": 1,
+        "parentSectorId": "53"
+      },
+      {
+        "sectorId": "681",
+        "name": "배터리부품",
+        "depth": 1,
+        "parentSectorId": "679"
+      },
+      {
+        "sectorId": "683",
+        "name": "배터리소재",
+        "depth": 1,
+        "parentSectorId": "679"
+      },
+      {
+        "sectorId": "685",
+        "name": "배터리제조",
+        "depth": 1,
+        "parentSectorId": "679"
+      },
+      {
+        "sectorId": "687",
+        "name": "폐배터리재활용",
+        "depth": 1,
+        "parentSectorId": "679"
+      },
+      {
+        "sectorId": "689",
+        "name": "배터리장비",
+        "depth": 1,
+        "parentSectorId": "679"
+      },
+      {
+        "sectorId": "707",
+        "name": "로봇",
+        "depth": 1,
+        "parentSectorId": "67"
+      },
+      {
+        "sectorId": "727",
+        "name": "주거용 리츠",
+        "depth": 1,
+        "parentSectorId": "557"
+      },
+      {
+        "sectorId": "729",
+        "name": "오피스 리츠",
+        "depth": 1,
+        "parentSectorId": "557"
+      },
+      {
+        "sectorId": "731",
+        "name": "인프라 리츠",
+        "depth": 1,
+        "parentSectorId": "557"
+      },
+      {
+        "sectorId": "733",
+        "name": "상업용 리츠",
+        "depth": 1,
+        "parentSectorId": "557"
+      },
+      {
+        "sectorId": "753",
+        "name": "가전부품",
+        "depth": 1,
+        "parentSectorId": "17"
+      },
+      {
+        "sectorId": "777",
+        "name": "광산개발",
+        "depth": 1,
+        "parentSectorId": "147"
+      },
+      {
+        "sectorId": "779",
+        "name": "제약",
+        "depth": 1,
+        "parentSectorId": "31"
+      },
+      {
+        "sectorId": "789",
+        "name": "의료기기",
+        "depth": 1,
+        "parentSectorId": "31"
+      },
+      {
+        "sectorId": "813",
+        "name": "바이오서비스",
+        "depth": 1,
+        "parentSectorId": "35"
+      },
+      {
+        "sectorId": "823",
+        "name": "인공지능",
+        "depth": 1,
+        "parentSectorId": "87"
+      },
+      {
+        "sectorId": "825",
+        "name": "전문점",
+        "depth": 1,
+        "parentSectorId": "101"
+      },
+      {
+        "sectorId": "925",
+        "name": "의료서비스",
+        "depth": 1,
+        "parentSectorId": "31"
+      },
+      {
+        "sectorId": "949",
+        "name": "구인구직",
+        "depth": 1,
+        "parentSectorId": "947"
+      },
+      {
+        "sectorId": "953",
+        "name": "탄소배출권",
+        "depth": 1,
+        "parentSectorId": "951"
+      },
+      {
+        "sectorId": "956",
+        "name": "양자컴퓨터",
+        "depth": 1,
+        "parentSectorId": "87"
+      },
+      {
+        "sectorId": "43",
+        "name": "초중고학원",
+        "depth": 2,
+        "parentSectorId": "41"
+      },
+      {
+        "sectorId": "57",
+        "name": "자동차전자장치",
+        "depth": 2,
+        "parentSectorId": "55"
+      },
+      {
+        "sectorId": "71",
+        "name": "자동차공조시스템",
+        "depth": 2,
+        "parentSectorId": "55"
+      },
+      {
+        "sectorId": "95",
+        "name": "스마트폰MLCC",
+        "depth": 2,
+        "parentSectorId": "79"
+      },
+      {
+        "sectorId": "103",
+        "name": "스마트폰카메라",
+        "depth": 2,
+        "parentSectorId": "79"
+      },
+      {
+        "sectorId": "109",
+        "name": "태양광에너지",
+        "depth": 2,
+        "parentSectorId": "107"
+      },
+      {
+        "sectorId": "115",
+        "name": "미세먼지가전",
+        "depth": 2,
+        "parentSectorId": "113"
+      },
+      {
+        "sectorId": "117",
+        "name": "냉방가전",
+        "depth": 2,
+        "parentSectorId": "113"
+      },
+      {
+        "sectorId": "119",
+        "name": "주방가전",
+        "depth": 2,
+        "parentSectorId": "113"
+      },
+      {
+        "sectorId": "133",
+        "name": "LCD부품소재",
+        "depth": 2,
+        "parentSectorId": "105"
+      },
+      {
+        "sectorId": "135",
+        "name": "OLED부품소재",
+        "depth": 2,
+        "parentSectorId": "105"
+      },
+      {
+        "sectorId": "141",
+        "name": "방송콘텐츠장비",
+        "depth": 2,
+        "parentSectorId": "139"
+      },
+      {
+        "sectorId": "153",
+        "name": "알콜",
+        "depth": 2,
+        "parentSectorId": "151"
+      },
+      {
+        "sectorId": "159",
+        "name": "소주",
+        "depth": 2,
+        "parentSectorId": "151"
+      },
+      {
+        "sectorId": "175",
+        "name": "스마트폰FPCB",
+        "depth": 2,
+        "parentSectorId": "79"
+      },
+      {
+        "sectorId": "187",
+        "name": "아파트건설",
+        "depth": 2,
+        "parentSectorId": "185"
+      },
+      {
+        "sectorId": "189",
+        "name": "인프라건설",
+        "depth": 2,
+        "parentSectorId": "185"
+      },
+      {
+        "sectorId": "219",
+        "name": "영화관",
+        "depth": 2,
+        "parentSectorId": "217"
+      },
+      {
+        "sectorId": "237",
+        "name": "가구",
+        "depth": 2,
+        "parentSectorId": "145"
+      },
+      {
+        "sectorId": "241",
+        "name": "쇼핑몰구축",
+        "depth": 2,
+        "parentSectorId": "215"
+      },
+      {
+        "sectorId": "263",
+        "name": "플랜트기자재",
+        "depth": 2,
+        "parentSectorId": "69"
+      },
+      {
+        "sectorId": "269",
+        "name": "플랜트건설",
+        "depth": 2,
+        "parentSectorId": "185"
+      },
+      {
+        "sectorId": "299",
+        "name": "성인교육학원",
+        "depth": 2,
+        "parentSectorId": "41"
+      },
+      {
+        "sectorId": "303",
+        "name": "탄산음료",
+        "depth": 2,
+        "parentSectorId": "161"
+      },
+      {
+        "sectorId": "307",
+        "name": "LCD장비",
+        "depth": 2,
+        "parentSectorId": "305"
+      },
+      {
+        "sectorId": "323",
+        "name": "OLED장비",
+        "depth": 2,
+        "parentSectorId": "305"
+      },
+      {
+        "sectorId": "335",
+        "name": "풍력에너지",
+        "depth": 2,
+        "parentSectorId": "107"
+      },
+      {
+        "sectorId": "337",
+        "name": "유료방송",
+        "depth": 2,
+        "parentSectorId": "139"
+      },
+      {
+        "sectorId": "339",
+        "name": "영화제작",
+        "depth": 2,
+        "parentSectorId": "217"
+      },
+      {
+        "sectorId": "341",
+        "name": "방송콘텐츠제작",
+        "depth": 2,
+        "parentSectorId": "139"
+      },
+      {
+        "sectorId": "347",
+        "name": "커피",
+        "depth": 2,
+        "parentSectorId": "161"
+      },
+      {
+        "sectorId": "355",
+        "name": "영어학원",
+        "depth": 2,
+        "parentSectorId": "41"
+      },
+      {
+        "sectorId": "377",
+        "name": "우유팩",
+        "depth": 2,
+        "parentSectorId": "51"
+      },
+      {
+        "sectorId": "381",
+        "name": "건설장비부품",
+        "depth": 2,
+        "parentSectorId": "191"
+      },
+      {
+        "sectorId": "383",
+        "name": "ESS",
+        "depth": 2,
+        "parentSectorId": "107"
+      },
+      {
+        "sectorId": "387",
+        "name": "건설중장비",
+        "depth": 2,
+        "parentSectorId": "191"
+      },
+      {
+        "sectorId": "391",
+        "name": "난방가전",
+        "depth": 2,
+        "parentSectorId": "113"
+      },
+      {
+        "sectorId": "393",
+        "name": "수산가공식품",
+        "depth": 2,
+        "parentSectorId": "351"
+      },
+      {
+        "sectorId": "397",
+        "name": "시멘트",
+        "depth": 2,
+        "parentSectorId": "145"
+      },
+      {
+        "sectorId": "399",
+        "name": "페인트",
+        "depth": 2,
+        "parentSectorId": "145"
+      },
+      {
+        "sectorId": "429",
+        "name": "맥주",
+        "depth": 2,
+        "parentSectorId": "151"
+      },
+      {
+        "sectorId": "441",
+        "name": "즉석밥",
+        "depth": 2,
+        "parentSectorId": "231"
+      },
+      {
+        "sectorId": "445",
+        "name": "라면",
+        "depth": 2,
+        "parentSectorId": "231"
+      },
+      {
+        "sectorId": "449",
+        "name": "우유",
+        "depth": 2,
+        "parentSectorId": "161"
+      },
+      {
+        "sectorId": "451",
+        "name": "참치원양어선",
+        "depth": 2,
+        "parentSectorId": "351"
+      },
+      {
+        "sectorId": "457",
+        "name": "라면포장지",
+        "depth": 2,
+        "parentSectorId": "51"
+      },
+      {
+        "sectorId": "533",
+        "name": "CCTV",
+        "depth": 2,
+        "parentSectorId": "401"
+      },
+      {
+        "sectorId": "539",
+        "name": "컨택센터",
+        "depth": 2,
+        "parentSectorId": "89"
+      },
+      {
+        "sectorId": "603",
+        "name": "목재",
+        "depth": 2,
+        "parentSectorId": "145"
+      },
+      {
+        "sectorId": "611",
+        "name": "수소에너지",
+        "depth": 2,
+        "parentSectorId": "107"
+      },
+      {
+        "sectorId": "621",
+        "name": "전기차충전소",
+        "depth": 2,
+        "parentSectorId": "295"
+      },
+      {
+        "sectorId": "625",
+        "name": "바이오디젤",
+        "depth": 2,
+        "parentSectorId": "107"
+      },
+      {
+        "sectorId": "697",
+        "name": "자동차차체",
+        "depth": 2,
+        "parentSectorId": "55"
+      },
+      {
+        "sectorId": "699",
+        "name": "자동차섀시",
+        "depth": 2,
+        "parentSectorId": "55"
+      },
+      {
+        "sectorId": "701",
+        "name": "타이어",
+        "depth": 2,
+        "parentSectorId": "55"
+      },
+      {
+        "sectorId": "703",
+        "name": "합성수지",
+        "depth": 2,
+        "parentSectorId": "131"
+      },
+      {
+        "sectorId": "705",
+        "name": "정밀화학",
+        "depth": 2,
+        "parentSectorId": "131"
+      },
+      {
+        "sectorId": "711",
+        "name": "반도체 전공정 장비",
+        "depth": 2,
+        "parentSectorId": "173"
+      },
+      {
+        "sectorId": "713",
+        "name": "반도체 후공정 장비",
+        "depth": 2,
+        "parentSectorId": "173"
+      },
+      {
+        "sectorId": "715",
+        "name": "반도체 전공정 소재",
+        "depth": 2,
+        "parentSectorId": "171"
+      },
+      {
+        "sectorId": "717",
+        "name": "반도체 후공정 소재",
+        "depth": 2,
+        "parentSectorId": "171"
+      },
+      {
+        "sectorId": "719",
+        "name": "시중은행",
+        "depth": 2,
+        "parentSectorId": "273"
+      },
+      {
+        "sectorId": "721",
+        "name": "지역은행",
+        "depth": 2,
+        "parentSectorId": "273"
+      },
+      {
+        "sectorId": "723",
+        "name": "생명보험",
+        "depth": 2,
+        "parentSectorId": "467"
+      },
+      {
+        "sectorId": "725",
+        "name": "손해보험",
+        "depth": 2,
+        "parentSectorId": "467"
+      },
+      {
+        "sectorId": "735",
+        "name": "문화시설 리츠",
+        "depth": 2,
+        "parentSectorId": "733"
+      },
+      {
+        "sectorId": "737",
+        "name": "숙박 리츠",
+        "depth": 2,
+        "parentSectorId": "733"
+      },
+      {
+        "sectorId": "739",
+        "name": "물류 리츠",
+        "depth": 2,
+        "parentSectorId": "733"
+      },
+      {
+        "sectorId": "741",
+        "name": "마루",
+        "depth": 2,
+        "parentSectorId": "145"
+      },
+      {
+        "sectorId": "743",
+        "name": "창호",
+        "depth": 2,
+        "parentSectorId": "145"
+      },
+      {
+        "sectorId": "745",
+        "name": "욕실",
+        "depth": 2,
+        "parentSectorId": "145"
+      },
+      {
+        "sectorId": "747",
+        "name": "유선장비",
+        "depth": 2,
+        "parentSectorId": "83"
+      },
+      {
+        "sectorId": "749",
+        "name": "무선장비",
+        "depth": 2,
+        "parentSectorId": "83"
+      },
+      {
+        "sectorId": "751",
+        "name": "알뜰폰",
+        "depth": 2,
+        "parentSectorId": "403"
+      },
+      {
+        "sectorId": "755",
+        "name": "스마트폰안테나",
+        "depth": 2,
+        "parentSectorId": "79"
+      },
+      {
+        "sectorId": "757",
+        "name": "스마트폰충전",
+        "depth": 2,
+        "parentSectorId": "79"
+      },
+      {
+        "sectorId": "759",
+        "name": "스마트폰화면",
+        "depth": 2,
+        "parentSectorId": "79"
+      },
+      {
+        "sectorId": "761",
+        "name": "스마트폰폴더블",
+        "depth": 2,
+        "parentSectorId": "79"
+      },
+      {
+        "sectorId": "763",
+        "name": "스마트폰인증",
+        "depth": 2,
+        "parentSectorId": "79"
+      },
+      {
+        "sectorId": "765",
+        "name": "스마트폰액세서리",
+        "depth": 2,
+        "parentSectorId": "79"
+      },
+      {
+        "sectorId": "767",
+        "name": "스테인리스",
+        "depth": 2,
+        "parentSectorId": "245"
+      },
+      {
+        "sectorId": "769",
+        "name": "강관",
+        "depth": 2,
+        "parentSectorId": "245"
+      },
+      {
+        "sectorId": "771",
+        "name": "강판",
+        "depth": 2,
+        "parentSectorId": "245"
+      },
+      {
+        "sectorId": "773",
+        "name": "선재",
+        "depth": 2,
+        "parentSectorId": "245"
+      },
+      {
+        "sectorId": "775",
+        "name": "봉형강",
+        "depth": 2,
+        "parentSectorId": "245"
+      },
+      {
+        "sectorId": "781",
+        "name": "동물용의약품",
+        "depth": 2,
+        "parentSectorId": "779"
+      },
+      {
+        "sectorId": "783",
+        "name": "건강기능식품",
+        "depth": 2,
+        "parentSectorId": "779"
+      },
+      {
+        "sectorId": "785",
+        "name": "전문의약품",
+        "depth": 2,
+        "parentSectorId": "779"
+      },
+      {
+        "sectorId": "787",
+        "name": "일반의약품",
+        "depth": 2,
+        "parentSectorId": "779"
+      },
+      {
+        "sectorId": "791",
+        "name": "진단기기",
+        "depth": 2,
+        "parentSectorId": "789"
+      },
+      {
+        "sectorId": "793",
+        "name": "치과의료기기",
+        "depth": 2,
+        "parentSectorId": "789"
+      },
+      {
+        "sectorId": "795",
+        "name": "보톡스와 필러",
+        "depth": 2,
+        "parentSectorId": "789"
+      },
+      {
+        "sectorId": "797",
+        "name": "미용의료기기",
+        "depth": 2,
+        "parentSectorId": "789"
+      },
+      {
+        "sectorId": "799",
+        "name": "영상진단기기",
+        "depth": 2,
+        "parentSectorId": "789"
+      },
+      {
+        "sectorId": "801",
+        "name": "안과의료기기",
+        "depth": 2,
+        "parentSectorId": "789"
+      },
+      {
+        "sectorId": "803",
+        "name": "정형외과의료기기",
+        "depth": 2,
+        "parentSectorId": "789"
+      },
+      {
+        "sectorId": "807",
+        "name": "항암바이오신약",
+        "depth": 2,
+        "parentSectorId": "37"
+      },
+      {
+        "sectorId": "809",
+        "name": "치매바이오신약",
+        "depth": 2,
+        "parentSectorId": "37"
+      },
+      {
+        "sectorId": "811",
+        "name": "줄기세포바이오신약",
+        "depth": 2,
+        "parentSectorId": "37"
+      },
+      {
+        "sectorId": "815",
+        "name": "CMO",
+        "depth": 2,
+        "parentSectorId": "813"
+      },
+      {
+        "sectorId": "817",
+        "name": "CRO",
+        "depth": 2,
+        "parentSectorId": "813"
+      },
+      {
+        "sectorId": "819",
+        "name": "택배",
+        "depth": 2,
+        "parentSectorId": "239"
+      },
+      {
+        "sectorId": "955",
+        "name": "비트코인",
+        "depth": 2,
+        "parentSectorId": "605"
+      }
+    ]
+  }
+}

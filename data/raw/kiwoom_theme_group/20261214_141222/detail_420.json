@@ -1,0 +1,59 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-14T14:13:00+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "420",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "420",
+    "thema_nm": "보험_생명보험",
+    "stk_num": "2",
+    "flu_sig": "5",
+    "flu_rt": "-1.69",
+    "rising_stk_num": "0",
+    "fall_stk_num": "2",
+    "dt_prft_rt": "-1.90",
+    "main_stk": "삼성생명, 한화생명"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 2,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 2,
+  "rows": [
+    {
+      "stk_cd": "032830",
+      "stk_nm": "삼성생명",
+      "cur_prc": "-257250",
+      "flu_sig": "5",
+      "pred_pre": "-3750",
+      "flu_rt": "-1.44",
+      "acc_trde_qty": "122826",
+      "sel_bid": "-257500",
+      "sel_req": "217",
+      "buy_bid": "-257000",
+      "buy_req": "114",
+      "dt_prft_rt_n": "-8.29"
+    },
+    {
+      "stk_cd": "088350",
+      "stk_nm": "한화생명",
+      "cur_prc": "-3622",
+      "flu_sig": "5",
+      "pred_pre": "-68",
+      "flu_rt": "-1.84",
+      "acc_trde_qty": "1714738",
+      "sel_bid": "-3625",
+      "sel_req": "11896",
+      "buy_bid": "-3620",
+      "buy_req": "8152",
+      "dt_prft_rt_n": "-8.19"
+    }
+  ]
+}

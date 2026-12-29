@@ -1,0 +1,73 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T16:24:52+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "352",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "352",
+    "thema_nm": "의료기기_안과",
+    "stk_num": "3",
+    "flu_sig": "2",
+    "flu_rt": "+1.07",
+    "rising_stk_num": "3",
+    "fall_stk_num": "0",
+    "dt_prft_rt": "+3.27",
+    "main_stk": "삼영무역, 휴비츠"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 3,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 3,
+  "rows": [
+    {
+      "stk_cd": "002810",
+      "stk_nm": "삼영무역",
+      "cur_prc": "+21700",
+      "flu_sig": "2",
+      "pred_pre": "+400",
+      "flu_rt": "+1.88",
+      "acc_trde_qty": "9994",
+      "sel_bid": "+21750",
+      "sel_req": "1",
+      "buy_bid": "+21600",
+      "buy_req": "2",
+      "dt_prft_rt_n": "+9.49"
+    },
+    {
+      "stk_cd": "065510",
+      "stk_nm": "휴비츠",
+      "cur_prc": "+5900",
+      "flu_sig": "2",
+      "pred_pre": "+60",
+      "flu_rt": "+1.03",
+      "acc_trde_qty": "13385",
+      "sel_bid": "+5900",
+      "sel_req": "431",
+      "buy_bid": "+5850",
+      "buy_req": "140",
+      "dt_prft_rt_n": "+2.79"
+    },
+    {
+      "stk_cd": "119610",
+      "stk_nm": "인터로조",
+      "cur_prc": "+13110",
+      "flu_sig": "2",
+      "pred_pre": "+40",
+      "flu_rt": "+0.31",
+      "acc_trde_qty": "18374",
+      "sel_bid": "+13080",
+      "sel_req": "24",
+      "buy_bid": "-12900",
+      "buy_req": "1",
+      "dt_prft_rt_n": "+1.39"
+    }
+  ]
+}

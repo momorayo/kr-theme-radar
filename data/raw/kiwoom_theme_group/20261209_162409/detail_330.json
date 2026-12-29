@@ -1,0 +1,171 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T16:24:54+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "330",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "330",
+    "thema_nm": "화장품",
+    "stk_num": "10",
+    "flu_sig": "2",
+    "flu_rt": "+0.70",
+    "rising_stk_num": "7",
+    "fall_stk_num": "3",
+    "dt_prft_rt": "+2.05",
+    "main_stk": "코웨이, 한국콜마"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 10,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 10,
+  "rows": [
+    {
+      "stk_cd": "021240",
+      "stk_nm": "코웨이",
+      "cur_prc": "+106700",
+      "flu_sig": "2",
+      "pred_pre": "+5100",
+      "flu_rt": "+5.02",
+      "acc_trde_qty": "248226",
+      "sel_bid": "+106700",
+      "sel_req": "10",
+      "buy_bid": "+106100",
+      "buy_req": "21",
+      "dt_prft_rt_n": "+3.89"
+    },
+    {
+      "stk_cd": "161890",
+      "stk_nm": "한국콜마",
+      "cur_prc": "+133300",
+      "flu_sig": "2",
+      "pred_pre": "+5800",
+      "flu_rt": "+4.55",
+      "acc_trde_qty": "161526",
+      "sel_bid": "+133300",
+      "sel_req": "30",
+      "buy_bid": "+133200",
+      "buy_req": "27",
+      "dt_prft_rt_n": "-2.06"
+    },
+    {
+      "stk_cd": "044820",
+      "stk_nm": "코스맥스비티아이",
+      "cur_prc": "+27950",
+      "flu_sig": "2",
+      "pred_pre": "+550",
+      "flu_rt": "+2.01",
+      "acc_trde_qty": "18091",
+      "sel_bid": "+27950",
+      "sel_req": "3",
+      "buy_bid": "+27600",
+      "buy_req": "23",
+      "dt_prft_rt_n": "+5.27"
+    },
+    {
+      "stk_cd": "090430",
+      "stk_nm": "아모레퍼시픽",
+      "cur_prc": "+144000",
+      "flu_sig": "2",
+      "pred_pre": "+2800",
+      "flu_rt": "+1.98",
+      "acc_trde_qty": "143964",
+      "sel_bid": "+144100",
+      "sel_req": "14",
+      "buy_bid": "+144000",
+      "buy_req": "100",
+      "dt_prft_rt_n": "+1.12"
+    },
+    {
+      "stk_cd": "123330",
+      "stk_nm": "제닉",
+      "cur_prc": "+16790",
+      "flu_sig": "2",
+      "pred_pre": "+290",
+      "flu_rt": "+1.76",
+      "acc_trde_qty": "67387",
+      "sel_bid": "+16770",
+      "sel_req": "9",
+      "buy_bid": "+16690",
+      "buy_req": "53",
+      "dt_prft_rt_n": "+2.44"
+    },
+    {
+      "stk_cd": "051900",
+      "stk_nm": "LG생활건강",
+      "cur_prc": "+251000",
+      "flu_sig": "2",
+      "pred_pre": "+4000",
+      "flu_rt": "+1.62",
+      "acc_trde_qty": "23129",
+      "sel_bid": "+251500",
+      "sel_req": "20",
+      "buy_bid": "+250500",
+      "buy_req": "46",
+      "dt_prft_rt_n": "+0.80"
+    },
+    {
+      "stk_cd": "078520",
+      "stk_nm": "에이블씨엔씨",
+      "cur_prc": "+8890",
+      "flu_sig": "2",
+      "pred_pre": "+50",
+      "flu_rt": "+0.57",
+      "acc_trde_qty": "19239",
+      "sel_bid": "+8890",
+      "sel_req": "99",
+      "buy_bid": "+8850",
+      "buy_req": "53",
+      "dt_prft_rt_n": "+1.48"
+    },
+    {
+      "stk_cd": "003350",
+      "stk_nm": "한국화장품제조",
+      "cur_prc": "-13550",
+      "flu_sig": "5",
+      "pred_pre": "-110",
+      "flu_rt": "-0.81",
+      "acc_trde_qty": "190924",
+      "sel_bid": "-13550",
+      "sel_req": "29",
+      "buy_bid": "-13530",
+      "buy_req": "135",
+      "dt_prft_rt_n": "-2.10"
+    },
+    {
+      "stk_cd": "123690",
+      "stk_nm": "한국화장품",
+      "cur_prc": "-6820",
+      "flu_sig": "5",
+      "pred_pre": "-190",
+      "flu_rt": "-2.71",
+      "acc_trde_qty": "303720",
+      "sel_bid": "-6820",
+      "sel_req": "67",
+      "buy_bid": "-6810",
+      "buy_req": "8",
+      "dt_prft_rt_n": "+2.10"
+    },
+    {
+      "stk_cd": "027050",
+      "stk_nm": "코리아나",
+      "cur_prc": "-1432",
+      "flu_sig": "5",
+      "pred_pre": "-115",
+      "flu_rt": "-7.43",
+      "acc_trde_qty": "404646",
+      "sel_bid": "-1449",
+      "sel_req": "392",
+      "buy_bid": "-1433",
+      "buy_req": "8",
+      "dt_prft_rt_n": "+11.96"
+    }
+  ]
+}

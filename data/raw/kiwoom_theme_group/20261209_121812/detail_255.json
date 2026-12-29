@@ -1,0 +1,129 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:42+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "255",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "255",
+    "thema_nm": "의복_아웃도어",
+    "stk_num": "7",
+    "flu_sig": "2",
+    "flu_rt": "+1.46",
+    "rising_stk_num": "5",
+    "fall_stk_num": "2",
+    "dt_prft_rt": "+9.07",
+    "main_stk": "LF, 미스토홀딩스"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 7,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 7,
+  "rows": [
+    {
+      "stk_cd": "093050",
+      "stk_nm": "LF",
+      "cur_prc": "+24300",
+      "flu_sig": "2",
+      "pred_pre": "+850",
+      "flu_rt": "+3.62",
+      "acc_trde_qty": "15174",
+      "sel_bid": "+24300",
+      "sel_req": "187",
+      "buy_bid": "+24250",
+      "buy_req": "119",
+      "dt_prft_rt_n": "+6.11"
+    },
+    {
+      "stk_cd": "081660",
+      "stk_nm": "미스토홀딩스",
+      "cur_prc": "+34100",
+      "flu_sig": "2",
+      "pred_pre": "+850",
+      "flu_rt": "+2.56",
+      "acc_trde_qty": "33557",
+      "sel_bid": "+34100",
+      "sel_req": "265",
+      "buy_bid": "+34050",
+      "buy_req": "109",
+      "dt_prft_rt_n": "+0.29"
+    },
+    {
+      "stk_cd": "120110",
+      "stk_nm": "코오롱인더",
+      "cur_prc": "+37900",
+      "flu_sig": "2",
+      "pred_pre": "+900",
+      "flu_rt": "+2.43",
+      "acc_trde_qty": "85405",
+      "sel_bid": "+37950",
+      "sel_req": "79",
+      "buy_bid": "+37900",
+      "buy_req": "35",
+      "dt_prft_rt_n": "+6.16"
+    },
+    {
+      "stk_cd": "007980",
+      "stk_nm": "TP",
+      "cur_prc": "+1544",
+      "flu_sig": "2",
+      "pred_pre": "+34",
+      "flu_rt": "+2.25",
+      "acc_trde_qty": "129631",
+      "sel_bid": "+1548",
+      "sel_req": "1417",
+      "buy_bid": "+1544",
+      "buy_req": "935",
+      "dt_prft_rt_n": "+3.14"
+    },
+    {
+      "stk_cd": "009970",
+      "stk_nm": "영원무역홀딩스",
+      "cur_prc": "+179000",
+      "flu_sig": "2",
+      "pred_pre": "+1300",
+      "flu_rt": "+0.73",
+      "acc_trde_qty": "7412",
+      "sel_bid": "+179000",
+      "sel_req": "21",
+      "buy_bid": "+178900",
+      "buy_req": "5",
+      "dt_prft_rt_n": "+8.68"
+    },
+    {
+      "stk_cd": "111770",
+      "stk_nm": "영원무역",
+      "cur_prc": "-73700",
+      "flu_sig": "5",
+      "pred_pre": "-400",
+      "flu_rt": "-0.54",
+      "acc_trde_qty": "33598",
+      "sel_bid": "-73800",
+      "sel_req": "142",
+      "buy_bid": "-73700",
+      "buy_req": "42",
+      "dt_prft_rt_n": "+1.66"
+    },
+    {
+      "stk_cd": "000680",
+      "stk_nm": "LS네트웍스",
+      "cur_prc": "-2380",
+      "flu_sig": "5",
+      "pred_pre": "-20",
+      "flu_rt": "-0.83",
+      "acc_trde_qty": "20436",
+      "sel_bid": "-2395",
+      "sel_req": "5",
+      "buy_bid": "-2385",
+      "buy_req": "15",
+      "dt_prft_rt_n": "-0.42"
+    }
+  ]
+}

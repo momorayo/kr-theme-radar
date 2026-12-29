@@ -1,0 +1,38 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "096770",
+        "name": "SK이노베이션",
+        "volume": "138073",
+        "tradingAmount": "12736939550",
+        "marketCapitalization": "15702176199400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "267250",
+        "name": "HD현대",
+        "volume": "62404",
+        "tradingAmount": "9525112400",
+        "marketCapitalization": "12283424717500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "010950",
+        "name": "S-Oil",
+        "volume": "94475",
+        "tradingAmount": "9049644700",
+        "marketCapitalization": "10968447850500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "078930",
+        "name": "GS",
+        "volume": "156535",
+        "tradingAmount": "11105428200",
+        "marketCapitalization": "6817999022400",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "009240",
+        "name": "한샘",
+        "volume": "24533",
+        "tradingAmount": "929758975",
+        "marketCapitalization": "882522300000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "003800",
+        "name": "에이스침대",
+        "volume": "13140",
+        "tradingAmount": "408639375",
+        "marketCapitalization": "349335000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "016800",
+        "name": "퍼시스",
+        "volume": "1715",
+        "tradingAmount": "47343725",
+        "marketCapitalization": "324875000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "013890",
+        "name": "지누스",
+        "volume": "21587",
+        "tradingAmount": "132022230",
+        "marketCapitalization": "135720782470",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "079430",
+        "name": "현대리바트",
+        "volume": "1245",
+        "tradingAmount": "6272550",
+        "marketCapitalization": "101979004140",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "004590",
+        "name": "한국가구",
+        "volume": "35891",
+        "tradingAmount": "191903120",
+        "marketCapitalization": "79829241800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "134790",
+        "name": "시디즈",
+        "volume": "3069",
+        "tradingAmount": "63329500",
+        "marketCapitalization": "40800000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "407400",
+        "name": "꿈비",
+        "volume": "25228",
+        "tradingAmount": "42073623",
+        "marketCapitalization": "24864073266",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "415380",
+        "name": "스튜디오삼익",
+        "volume": "34775",
+        "tradingAmount": "72107985",
+        "marketCapitalization": "23686958250",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "011090",
+        "name": "에넥스",
+        "volume": "4943",
+        "tradingAmount": "8689400",
+        "marketCapitalization": "21129270228",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "309930",
+        "name": "온길 넥스트",
+        "volume": "8411",
+        "tradingAmount": "6717928",
+        "marketCapitalization": "15789828980",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "071950",
+        "name": "코아스",
+        "volume": "59541",
+        "tradingAmount": "45636533",
+        "marketCapitalization": "11061284175",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

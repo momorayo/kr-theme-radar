@@ -1,0 +1,115 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-11T13:15:50+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "121",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "121",
+    "thema_nm": "풍력_단조/기자재",
+    "stk_num": "6",
+    "flu_sig": "5",
+    "flu_rt": "-1.84",
+    "rising_stk_num": "2",
+    "fall_stk_num": "4",
+    "dt_prft_rt": "+8.32",
+    "main_stk": "삼영엠텍, 유니슨"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 6,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 6,
+  "rows": [
+    {
+      "stk_cd": "054540",
+      "stk_nm": "삼영엠텍",
+      "cur_prc": "+5440",
+      "flu_sig": "2",
+      "pred_pre": "+200",
+      "flu_rt": "+3.82",
+      "acc_trde_qty": "74053",
+      "sel_bid": "+5470",
+      "sel_req": "120",
+      "buy_bid": "+5440",
+      "buy_req": "2705",
+      "dt_prft_rt_n": "+5.02"
+    },
+    {
+      "stk_cd": "018000",
+      "stk_nm": "유니슨",
+      "cur_prc": "+4270",
+      "flu_sig": "2",
+      "pred_pre": "+95",
+      "flu_rt": "+2.28",
+      "acc_trde_qty": "125077",
+      "sel_bid": "+4295",
+      "sel_req": "5",
+      "buy_bid": "+4270",
+      "buy_req": "44",
+      "dt_prft_rt_n": "+0.95"
+    },
+    {
+      "stk_cd": "101170",
+      "stk_nm": "우림피티에스",
+      "cur_prc": "-9970",
+      "flu_sig": "5",
+      "pred_pre": "-220",
+      "flu_rt": "-2.16",
+      "acc_trde_qty": "132239",
+      "sel_bid": "-9970",
+      "sel_req": "2",
+      "buy_bid": "-9940",
+      "buy_req": "324",
+      "dt_prft_rt_n": "+0.71"
+    },
+    {
+      "stk_cd": "100130",
+      "stk_nm": "동국S&C",
+      "cur_prc": "-1248",
+      "flu_sig": "5",
+      "pred_pre": "-57",
+      "flu_rt": "-4.37",
+      "acc_trde_qty": "146579",
+      "sel_bid": "-1251",
+      "sel_req": "1599",
+      "buy_bid": "-1248",
+      "buy_req": "826",
+      "dt_prft_rt_n": "-4.66"
+    },
+    {
+      "stk_cd": "044490",
+      "stk_nm": "태웅",
+      "cur_prc": "-18390",
+      "flu_sig": "5",
+      "pred_pre": "-1070",
+      "flu_rt": "-5.50",
+      "acc_trde_qty": "123100",
+      "sel_bid": "-18390",
+      "sel_req": "14",
+      "buy_bid": "-18360",
+      "buy_req": "100",
+      "dt_prft_rt_n": "-4.72"
+    },
+    {
+      "stk_cd": "089230",
+      "stk_nm": "THE E&M",
+      "cur_prc": "-2475",
+      "flu_sig": "5",
+      "pred_pre": "-145",
+      "flu_rt": "-5.53",
+      "acc_trde_qty": "252661",
+      "sel_bid": "-2475",
+      "sel_req": "941",
+      "buy_bid": "-2470",
+      "buy_req": "494",
+      "dt_prft_rt_n": "-5.71"
+    }
+  ]
+}

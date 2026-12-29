@@ -1,0 +1,46 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "002900",
+        "name": "TYM",
+        "volume": "182910",
+        "tradingAmount": "1351158460",
+        "marketCapitalization": "301392000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "101360",
+        "name": "에코앤드림",
+        "volume": "27951",
+        "tradingAmount": "212133800",
+        "marketCapitalization": "132684410440",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "008830",
+        "name": "대동기어",
+        "volume": "1904430",
+        "tradingAmount": "5838669024",
+        "marketCapitalization": "54188912700",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "050860",
+        "name": "아세아텍",
+        "volume": "48314",
+        "tradingAmount": "68087851",
+        "marketCapitalization": "31635000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "020400",
+        "name": "대동금속",
+        "volume": "116521",
+        "tradingAmount": "205596558",
+        "marketCapitalization": "15624622104",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

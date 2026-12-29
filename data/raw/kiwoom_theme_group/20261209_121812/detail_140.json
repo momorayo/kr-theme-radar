@@ -1,0 +1,73 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:21+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "140",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "140",
+    "thema_nm": "2차전지_완제품",
+    "stk_num": "3",
+    "flu_sig": "2",
+    "flu_rt": "+1.92",
+    "rising_stk_num": "1",
+    "fall_stk_num": "1",
+    "dt_prft_rt": "+17.81",
+    "main_stk": "LG화학, SK이노베이션"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 3,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 3,
+  "rows": [
+    {
+      "stk_cd": "051910",
+      "stk_nm": "LG화학",
+      "cur_prc": "+261500",
+      "flu_sig": "2",
+      "pred_pre": "+14000",
+      "flu_rt": "+5.66",
+      "acc_trde_qty": "175454",
+      "sel_bid": "+262000",
+      "sel_req": "1049",
+      "buy_bid": "+261500",
+      "buy_req": "62",
+      "dt_prft_rt_n": "+15.96"
+    },
+    {
+      "stk_cd": "096770",
+      "stk_nm": "SK이노베이션",
+      "cur_prc": "99100",
+      "flu_sig": "3",
+      "pred_pre": "0",
+      "flu_rt": "0.00",
+      "acc_trde_qty": "126624",
+      "sel_bid": "+99200",
+      "sel_req": "360",
+      "buy_bid": "99100",
+      "buy_req": "84",
+      "dt_prft_rt_n": "+1.85"
+    },
+    {
+      "stk_cd": "006400",
+      "stk_nm": "삼성SDI",
+      "cur_prc": "-473500",
+      "flu_sig": "5",
+      "pred_pre": "-1000",
+      "flu_rt": "-0.21",
+      "acc_trde_qty": "243091",
+      "sel_bid": "-474000",
+      "sel_req": "23",
+      "buy_bid": "-473500",
+      "buy_req": "489",
+      "dt_prft_rt_n": "+6.64"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:51+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "256",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "256",
+    "thema_nm": "의복_OEM",
+    "stk_num": "4",
+    "flu_sig": "2",
+    "flu_rt": "+0.54",
+    "rising_stk_num": "2",
+    "fall_stk_num": "2",
+    "dt_prft_rt": "+5.54",
+    "main_stk": "TP, 한세실업"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 4,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 4,
+  "rows": [
+    {
+      "stk_cd": "007980",
+      "stk_nm": "TP",
+      "cur_prc": "+1544",
+      "flu_sig": "2",
+      "pred_pre": "+34",
+      "flu_rt": "+2.25",
+      "acc_trde_qty": "129631",
+      "sel_bid": "+1548",
+      "sel_req": "1417",
+      "buy_bid": "+1544",
+      "buy_req": "938",
+      "dt_prft_rt_n": "+3.14"
+    },
+    {
+      "stk_cd": "105630",
+      "stk_nm": "한세실업",
+      "cur_prc": "+7580",
+      "flu_sig": "2",
+      "pred_pre": "+40",
+      "flu_rt": "+0.53",
+      "acc_trde_qty": "11106",
+      "sel_bid": "+7590",
+      "sel_req": "70",
+      "buy_bid": "+7570",
+      "buy_req": "285",
+      "dt_prft_rt_n": "+1.47"
+    },
+    {
+      "stk_cd": "009270",
+      "stk_nm": "신원",
+      "cur_prc": "-1005",
+      "flu_sig": "5",
+      "pred_pre": "-2",
+      "flu_rt": "-0.20",
+      "acc_trde_qty": "122871",
+      "sel_bid": "-1005",
+      "sel_req": "208",
+      "buy_bid": "-1004",
+      "buy_req": "224",
+      "dt_prft_rt_n": "+1.31"
+    },
+    {
+      "stk_cd": "111770",
+      "stk_nm": "영원무역",
+      "cur_prc": "-73700",
+      "flu_sig": "5",
+      "pred_pre": "-400",
+      "flu_rt": "-0.54",
+      "acc_trde_qty": "33602",
+      "sel_bid": "-73800",
+      "sel_req": "145",
+      "buy_bid": "-73700",
+      "buy_req": "143",
+      "dt_prft_rt_n": "+1.66"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "051900",
+        "name": "LG생활건강",
+        "volume": "13719",
+        "tradingAmount": "3239156500",
+        "marketCapitalization": "3745828045200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "005300",
+        "name": "롯데칠성",
+        "volume": "10231",
+        "tradingAmount": "1058987050",
+        "marketCapitalization": "1008523663000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "009290",
+        "name": "광동제약",
+        "volume": "123341",
+        "tradingAmount": "869163350",
+        "marketCapitalization": "353578636800",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "100790",
+        "name": "미래에셋벤처투자",
+        "volume": "3447751",
+        "tradingAmount": "84682345600",
+        "marketCapitalization": "1240365496300",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "027360",
+        "name": "아주IB투자",
+        "volume": "11565508",
+        "tradingAmount": "58822421177",
+        "marketCapitalization": "616630116540",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "041190",
+        "name": "우리기술투자",
+        "volume": "515506",
+        "tradingAmount": "2145946902",
+        "marketCapitalization": "332367000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "026890",
+        "name": "스틱인베스트먼트",
+        "volume": "44217",
+        "tradingAmount": "341556150",
+        "marketCapitalization": "304738778820",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "241520",
+        "name": "DSC인베스트먼트",
+        "volume": "1070627",
+        "tradingAmount": "8344479410",
+        "marketCapitalization": "197904000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "289080",
+        "name": "SV인베스트먼트",
+        "volume": "1833683",
+        "tradingAmount": "5240564912",
+        "marketCapitalization": "168387052400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "293580",
+        "name": "나우IB",
+        "volume": "32594",
+        "tradingAmount": "147893530",
+        "marketCapitalization": "105490904715",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "330730",
+        "name": "스톤브릿지벤처스",
+        "volume": "121815",
+        "tradingAmount": "619961260",
+        "marketCapitalization": "92920979800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "309960",
+        "name": "LB인베스트먼트",
+        "volume": "15612",
+        "tradingAmount": "61472155",
+        "marketCapitalization": "91708094050",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "021080",
+        "name": "에이티넘인베스트",
+        "volume": "146986",
+        "tradingAmount": "263725136",
+        "marketCapitalization": "87120000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "307930",
+        "name": "컴퍼니케이",
+        "volume": "34363",
+        "tradingAmount": "186322110",
+        "marketCapitalization": "85230600000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "440290",
+        "name": "HB인베스트먼트",
+        "volume": "48740",
+        "tradingAmount": "82164781",
+        "marketCapitalization": "46540879560",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "019550",
+        "name": "SBI인베스트먼트",
+        "volume": "155848",
+        "tradingAmount": "80463257",
+        "marketCapitalization": "42698376220",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "246690",
+        "name": "TS인베스트먼트",
+        "volume": "24211",
+        "tradingAmount": "40488505",
+        "marketCapitalization": "38228469732",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "027830",
+        "name": "대성창투",
+        "volume": "4967",
+        "tradingAmount": "17627315",
+        "marketCapitalization": "37692000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "277070",
+        "name": "린드먼아시아",
+        "volume": "392",
+        "tradingAmount": "1110095",
+        "marketCapitalization": "37136127000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "452300",
+        "name": "캡스톤파트너스",
+        "volume": "29426",
+        "tradingAmount": "61846560",
+        "marketCapitalization": "29472570400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "016600",
+        "name": "큐캐피탈",
+        "volume": "17456",
+        "tradingAmount": "31788877",
+        "marketCapitalization": "25591614633",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "019570",
+        "name": "GMI벤처",
+        "volume": "18903",
+        "tradingAmount": "42285455",
+        "marketCapitalization": "24671062705",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "021880",
+        "name": "메이슨캐피탈",
+        "volume": "9994",
+        "tradingAmount": "10025805",
+        "marketCapitalization": "21642808800",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

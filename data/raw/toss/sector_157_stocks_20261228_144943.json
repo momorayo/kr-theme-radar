@@ -1,0 +1,30 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "093370",
+        "name": "후성",
+        "volume": "662068",
+        "tradingAmount": "5696558035",
+        "marketCapitalization": "922576015940",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "023900",
+        "name": "풍국주정",
+        "volume": "3361",
+        "tradingAmount": "22325340",
+        "marketCapitalization": "84168000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "006890",
+        "name": "태경케미컬",
+        "volume": "12032",
+        "tradingAmount": "54665320",
+        "marketCapitalization": "53708000000",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

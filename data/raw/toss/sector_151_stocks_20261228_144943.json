@@ -1,0 +1,94 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "000080",
+        "name": "하이트진로",
+        "volume": "44177",
+        "tradingAmount": "707623665",
+        "marketCapitalization": "1135993267880",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "005300",
+        "name": "롯데칠성",
+        "volume": "10157",
+        "tradingAmount": "1051301950",
+        "marketCapitalization": "1008523663000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "017890",
+        "name": "한국알콜",
+        "volume": "74375",
+        "tradingAmount": "1237405435",
+        "marketCapitalization": "358478594040",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "033920",
+        "name": "무학",
+        "volume": "15606",
+        "tradingAmount": "115292300",
+        "marketCapitalization": "210045000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "018120",
+        "name": "진로발효",
+        "volume": "741",
+        "tradingAmount": "12155895",
+        "marketCapitalization": "108520156800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "004650",
+        "name": "창해에탄올",
+        "volume": "25761",
+        "tradingAmount": "244751220",
+        "marketCapitalization": "87221498650",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "023900",
+        "name": "풍국주정",
+        "volume": "3361",
+        "tradingAmount": "22325340",
+        "marketCapitalization": "84168000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "043650",
+        "name": "국순당",
+        "volume": "5895",
+        "tradingAmount": "20572085",
+        "marketCapitalization": "62414772480",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "000890",
+        "name": "보해양조",
+        "volume": "71415",
+        "tradingAmount": "86878770",
+        "marketCapitalization": "33756558550",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "023150",
+        "name": "MH에탄올",
+        "volume": "20897",
+        "tradingAmount": "42415434",
+        "marketCapitalization": "24805732000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "405920",
+        "name": "나라셀라",
+        "volume": "6499",
+        "tradingAmount": "10118241",
+        "marketCapitalization": "19690578204",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

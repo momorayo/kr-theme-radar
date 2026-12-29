@@ -1,0 +1,310 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "278470",
+        "name": "에이피알",
+        "volume": "94467",
+        "tradingAmount": "26753817750",
+        "marketCapitalization": "10669874175000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "090430",
+        "name": "아모레퍼시픽",
+        "volume": "61595",
+        "tradingAmount": "8237764550",
+        "marketCapitalization": "8294995608700",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "051900",
+        "name": "LG생활건강",
+        "volume": "13391",
+        "tradingAmount": "3162624500",
+        "marketCapitalization": "3745828045200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "145020",
+        "name": "휴젤",
+        "volume": "18997",
+        "tradingAmount": "3834874250",
+        "marketCapitalization": "2397838459900",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "214450",
+        "name": "파마리서치",
+        "volume": "62196",
+        "tradingAmount": "14225279250",
+        "marketCapitalization": "2322086328000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "483650",
+        "name": "달바글로벌",
+        "volume": "62447",
+        "tradingAmount": "7728311700",
+        "marketCapitalization": "1587331689000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "204620",
+        "name": "글로벌텍스프리",
+        "volume": "341987",
+        "tradingAmount": "2102333920",
+        "marketCapitalization": "439270812500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "018290",
+        "name": "브이티",
+        "volume": "43543",
+        "tradingAmount": "503633400",
+        "marketCapitalization": "388299497600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "003200",
+        "name": "일신방직",
+        "volume": "93471",
+        "tradingAmount": "1262815210",
+        "marketCapitalization": "305138400000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "018250",
+        "name": "애경산업",
+        "volume": "6623",
+        "tradingAmount": "69955315",
+        "marketCapitalization": "279153012950",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "439090",
+        "name": "마녀공장",
+        "volume": "46462",
+        "tradingAmount": "742539580",
+        "marketCapitalization": "263111823000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "226320",
+        "name": "잇츠한불",
+        "volume": "14090",
+        "tradingAmount": "157520380",
+        "marketCapitalization": "249774897850",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "078520",
+        "name": "에이블씨엔씨",
+        "volume": "58084",
+        "tradingAmount": "469374540",
+        "marketCapitalization": "205448995980",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "217730",
+        "name": "강스템바이오텍",
+        "volume": "141178",
+        "tradingAmount": "294134874",
+        "marketCapitalization": "202686691095",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "237880",
+        "name": "클리오",
+        "volume": "18012",
+        "tradingAmount": "195367820",
+        "marketCapitalization": "197881315350",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "314130",
+        "name": "지놈앤컴퍼니",
+        "volume": "121048",
+        "tradingAmount": "354049747",
+        "marketCapitalization": "157749420255",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "123330",
+        "name": "제닉",
+        "volume": "55092",
+        "tradingAmount": "1026691660",
+        "marketCapitalization": "148775255600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "114840",
+        "name": "아이패밀리에스씨",
+        "volume": "40403",
+        "tradingAmount": "335175680",
+        "marketCapitalization": "141791772500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "032940",
+        "name": "원익",
+        "volume": "36760",
+        "tradingAmount": "254661660",
+        "marketCapitalization": "126988403380",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "0015N0",
+        "name": "아로마티카",
+        "volume": "211155",
+        "tradingAmount": "1806079520",
+        "marketCapitalization": "118097297580",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "214420",
+        "name": "토니모리",
+        "volume": "8962",
+        "tradingAmount": "38647925",
+        "marketCapitalization": "103916731680",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "123690",
+        "name": "한국화장품",
+        "volume": "58750",
+        "tradingAmount": "366135155",
+        "marketCapitalization": "101549760000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "900300",
+        "name": "오가닉티코스메틱",
+        "volume": "62759",
+        "tradingAmount": "88826535",
+        "marketCapitalization": "87021139296",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "025620",
+        "name": "차AI헬스케어",
+        "volume": "5465",
+        "tradingAmount": "24604675",
+        "marketCapitalization": "82190938095",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "451250",
+        "name": "삐아",
+        "volume": "110072",
+        "tradingAmount": "893753155",
+        "marketCapitalization": "79066968000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "003580",
+        "name": "HLB글로벌",
+        "volume": "63309",
+        "tradingAmount": "71895615",
+        "marketCapitalization": "57756395700",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "027050",
+        "name": "코리아나",
+        "volume": "49234",
+        "tradingAmount": "70367152",
+        "marketCapitalization": "57480000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "219550",
+        "name": "디와이디",
+        "volume": "17633",
+        "tradingAmount": "16380926",
+        "marketCapitalization": "38151639918",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "159580",
+        "name": "제로투세븐",
+        "volume": "21263",
+        "tradingAmount": "38237616",
+        "marketCapitalization": "36459397520",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "090370",
+        "name": "메타랩스",
+        "volume": "28448",
+        "tradingAmount": "28297439",
+        "marketCapitalization": "27413907756",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "406820",
+        "name": "뷰티스킨",
+        "volume": "50200",
+        "tradingAmount": "88743226",
+        "marketCapitalization": "25388537972",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "016100",
+        "name": "리더스코스메틱",
+        "volume": "850",
+        "tradingAmount": "898205",
+        "marketCapitalization": "20724469990",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "018700",
+        "name": "졸스",
+        "volume": "12277",
+        "tradingAmount": "15116332",
+        "marketCapitalization": "20668713360",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "014100",
+        "name": "메디앙스",
+        "volume": "19497",
+        "tradingAmount": "32977502",
+        "marketCapitalization": "20473000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "344860",
+        "name": "이노진",
+        "volume": "34479",
+        "tradingAmount": "44209604",
+        "marketCapitalization": "19313550000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "227610",
+        "name": "아우딘퓨쳐스",
+        "volume": "18447",
+        "tradingAmount": "17065513",
+        "marketCapitalization": "18308969595",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "252500",
+        "name": "세화피앤씨",
+        "volume": "20853",
+        "tradingAmount": "37717942",
+        "marketCapitalization": "14636398392",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "019660",
+        "name": "글로본",
+        "volume": "226420",
+        "tradingAmount": "205921199",
+        "marketCapitalization": "12549899700",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

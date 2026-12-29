@@ -1,0 +1,101 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:18+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "223",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "223",
+    "thema_nm": "조선_Eco선",
+    "stk_num": "5",
+    "flu_sig": "2",
+    "flu_rt": "+0.01",
+    "rising_stk_num": "3",
+    "fall_stk_num": "2",
+    "dt_prft_rt": "+20.06",
+    "main_stk": "한화오션, 한화엔진"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 5,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 5,
+  "rows": [
+    {
+      "stk_cd": "042660",
+      "stk_nm": "한화오션",
+      "cur_prc": "+51500",
+      "flu_sig": "2",
+      "pred_pre": "+1000",
+      "flu_rt": "+1.98",
+      "acc_trde_qty": "598633",
+      "sel_bid": "+51500",
+      "sel_req": "1542",
+      "buy_bid": "+51400",
+      "buy_req": "465",
+      "dt_prft_rt_n": "+4.25"
+    },
+    {
+      "stk_cd": "082740",
+      "stk_nm": "한화엔진",
+      "cur_prc": "+27550",
+      "flu_sig": "2",
+      "pred_pre": "+250",
+      "flu_rt": "+0.92",
+      "acc_trde_qty": "217227",
+      "sel_bid": "+27550",
+      "sel_req": "774",
+      "buy_bid": "+27500",
+      "buy_req": "342",
+      "dt_prft_rt_n": "+3.96"
+    },
+    {
+      "stk_cd": "097230",
+      "stk_nm": "HJ중공업",
+      "cur_prc": "+11560",
+      "flu_sig": "2",
+      "pred_pre": "+20",
+      "flu_rt": "+0.17",
+      "acc_trde_qty": "66602",
+      "sel_bid": "+11560",
+      "sel_req": "13",
+      "buy_bid": "11540",
+      "buy_req": "1633",
+      "dt_prft_rt_n": "+2.76"
+    },
+    {
+      "stk_cd": "010140",
+      "stk_nm": "삼성중공업",
+      "cur_prc": "-15780",
+      "flu_sig": "5",
+      "pred_pre": "-190",
+      "flu_rt": "-1.19",
+      "acc_trde_qty": "961029",
+      "sel_bid": "-15780",
+      "sel_req": "2891",
+      "buy_bid": "-15770",
+      "buy_req": "2623",
+      "dt_prft_rt_n": "+2.33"
+    },
+    {
+      "stk_cd": "009540",
+      "stk_nm": "HD한국조선해양",
+      "cur_prc": "-255000",
+      "flu_sig": "5",
+      "pred_pre": "-5000",
+      "flu_rt": "-1.92",
+      "acc_trde_qty": "46212",
+      "sel_bid": "-255500",
+      "sel_req": "391",
+      "buy_bid": "-255000",
+      "buy_req": "479",
+      "dt_prft_rt_n": "+0.99"
+    }
+  ]
+}

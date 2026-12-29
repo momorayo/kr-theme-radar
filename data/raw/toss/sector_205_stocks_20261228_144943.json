@@ -1,0 +1,22 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "000990",
+        "name": "DB하이텍",
+        "volume": "109809",
+        "tradingAmount": "8127066350",
+        "marketCapitalization": "3257065429200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "234030",
+        "name": "싸이닉솔루션",
+        "volume": "23995",
+        "tradingAmount": "60051535",
+        "marketCapitalization": "61609050000",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

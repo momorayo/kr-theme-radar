@@ -1,0 +1,94 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "041960",
+        "name": "코미팜",
+        "volume": "134155",
+        "tradingAmount": "1166687380",
+        "marketCapitalization": "648432166690",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "072020",
+        "name": "중앙백신",
+        "volume": "8955",
+        "tradingAmount": "82851750",
+        "marketCapitalization": "85717792060",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "092040",
+        "name": "아미코젠",
+        "volume": "212812",
+        "tradingAmount": "244686374",
+        "marketCapitalization": "80123208858",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "060590",
+        "name": "씨티씨바이오",
+        "volume": "24473",
+        "tradingAmount": "66215100",
+        "marketCapitalization": "65893279500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "054670",
+        "name": "대한뉴팜",
+        "volume": "44098",
+        "tradingAmount": "206380831",
+        "marketCapitalization": "65243111400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "153710",
+        "name": "옵티팜",
+        "volume": "6202",
+        "tradingAmount": "25838115",
+        "marketCapitalization": "61173724860",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "086060",
+        "name": "진바이오텍",
+        "volume": "7144",
+        "tradingAmount": "32117005",
+        "marketCapitalization": "38532376825",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "044960",
+        "name": "이글벳",
+        "volume": "6382",
+        "tradingAmount": "17788160",
+        "marketCapitalization": "35523691230",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "179530",
+        "name": "애드바이오텍",
+        "volume": "67223",
+        "tradingAmount": "47787289",
+        "marketCapitalization": "22129107120",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "036480",
+        "name": "대성미생물",
+        "volume": "1315",
+        "tradingAmount": "6965460",
+        "marketCapitalization": "20178000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "018620",
+        "name": "우진비앤지",
+        "volume": "10162",
+        "tradingAmount": "21274695",
+        "marketCapitalization": "19407586750",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

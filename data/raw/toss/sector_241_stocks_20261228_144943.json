@@ -1,0 +1,38 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "079940",
+        "name": "가비아",
+        "volume": "12280",
+        "tradingAmount": "611000075",
+        "marketCapitalization": "658284550200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "042000",
+        "name": "카페24",
+        "volume": "304222",
+        "tradingAmount": "7426540700",
+        "marketCapitalization": "564560246150",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "090850",
+        "name": "현대이지웰",
+        "volume": "12914",
+        "tradingAmount": "57041868",
+        "marketCapitalization": "99352331260",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "367000",
+        "name": "플래티어",
+        "volume": "9745",
+        "tradingAmount": "29611090",
+        "marketCapitalization": "25416267210",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "030190",
+        "name": "NICE평가정보",
+        "volume": "42258",
+        "tradingAmount": "763354665",
+        "marketCapitalization": "1052333462460",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "034950",
+        "name": "한국기업평가",
+        "volume": "521",
+        "tradingAmount": "51962900",
+        "marketCapitalization": "453143297200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "092130",
+        "name": "이크레더블",
+        "volume": "8270",
+        "tradingAmount": "114562165",
+        "marketCapitalization": "169092144000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "130580",
+        "name": "나이스디앤비",
+        "volume": "15974",
+        "tradingAmount": "126184385",
+        "marketCapitalization": "122122000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "036120",
+        "name": "서울평가정보",
+        "volume": "42108",
+        "tradingAmount": "76925346",
+        "marketCapitalization": "65721150000",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

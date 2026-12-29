@@ -1,0 +1,142 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "352820",
+        "name": "하이브",
+        "volume": "93214",
+        "tradingAmount": "16359512950",
+        "marketCapitalization": "7621288604800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "253450",
+        "name": "스튜디오드래곤",
+        "volume": "127181",
+        "tradingAmount": "3818763925",
+        "marketCapitalization": "889731540800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "419530",
+        "name": "SAMG엔터",
+        "volume": "18212",
+        "tradingAmount": "293733645",
+        "marketCapitalization": "165358859400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "047820",
+        "name": "초록뱀미디어",
+        "volume": "25861",
+        "tradingAmount": "64984270",
+        "marketCapitalization": "63091139400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "389140",
+        "name": "포바이포",
+        "volume": "26192",
+        "tradingAmount": "96324260",
+        "marketCapitalization": "52298578775",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "291230",
+        "name": "컴투스엔",
+        "volume": "3889",
+        "tradingAmount": "8400433",
+        "marketCapitalization": "51984315115",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "063440",
+        "name": "SM Life Design",
+        "volume": "23881",
+        "tradingAmount": "25716676",
+        "marketCapitalization": "48582358208",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "173940",
+        "name": "에프엔씨엔터",
+        "volume": "4889",
+        "tradingAmount": "10539350",
+        "marketCapitalization": "33787213560",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "068050",
+        "name": "팬엔터테인먼트",
+        "volume": "14516",
+        "tradingAmount": "16160022",
+        "marketCapitalization": "31543552564",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "012170",
+        "name": "아센디오",
+        "volume": "12890",
+        "tradingAmount": "38943255",
+        "marketCapitalization": "31216114440",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "408900",
+        "name": "스튜디오미르",
+        "volume": "59801",
+        "tradingAmount": "49068005",
+        "marketCapitalization": "27938248437",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "046390",
+        "name": "삼화네트웍스",
+        "volume": "1913",
+        "tradingAmount": "3028980",
+        "marketCapitalization": "27561600108",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "036420",
+        "name": "콘텐트리중앙",
+        "volume": "8139",
+        "tradingAmount": "11100036",
+        "marketCapitalization": "26716821196",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "200350",
+        "name": "스튜디오쏠쏠",
+        "volume": "34735",
+        "tradingAmount": "82454610",
+        "marketCapitalization": "26423692600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "432430",
+        "name": "와이랩",
+        "volume": "3006",
+        "tradingAmount": "4419983",
+        "marketCapitalization": "24597396800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "206560",
+        "name": "덱스터",
+        "volume": "13915",
+        "tradingAmount": "25556887",
+        "marketCapitalization": "23340679516",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "241840",
+        "name": "에이스토리",
+        "volume": "24748",
+        "tradingAmount": "48370436",
+        "marketCapitalization": "18898728114",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

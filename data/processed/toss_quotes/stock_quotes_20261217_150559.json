@@ -1,0 +1,21 @@
+{
+  "run_id": "20261217_150559",
+  "collected_at": "2026-12-17T15:05:59+09:00",
+  "provider": "Toss Invest",
+  "endpoint": "GET /api/v1/prices",
+  "requested_count": 1358,
+  "request_count": 7,
+  "success_count": 1358,
+  "failure_count": 0,
+  "errors": [],
+  "quote_freshness": {
+    "timestamp_valid_count": 1357,
+    "timestamp_missing_count": 1,
+    "timestamp_invalid_count": 0,
+    "timestamp_future_count": 0,
+    "timestamp_age_min_seconds": -0.4,
+    "timestamp_age_median_seconds": 27.6,
+    "timestamp_age_max_seconds": 18152.6,
+    "freshness_policy": "기준시각 나이 진단만 수행하며, 오래된 마지막 체결 시각만으로 시세를 제외하지 않습니다."
+  }
+}

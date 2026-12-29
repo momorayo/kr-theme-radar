@@ -1,0 +1,30 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "005180",
+        "name": "빙그레",
+        "volume": "16947",
+        "tradingAmount": "1397207700",
+        "marketCapitalization": "728564402400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "003920",
+        "name": "남양유업",
+        "volume": "1289",
+        "tradingAmount": "55518400",
+        "marketCapitalization": "295208358900",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "267980",
+        "name": "매일유업",
+        "volume": "2294",
+        "tradingAmount": "77806000",
+        "marketCapitalization": "257163692000",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

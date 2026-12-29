@@ -1,0 +1,46 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "003490",
+        "name": "대한항공",
+        "volume": "1440574",
+        "tradingAmount": "42884905525",
+        "marketCapitalization": "10943844645350",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "089590",
+        "name": "제주항공",
+        "volume": "725516",
+        "tradingAmount": "7247882900",
+        "marketCapitalization": "775766275700",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "272450",
+        "name": "진에어",
+        "volume": "231942",
+        "tradingAmount": "1733387250",
+        "marketCapitalization": "389934000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "298690",
+        "name": "에어부산",
+        "volume": "113881",
+        "tradingAmount": "226553126",
+        "marketCapitalization": "324200595280",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "091810",
+        "name": "트리니티항공",
+        "volume": "97964",
+        "tradingAmount": "272680291",
+        "marketCapitalization": "287428646165",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

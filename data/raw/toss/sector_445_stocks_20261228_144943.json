@@ -1,0 +1,30 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "003230",
+        "name": "삼양식품",
+        "volume": "30147",
+        "tradingAmount": "32965102500",
+        "marketCapitalization": "8226050196000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "004370",
+        "name": "농심",
+        "volume": "23326",
+        "tradingAmount": "8367817500",
+        "marketCapitalization": "2113718095000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "007310",
+        "name": "오뚜기",
+        "volume": "2156",
+        "tradingAmount": "687017500",
+        "marketCapitalization": "1247483443000",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

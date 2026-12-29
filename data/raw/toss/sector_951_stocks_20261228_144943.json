@@ -1,0 +1,38 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "383310",
+        "name": "에코프로에이치엔",
+        "volume": "73460",
+        "tradingAmount": "1485354200",
+        "marketCapitalization": "428937359400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "014830",
+        "name": "유니드",
+        "volume": "3128",
+        "tradingAmount": "173845950",
+        "marketCapitalization": "378308840000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "448280",
+        "name": "에코아이",
+        "volume": "5517",
+        "tradingAmount": "47504140",
+        "marketCapitalization": "256309265850",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "101360",
+        "name": "에코앤드림",
+        "volume": "27951",
+        "tradingAmount": "212133800",
+        "marketCapitalization": "132684410440",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

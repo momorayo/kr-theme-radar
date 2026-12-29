@@ -1,0 +1,14 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "054920",
+        "name": "한컴위드",
+        "volume": "10594835",
+        "tradingAmount": "81042146075",
+        "marketCapitalization": "202034299960",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

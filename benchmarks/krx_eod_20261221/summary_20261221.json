@@ -1,0 +1,70 @@
+{
+  "target_date": "20261221",
+  "target_symbol_count": 2413,
+  "universe_sha256": "f2b5ef489b2d9eb68be886eab2acae77f4276d33d8de412fa92bc7a7f71bdcf2",
+  "master_stats": {
+    "master_rows": 7924,
+    "unique_nonempty_raw_codes": 2440,
+    "unique_six_digit_numeric_codes": 2413,
+    "excluded_non_six_digit_or_blank_unique_codes": 28
+  },
+  "benchmark_started_at": "2026-12-22T11:37:31.260+09:00",
+  "benchmark_finished_at": "2026-12-22T12:22:55.177+09:00",
+  "kis_summary": {
+    "target_symbol_count": 2413,
+    "request_count": 2413,
+    "retry_count": 0,
+    "valid_close_count": 2412,
+    "close_capture_pct": 99.9586,
+    "valid_ohlc_count": 2412,
+    "open_availability_count": 2412,
+    "high_availability_count": 2412,
+    "low_availability_count": 2412,
+    "volume_availability_count": 2412,
+    "trade_value_availability_count": 2412,
+    "zero_volume_bar_count_halt_unverified": 4,
+    "status_counts": {
+      "OK": 2408,
+      "ZERO_VOLUME_BAR_HALT_UNVERIFIED": 4,
+      "NETWORK_ERROR": 1
+    },
+    "elapsed_seconds_total": 2412.094,
+    "valid_close_symbols_per_second": 1.0,
+    "all_records_accounted_for": true,
+    "exchange_scope": "KIS daily chart; no explicit exchange selector in request; compared against Kiwoom KRX regular-session chart"
+  },
+  "kiwoom_summary": {
+    "target_symbol_count": 2413,
+    "request_count": 2414,
+    "retry_count": 0,
+    "valid_close_count": 2413,
+    "close_capture_pct": 100.0,
+    "valid_ohlc_count": 2413,
+    "open_availability_count": 2413,
+    "high_availability_count": 2413,
+    "low_availability_count": 2413,
+    "volume_availability_count": 2413,
+    "trade_value_availability_count": 2413,
+    "zero_volume_bar_count_halt_unverified": 4,
+    "status_counts": {
+      "OK": 2409,
+      "ZERO_VOLUME_BAR_HALT_UNVERIFIED": 4
+    },
+    "elapsed_seconds_total": 1209.809,
+    "valid_close_symbols_per_second": 1.9945,
+    "all_records_accounted_for": true,
+    "exchange_scope": "KRX regular session (ka11081); bare six-digit KRX symbols"
+  },
+  "kis_valid_close_count": 2412,
+  "kiwoom_valid_close_count": 2413,
+  "both_valid_close_count": 2412,
+  "close_exact_match_count": 2412,
+  "close_exact_match_pct_of_comparable": 100.0,
+  "close_exact_match_pct_of_universe": 99.9586,
+  "both_valid_volume_count": 2412,
+  "volume_exact_match_count": 99,
+  "volume_exact_match_pct_of_comparable": 4.1045,
+  "kis_95pct_close_target_met": true,
+  "kiwoom_95pct_close_target_met": true,
+  "close_comparison_reference": "Kiwoom ka11081 is explicitly regular-session; KIS daily chart has no explicit exchange selector in the request."
+}

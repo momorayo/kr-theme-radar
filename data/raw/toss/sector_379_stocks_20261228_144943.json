@@ -1,0 +1,70 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "016590",
+        "name": "신대양제지",
+        "volume": "3405",
+        "tradingAmount": "33926550",
+        "marketCapitalization": "407007982000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "002310",
+        "name": "아세아제지",
+        "volume": "15360",
+        "tradingAmount": "99897065",
+        "marketCapitalization": "252786656500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "023600",
+        "name": "삼보판지",
+        "volume": "2195",
+        "tradingAmount": "19057955",
+        "marketCapitalization": "138311712000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "002200",
+        "name": "한국수출포장",
+        "volume": "198660",
+        "tradingAmount": "545559950",
+        "marketCapitalization": "91789838340",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "017650",
+        "name": "대림제지",
+        "volume": "163821",
+        "tradingAmount": "328795160",
+        "marketCapitalization": "87498600000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "011280",
+        "name": "태림포장",
+        "volume": "11879",
+        "tradingAmount": "12842534",
+        "marketCapitalization": "77107668660",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "014160",
+        "name": "대영포장",
+        "volume": "8785",
+        "tradingAmount": "22969010",
+        "marketCapitalization": "55931585220",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "006740",
+        "name": "블루산업개발",
+        "volume": "7224",
+        "tradingAmount": "22435245",
+        "marketCapitalization": "31267785030",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

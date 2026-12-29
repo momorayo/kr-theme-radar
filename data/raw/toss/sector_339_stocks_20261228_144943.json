@@ -1,0 +1,54 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "035760",
+        "name": "CJ ENM",
+        "volume": "82303",
+        "tradingAmount": "3405602450",
+        "marketCapitalization": "940760706600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "419530",
+        "name": "SAMG엔터",
+        "volume": "18212",
+        "tradingAmount": "293733645",
+        "marketCapitalization": "165358859400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "086980",
+        "name": "쇼박스",
+        "volume": "53275",
+        "tradingAmount": "82296500",
+        "marketCapitalization": "97278404000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "476080",
+        "name": "M83",
+        "volume": "70133",
+        "tradingAmount": "410829735",
+        "marketCapitalization": "44827350000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "160550",
+        "name": "NEW",
+        "volume": "22212",
+        "tradingAmount": "29817772",
+        "marketCapitalization": "36054688952",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "206560",
+        "name": "덱스터",
+        "volume": "13915",
+        "tradingAmount": "25556887",
+        "marketCapitalization": "23340679516",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

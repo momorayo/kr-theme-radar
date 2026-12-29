@@ -1,0 +1,2297 @@
+{
+  "run_id": "20261228_160759",
+  "collected_at": "2026-12-28T16:07:59+09:00",
+  "provider": "LS Securities OpenAPI",
+  "endpoint": "POST /stock/market-data",
+  "api_id": "t8407",
+  "market": "KRX",
+  "requested_count": 434,
+  "request_count": 0,
+  "success_count": 0,
+  "request_attempt_count": 9,
+  "retry_count": 0,
+  "rate_limiter_wait_seconds": 1.5999999999999999,
+  "request_metrics": [],
+  "failure_count": 434,
+  "errors": [
+    {
+      "stk_cd": "418470",
+      "stk_nm": "KT밀리의서재",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "068290",
+      "stk_nm": "삼성출판사",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "033130",
+      "stk_nm": "디지틀조선",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "127710",
+      "stk_nm": "아시아경제",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "057030",
+      "stk_nm": "YBM넷",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "068270",
+      "stk_nm": "셀트리온",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "196170",
+      "stk_nm": "알테오젠",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "0126Z0",
+      "stk_nm": "삼성에피스홀딩스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "068760",
+      "stk_nm": "셀트리온제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "950210",
+      "stk_nm": "프레스티지바이오파마",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "086890",
+      "stk_nm": "이수앱지스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "334970",
+      "stk_nm": "프레스티지바이오로직스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "067370",
+      "stk_nm": "선바이오",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "222110",
+      "stk_nm": "팬젠",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "007460",
+      "stk_nm": "에이프로젠",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "003060",
+      "stk_nm": "에이프로젠바이오로직스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "078160",
+      "stk_nm": "메디포스트",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "054950",
+      "stk_nm": "제이브이엠",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "032620",
+      "stk_nm": "GC메디아이",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "144510",
+      "stk_nm": "지씨셀",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "223250",
+      "stk_nm": "드림씨아이에스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "099750",
+      "stk_nm": "이지케어텍",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "032850",
+      "stk_nm": "비트컴퓨터",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "439580",
+      "stk_nm": "블루엠텍",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "221800",
+      "stk_nm": "지구홀딩스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "263700",
+      "stk_nm": "원익에이치앤엑스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "384470",
+      "stk_nm": "코어라인소프트",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "215380",
+      "stk_nm": "콜마바이오텍",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "207940",
+      "stk_nm": "삼성바이오로직스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "310210",
+      "stk_nm": "보로노이",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "028300",
+      "stk_nm": "HLB",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "009420",
+      "stk_nm": "한올바이오파마",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "302440",
+      "stk_nm": "SK바이오사이언스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "298380",
+      "stk_nm": "에이비엘바이오",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "226950",
+      "stk_nm": "올릭스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "087010",
+      "stk_nm": "펩트론",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "141080",
+      "stk_nm": "리가켐바이오",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "237690",
+      "stk_nm": "에스티팜",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "347850",
+      "stk_nm": "디앤디파마텍",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "006280",
+      "stk_nm": "녹십자",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "006120",
+      "stk_nm": "SK디스커버리",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "950260",
+      "stk_nm": "인제니아테라퓨틱스(Reg.S)",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "007390",
+      "stk_nm": "네이처셀",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "0009K0",
+      "stk_nm": "에임드바이오",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "039200",
+      "stk_nm": "오스코텍",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "950160",
+      "stk_nm": "코오롱티슈진",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "476830",
+      "stk_nm": "알지노믹스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "456160",
+      "stk_nm": "지투지바이오",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "115180",
+      "stk_nm": "큐리언트",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "085660",
+      "stk_nm": "차바이오텍",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "358570",
+      "stk_nm": "지아이이노베이션",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "476060",
+      "stk_nm": "온코닉테라퓨틱스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "475960",
+      "stk_nm": "토모큐브",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "005690",
+      "stk_nm": "파미셀",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "052020",
+      "stk_nm": "에스티큐브",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "174900",
+      "stk_nm": "앱클론",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "0120G0",
+      "stk_nm": "삼양바이오팜",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "397030",
+      "stk_nm": "에이프릴바이오",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "019170",
+      "stk_nm": "신풍제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "187660",
+      "stk_nm": "페니트리움바이오",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "082270",
+      "stk_nm": "젬백스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "494120",
+      "stk_nm": "큐리오시스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "475830",
+      "stk_nm": "오름테라퓨틱",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "372320",
+      "stk_nm": "큐로셀",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "394800",
+      "stk_nm": "쓰리빌리언",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "206650",
+      "stk_nm": "유바이오로직스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "389470",
+      "stk_nm": "인벤티지랩",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "199800",
+      "stk_nm": "툴젠",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "215600",
+      "stk_nm": "신라젠",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "053030",
+      "stk_nm": "바이넥스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "200670",
+      "stk_nm": "휴메딕스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "067630",
+      "stk_nm": "HLB생명과학",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "493280",
+      "stk_nm": "아이엠바이오로직스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "493410",
+      "stk_nm": "넥스아이",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "424870",
+      "stk_nm": "이뮨온시아",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "389650",
+      "stk_nm": "넥스트바이오메디컬",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "287840",
+      "stk_nm": "인투셀",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "038290",
+      "stk_nm": "마크로젠",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "338840",
+      "stk_nm": "와이바이오로직스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "217730",
+      "stk_nm": "강스템바이오텍",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "308430",
+      "stk_nm": "셀비온",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "376270",
+      "stk_nm": "HEM파마",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "064550",
+      "stk_nm": "바이오니아",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "220100",
+      "stk_nm": "퓨쳐켐",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "314130",
+      "stk_nm": "지놈앤컴퍼니",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "065660",
+      "stk_nm": "안트로젠",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "365270",
+      "stk_nm": "큐라클",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "084990",
+      "stk_nm": "헬릭스미스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "293780",
+      "stk_nm": "압타바이오",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "261780",
+      "stk_nm": "아리바이오랩",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "086820",
+      "stk_nm": "바이오솔루션",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "235980",
+      "stk_nm": "메드팩토",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "321550",
+      "stk_nm": "티움바이오",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "002390",
+      "stk_nm": "한독",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "048870",
+      "stk_nm": "시너지이노베이션",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "388870",
+      "stk_nm": "파로스아이바이오",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "323990",
+      "stk_nm": "박셀바이오",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "095700",
+      "stk_nm": "제넥신",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "389030",
+      "stk_nm": "지니너스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "456070",
+      "stk_nm": "이엔셀",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "308080",
+      "stk_nm": "바이젠셀",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "092040",
+      "stk_nm": "아미코젠",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "066700",
+      "stk_nm": "테라젠이텍스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "185490",
+      "stk_nm": "아이진",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "166480",
+      "stk_nm": "코아스템켐온",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "048530",
+      "stk_nm": "인트론바이오",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "476040",
+      "stk_nm": "오가노이드사이언스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "251120",
+      "stk_nm": "바이오에프디엔씨",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "191420",
+      "stk_nm": "테고사이언스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "382150",
+      "stk_nm": "온코크로스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "217330",
+      "stk_nm": "싸이토젠",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "291650",
+      "stk_nm": "츌립앤사이언스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "348150",
+      "stk_nm": "고바이오랩",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "002760",
+      "stk_nm": "보락",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "950220",
+      "stk_nm": "네오이뮨텍",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "420570",
+      "stk_nm": "제이투케이바이오",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "278650",
+      "stk_nm": "HLB바이오스텝",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "187420",
+      "stk_nm": "HLB제넥스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "086040",
+      "stk_nm": "바이오톡스텍",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "299660",
+      "stk_nm": "셀리드",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "461030",
+      "stk_nm": "아이엠비디엑스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "311690",
+      "stk_nm": "CJ 바이오사이언스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "002630",
+      "stk_nm": "오리엔트바이오",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "038070",
+      "stk_nm": "서린바이오",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "348080",
+      "stk_nm": "큐라티스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "359090",
+      "stk_nm": "씨엔알리서치",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "017180",
+      "stk_nm": "명문제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "196300",
+      "stk_nm": "HLB펩",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "083790",
+      "stk_nm": "CG인바이츠",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "464280",
+      "stk_nm": "티디에스팜",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "388610",
+      "stk_nm": "지에프씨생명과학",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "200230",
+      "stk_nm": "텔콘RF제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "298060",
+      "stk_nm": "풍전약품",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "378800",
+      "stk_nm": "샤페론",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "432980",
+      "stk_nm": "엠에프씨",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "187220",
+      "stk_nm": "디티앤씨",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "226330",
+      "stk_nm": "신테카바이오",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "383930",
+      "stk_nm": "디티앤씨알오",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "373110",
+      "stk_nm": "엑셀세라퓨틱스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "199730",
+      "stk_nm": "바이오인프라",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "033780",
+      "stk_nm": "KT&G",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "326030",
+      "stk_nm": "SK바이오팜",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "128940",
+      "stk_nm": "한미약품",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "000100",
+      "stk_nm": "유한양행",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "000250",
+      "stk_nm": "삼천당제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "214450",
+      "stk_nm": "파마리서치",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "195940",
+      "stk_nm": "HK이노엔",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "069620",
+      "stk_nm": "대웅제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "086450",
+      "stk_nm": "DK센텔리안",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "003090",
+      "stk_nm": "대웅",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "185750",
+      "stk_nm": "종근당",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "285130",
+      "stk_nm": "SK케미칼",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "003850",
+      "stk_nm": "보령",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "000640",
+      "stk_nm": "동아제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "041960",
+      "stk_nm": "코미팜",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "001060",
+      "stk_nm": "JW중외제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "317450",
+      "stk_nm": "명인제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "249420",
+      "stk_nm": "일동제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "003000",
+      "stk_nm": "부광약품",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "170900",
+      "stk_nm": "동아에스티",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "009290",
+      "stk_nm": "광동제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "047920",
+      "stk_nm": "HLB제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "122900",
+      "stk_nm": "아이마켓코리아",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "033270",
+      "stk_nm": "유나이티드제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "005500",
+      "stk_nm": "삼진제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "003120",
+      "stk_nm": "일성아이에스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "200130",
+      "stk_nm": "콜마비앤에이치",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "004310",
+      "stk_nm": "현대약품",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "082800",
+      "stk_nm": "비보존 제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "016580",
+      "stk_nm": "환인제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "243070",
+      "stk_nm": "휴온스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "176750",
+      "stk_nm": "듀켐바이오",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "008490",
+      "stk_nm": "서흥",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "003220",
+      "stk_nm": "대원제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "194700",
+      "stk_nm": "노바렉스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "234080",
+      "stk_nm": "JW생명과학",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "102460",
+      "stk_nm": "이연제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "067080",
+      "stk_nm": "대화제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "234690",
+      "stk_nm": "녹십자웰빙",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "000520",
+      "stk_nm": "삼일제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "023910",
+      "stk_nm": "대한약품",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "011040",
+      "stk_nm": "경동제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "102940",
+      "stk_nm": "코오롱생명과학",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "260970",
+      "stk_nm": "에스앤디",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "293480",
+      "stk_nm": "하나제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "035080",
+      "stk_nm": "그래디언트",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "000020",
+      "stk_nm": "동화약품",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "001540",
+      "stk_nm": "안국약품",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "007570",
+      "stk_nm": "일양약품",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "049960",
+      "stk_nm": "쎌바이오텍",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "271980",
+      "stk_nm": "제일약품",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "067290",
+      "stk_nm": "JW신약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "003520",
+      "stk_nm": "영진약품",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "214390",
+      "stk_nm": "경보제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "001360",
+      "stk_nm": "삼성제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "052260",
+      "stk_nm": "현대바이오랜드",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "002620",
+      "stk_nm": "제일파마홀딩스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "307750",
+      "stk_nm": "국전",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "131030",
+      "stk_nm": "옵투스제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "006620",
+      "stk_nm": "동구바이오제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "002210",
+      "stk_nm": "동성제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "012790",
+      "stk_nm": "신일제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "115450",
+      "stk_nm": "HLB테라퓨틱스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "032300",
+      "stk_nm": "한국파마",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "222040",
+      "stk_nm": "코스맥스엔비티",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "330350",
+      "stk_nm": "위더스제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "072020",
+      "stk_nm": "중앙백신",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "009300",
+      "stk_nm": "삼아제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "074430",
+      "stk_nm": "아미노로직스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "078140",
+      "stk_nm": "대봉엘에스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "357230",
+      "stk_nm": "에이치피오",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "106190",
+      "stk_nm": "하이텍팜",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "175250",
+      "stk_nm": "아이큐어",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "000220",
+      "stk_nm": "유유제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "004720",
+      "stk_nm": "팜젠사이언스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "060590",
+      "stk_nm": "씨티씨바이오",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "054670",
+      "stk_nm": "대한뉴팜",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "002720",
+      "stk_nm": "국제약품",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "041910",
+      "stk_nm": "폴라리스AI파마",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "063160",
+      "stk_nm": "종근당바이오",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "168330",
+      "stk_nm": "내츄럴엔도텍",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "153710",
+      "stk_nm": "옵티팜",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "002800",
+      "stk_nm": "신신제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "038460",
+      "stk_nm": "바이오스마트",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "058820",
+      "stk_nm": "CMG제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "0156T0",
+      "stk_nm": "에이치엘지노믹스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "061250",
+      "stk_nm": "화일약품",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "007370",
+      "stk_nm": "진양제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "314140",
+      "stk_nm": "알피바이오",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "299170",
+      "stk_nm": "더블유에스아이",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "065170",
+      "stk_nm": "비엘팜텍",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "114450",
+      "stk_nm": "그린생명과학",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "204840",
+      "stk_nm": "지엘팜텍",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "900120",
+      "stk_nm": "씨엑스아이",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "086060",
+      "stk_nm": "진바이오텍",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "471820",
+      "stk_nm": "셀로맥스사이언스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "044960",
+      "stk_nm": "이글벳",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "200780",
+      "stk_nm": "비씨월드제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "239610",
+      "stk_nm": "에이치엘사이언스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "014570",
+      "stk_nm": "고려제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "270870",
+      "stk_nm": "뉴트리",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "260660",
+      "stk_nm": "알리코제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "053950",
+      "stk_nm": "경남제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "277410",
+      "stk_nm": "인산가",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "318010",
+      "stk_nm": "팜스빌",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "109960",
+      "stk_nm": "앱토크롬",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "179530",
+      "stk_nm": "애드바이오텍",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "118000",
+      "stk_nm": "메타케어",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "018680",
+      "stk_nm": "서울제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "036480",
+      "stk_nm": "대성미생물",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "018620",
+      "stk_nm": "우진비앤지",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "238200",
+      "stk_nm": "비피도",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "034940",
+      "stk_nm": "조아제약",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "038530",
+      "stk_nm": "케이바이오랩스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "353190",
+      "stk_nm": "휴럼",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "377220",
+      "stk_nm": "프롬바이오",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "278470",
+      "stk_nm": "에이피알",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "145020",
+      "stk_nm": "휴젤",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "214150",
+      "stk_nm": "클래시스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "214370",
+      "stk_nm": "케어젠",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "096530",
+      "stk_nm": "씨젠",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "140860",
+      "stk_nm": "파크시스템스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "290650",
+      "stk_nm": "엘앤씨바이오",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "468530",
+      "stk_nm": "프로티나",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "328130",
+      "stk_nm": "루닛",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "445680",
+      "stk_nm": "큐리옥스바이오시스템즈",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "127120",
+      "stk_nm": "제이에스링크",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "036830",
+      "stk_nm": "솔브레인홀딩스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "137310",
+      "stk_nm": "에스디바이오센서",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "458870",
+      "stk_nm": "씨어스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "491000",
+      "stk_nm": "리브스메드",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "086900",
+      "stk_nm": "메디톡스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "041830",
+      "stk_nm": "인바디",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "448900",
+      "stk_nm": "한국피아이엠",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "340570",
+      "stk_nm": "티앤엘",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "377740",
+      "stk_nm": "바이오노트",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "145720",
+      "stk_nm": "덴티움",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "376900",
+      "stk_nm": "로킷헬스케어",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "099190",
+      "stk_nm": "아이센스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "336570",
+      "stk_nm": "원텍",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "340450",
+      "stk_nm": "지씨지놈",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "455900",
+      "stk_nm": "엔젤로보틱스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "489460",
+      "stk_nm": "바이오비쥬",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "084110",
+      "stk_nm": "휴온스글로벌",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "060280",
+      "stk_nm": "큐렉소",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "043150",
+      "stk_nm": "바텍",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "206640",
+      "stk_nm": "바디텍메드",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "100120",
+      "stk_nm": "뷰웍스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "304360",
+      "stk_nm": "에스바이오메딕스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "071200",
+      "stk_nm": "인피니트헬스케어",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "099430",
+      "stk_nm": "바이오플러스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "228760",
+      "stk_nm": "지노믹트리",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "450950",
+      "stk_nm": "아스테라시스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "039860",
+      "stk_nm": "나노엔텍",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "180400",
+      "stk_nm": "DXVX",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "256840",
+      "stk_nm": "한국비엔씨",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "314930",
+      "stk_nm": "바이오다인",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "138610",
+      "stk_nm": "나이벡",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "357550",
+      "stk_nm": "석경에이티",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "042520",
+      "stk_nm": "한스바이오메드",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "0088M0",
+      "stk_nm": "메쥬",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "216080",
+      "stk_nm": "제테마",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "041920",
+      "stk_nm": "메디아나",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "240550",
+      "stk_nm": "동방메디컬",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "179290",
+      "stk_nm": "엠아이텍",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "0013Y0",
+      "stk_nm": "엠에스바이오",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "004080",
+      "stk_nm": "신흥",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "386380",
+      "stk_nm": "스카이랩스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "318060",
+      "stk_nm": "그래피",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "039840",
+      "stk_nm": "디오",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "059210",
+      "stk_nm": "메타바이오메드",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "228850",
+      "stk_nm": "레이언스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "100700",
+      "stk_nm": "세운메디칼",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "950130",
+      "stk_nm": "엑세스바이오",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "056090",
+      "stk_nm": "시지메드텍",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "338220",
+      "stk_nm": "뷰노",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "156100",
+      "stk_nm": "엘앤케이바이오",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "025620",
+      "stk_nm": "차AI헬스케어",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "246710",
+      "stk_nm": "티앤알바이오팹",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "302550",
+      "stk_nm": "리메드",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "460940",
+      "stk_nm": "피앤에스로보틱스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "950200",
+      "stk_nm": "소마젠",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "043710",
+      "stk_nm": "코스리거글로벌",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "006140",
+      "stk_nm": "피제이전자",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "066310",
+      "stk_nm": "큐에스아이",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "387690",
+      "stk_nm": "레메디",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "142280",
+      "stk_nm": "녹십자엠에스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "226400",
+      "stk_nm": "오스테오닉",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "246960",
+      "stk_nm": "SCL사이언스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "253840",
+      "stk_nm": "수젠텍",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "149980",
+      "stk_nm": "하이로닉",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "322510",
+      "stk_nm": "제이엘케이",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "036220",
+      "stk_nm": "오상헬스케어",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "065510",
+      "stk_nm": "휴비츠",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "228670",
+      "stk_nm": "레이",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "104540",
+      "stk_nm": "코렌텍",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "214680",
+      "stk_nm": "디알텍",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "238120",
+      "stk_nm": "얼라인드",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "263690",
+      "stk_nm": "디알젬",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "199550",
+      "stk_nm": "레이저옵텍",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "208370",
+      "stk_nm": "셀바스헬스케어",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "303360",
+      "stk_nm": "프로티아",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "205470",
+      "stk_nm": "휴마시스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "303810",
+      "stk_nm": "동국생명과학",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "068330",
+      "stk_nm": "일신바이오",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "315640",
+      "stk_nm": "딥노이드",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "307280",
+      "stk_nm": "원바이오젠",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "032960",
+      "stk_nm": "동일기연",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "460470",
+      "stk_nm": "아이빔테크놀로지",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "046210",
+      "stk_nm": "HLB파나진",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "331920",
+      "stk_nm": "셀레믹스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "290660",
+      "stk_nm": "다이나믹솔루션",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "122310",
+      "stk_nm": "제노레이",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "464490",
+      "stk_nm": "쿼드메디슨",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "083550",
+      "stk_nm": "케이엠",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "372910",
+      "stk_nm": "한컴라이프케어",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "261200",
+      "stk_nm": "덴티스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "450330",
+      "stk_nm": "하스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "225220",
+      "stk_nm": "제놀루션",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "0010V0",
+      "stk_nm": "제이피아이헬스케어",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "084650",
+      "stk_nm": "랩지노믹스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "005820",
+      "stk_nm": "원림",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "363250",
+      "stk_nm": "진시스템",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "387570",
+      "stk_nm": "파인메딕스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "131220",
+      "stk_nm": "대한과학",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "317690",
+      "stk_nm": "퀀타매트릭스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "335810",
+      "stk_nm": "프리시젼바이오",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "109820",
+      "stk_nm": "진매트릭스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "304840",
+      "stk_nm": "타임X AI",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "058110",
+      "stk_nm": "멕아이씨에스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "219750",
+      "stk_nm": "한국비티비",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "115480",
+      "stk_nm": "씨유메디칼",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "177830",
+      "stk_nm": "파버나인",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "101400",
+      "stk_nm": "엔시트론",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "419540",
+      "stk_nm": "비스토스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "376930",
+      "stk_nm": "노을",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "398120",
+      "stk_nm": "에스지헬스케어",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "405000",
+      "stk_nm": "플라즈맵",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "354200",
+      "stk_nm": "엔젠바이오",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "462510",
+      "stk_nm": "라메디텍",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "006110",
+      "stk_nm": "삼아알미늄",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "417200",
+      "stk_nm": "LS머트리얼즈",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "354320",
+      "stk_nm": "알멕",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "001780",
+      "stk_nm": "알루코",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "018470",
+      "stk_nm": "조일알미늄",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "017510",
+      "stk_nm": "세명전기",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "128660",
+      "stk_nm": "피제이메탈",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "186230",
+      "stk_nm": "그린플러스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "009620",
+      "stk_nm": "삼보산업",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "054410",
+      "stk_nm": "케이피티유",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "009830",
+      "stk_nm": "한화솔루션",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "010060",
+      "stk_nm": "OCI홀딩스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "336260",
+      "stk_nm": "두산퓨얼셀",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "112610",
+      "stk_nm": "씨에스윈드",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "178320",
+      "stk_nm": "서진시스템",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "078600",
+      "stk_nm": "대주전자재료",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "475150",
+      "stk_nm": "SK이터닉스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "322000",
+      "stk_nm": "HD현대에너지솔루션",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "281740",
+      "stk_nm": "레이크머티리얼즈",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "119850",
+      "stk_nm": "지엔씨에너지",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "161000",
+      "stk_nm": "애경케미칼",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "044490",
+      "stk_nm": "태웅",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "271940",
+      "stk_nm": "일진하이솔루스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "004710",
+      "stk_nm": "한솔테크닉스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "107640",
+      "stk_nm": "한중엔시에스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "018000",
+      "stk_nm": "유니슨",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "389260",
+      "stk_nm": "대명에너지",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "086390",
+      "stk_nm": "유니테스트",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "011930",
+      "stk_nm": "신성이엔지",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "151860",
+      "stk_nm": "KG에코솔루션",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "388050",
+      "stk_nm": "지투파워",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "382800",
+      "stk_nm": "지앤비에스 에코",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "382900",
+      "stk_nm": "범한퓨얼셀",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "017860",
+      "stk_nm": "DS단석",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "210980",
+      "stk_nm": "SK디앤디",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "297090",
+      "stk_nm": "씨에스베어링",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "282720",
+      "stk_nm": "금양그린파워",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "042600",
+      "stk_nm": "새로닉스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "104040",
+      "stk_nm": "디에스엠",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "095190",
+      "stk_nm": "신화프리텍",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "126880",
+      "stk_nm": "제이엔케이글로벌",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "085310",
+      "stk_nm": "엔케이",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "100130",
+      "stk_nm": "동국S&C",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "137950",
+      "stk_nm": "제이씨케미칼",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "007610",
+      "stk_nm": "선도전기",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "136150",
+      "stk_nm": "원일티엔아이",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "258610",
+      "stk_nm": "케일럼",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "057540",
+      "stk_nm": "옴니시스템",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "038870",
+      "stk_nm": "에코심플렉스",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "099220",
+      "stk_nm": "SDN",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "043200",
+      "stk_nm": "파루",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "288620",
+      "stk_nm": "에스프리즘",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "095910",
+      "stk_nm": "에스에너지",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    },
+    {
+      "stk_cd": "060900",
+      "stk_nm": "에이전트AI",
+      "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+    }
+  ],
+  "quote_freshness": {
+    "timestamp_valid_count": 0,
+    "timestamp_missing_count": 0,
+    "timestamp_invalid_count": 0,
+    "timestamp_future_count": 0,
+    "timestamp_age_min_seconds": null,
+    "timestamp_age_median_seconds": null,
+    "timestamp_age_max_seconds": null,
+    "freshness_policy": "기준시각 나이 진단만 수행하며, 오래된 마지막 체결 시각만으로 시세를 제외하지 않습니다."
+  },
+  "diagnostics": {
+    "requested_symbol_count": 434,
+    "raw_response_row_count": 0,
+    "matched_symbol_count": 0,
+    "valid_price_and_timestamp_count": 0,
+    "valid_price_count": 0,
+    "missing_price_count": 0,
+    "missing_timestamp_count": 0,
+    "missing_both_count": 0,
+    "not_matched_count": 0,
+    "request_error_count": 434,
+    "unmatched_response_row_count": 0,
+    "unmatched_response_code_samples": [],
+    "missing_symbol_samples": [],
+    "batch_diagnostics": [
+      {
+        "batch_index": 1,
+        "requested_count": 50,
+        "raw_response_row_count": 0,
+        "matched_symbol_count": 0,
+        "missing_requested_count": 50,
+        "unmatched_response_row_count": 0,
+        "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+      },
+      {
+        "batch_index": 2,
+        "requested_count": 50,
+        "raw_response_row_count": 0,
+        "matched_symbol_count": 0,
+        "missing_requested_count": 50,
+        "unmatched_response_row_count": 0,
+        "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+      },
+      {
+        "batch_index": 3,
+        "requested_count": 50,
+        "raw_response_row_count": 0,
+        "matched_symbol_count": 0,
+        "missing_requested_count": 50,
+        "unmatched_response_row_count": 0,
+        "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+      },
+      {
+        "batch_index": 4,
+        "requested_count": 50,
+        "raw_response_row_count": 0,
+        "matched_symbol_count": 0,
+        "missing_requested_count": 50,
+        "unmatched_response_row_count": 0,
+        "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+      },
+      {
+        "batch_index": 5,
+        "requested_count": 50,
+        "raw_response_row_count": 0,
+        "matched_symbol_count": 0,
+        "missing_requested_count": 50,
+        "unmatched_response_row_count": 0,
+        "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+      },
+      {
+        "batch_index": 6,
+        "requested_count": 50,
+        "raw_response_row_count": 0,
+        "matched_symbol_count": 0,
+        "missing_requested_count": 50,
+        "unmatched_response_row_count": 0,
+        "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+      },
+      {
+        "batch_index": 7,
+        "requested_count": 50,
+        "raw_response_row_count": 0,
+        "matched_symbol_count": 0,
+        "missing_requested_count": 50,
+        "unmatched_response_row_count": 0,
+        "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+      },
+      {
+        "batch_index": 8,
+        "requested_count": 50,
+        "raw_response_row_count": 0,
+        "matched_symbol_count": 0,
+        "missing_requested_count": 50,
+        "unmatched_response_row_count": 0,
+        "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+      },
+      {
+        "batch_index": 9,
+        "requested_count": 34,
+        "raw_response_row_count": 0,
+        "matched_symbol_count": 0,
+        "missing_requested_count": 34,
+        "unmatched_response_row_count": 0,
+        "error": "Invalid URL '/stock/market-data': No scheme supplied. Perhaps you meant https:///stock/market-data?"
+      }
+    ],
+    "count_invariant": true
+  }
+}

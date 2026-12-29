@@ -1,0 +1,30 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "079160",
+        "name": "CJ CGV",
+        "volume": "272548",
+        "tradingAmount": "1350653275",
+        "marketCapitalization": "808872017080",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "160550",
+        "name": "NEW",
+        "volume": "22212",
+        "tradingAmount": "29817772",
+        "marketCapitalization": "36054688952",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "036420",
+        "name": "콘텐트리중앙",
+        "volume": "8139",
+        "tradingAmount": "11100036",
+        "marketCapitalization": "26716821196",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

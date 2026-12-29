@@ -1,0 +1,157 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-11T13:16:17+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "480",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "480",
+    "thema_nm": "네트워크/광통신",
+    "stk_num": "9",
+    "flu_sig": "5",
+    "flu_rt": "-2.34",
+    "rising_stk_num": "3",
+    "fall_stk_num": "6",
+    "dt_prft_rt": "+0.67",
+    "main_stk": "다산네트웍스, 쏠리드"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 9,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 9,
+  "rows": [
+    {
+      "stk_cd": "050890",
+      "stk_nm": "쏠리드",
+      "cur_prc": "+9990",
+      "flu_sig": "2",
+      "pred_pre": "+310",
+      "flu_rt": "+3.20",
+      "acc_trde_qty": "1824176",
+      "sel_bid": "+9990",
+      "sel_req": "2126",
+      "buy_bid": "+9980",
+      "buy_req": "305",
+      "dt_prft_rt_n": "+6.16"
+    },
+    {
+      "stk_cd": "039560",
+      "stk_nm": "다산네트웍스",
+      "cur_prc": "+2880",
+      "flu_sig": "2",
+      "pred_pre": "+85",
+      "flu_rt": "+3.04",
+      "acc_trde_qty": "247335",
+      "sel_bid": "+2885",
+      "sel_req": "5",
+      "buy_bid": "+2880",
+      "buy_req": "8",
+      "dt_prft_rt_n": "+4.35"
+    },
+    {
+      "stk_cd": "032500",
+      "stk_nm": "케이엠더블유",
+      "cur_prc": "+22750",
+      "flu_sig": "2",
+      "pred_pre": "+200",
+      "flu_rt": "+0.89",
+      "acc_trde_qty": "218732",
+      "sel_bid": "+22750",
+      "sel_req": "295",
+      "buy_bid": "+22700",
+      "buy_req": "8",
+      "dt_prft_rt_n": "+3.64"
+    },
+    {
+      "stk_cd": "014820",
+      "stk_nm": "동원시스템즈",
+      "cur_prc": "-21500",
+      "flu_sig": "5",
+      "pred_pre": "-100",
+      "flu_rt": "-0.46",
+      "acc_trde_qty": "7020",
+      "sel_bid": "-21550",
+      "sel_req": "331",
+      "buy_bid": "-21450",
+      "buy_req": "65",
+      "dt_prft_rt_n": "-1.15"
+    },
+    {
+      "stk_cd": "078070",
+      "stk_nm": "유비쿼스홀딩스",
+      "cur_prc": "-8650",
+      "flu_sig": "5",
+      "pred_pre": "-80",
+      "flu_rt": "-0.92",
+      "acc_trde_qty": "6870",
+      "sel_bid": "-8690",
+      "sel_req": "9",
+      "buy_bid": "-8650",
+      "buy_req": "28",
+      "dt_prft_rt_n": "-2.26"
+    },
+    {
+      "stk_cd": "051980",
+      "stk_nm": "중앙첨단소재",
+      "cur_prc": "-3290",
+      "flu_sig": "5",
+      "pred_pre": "-100",
+      "flu_rt": "-2.95",
+      "acc_trde_qty": "81532",
+      "sel_bid": "-3290",
+      "sel_req": "265",
+      "buy_bid": "-3285",
+      "buy_req": "378",
+      "dt_prft_rt_n": "-7.84"
+    },
+    {
+      "stk_cd": "069540",
+      "stk_nm": "빛과전자",
+      "cur_prc": "-3565",
+      "flu_sig": "5",
+      "pred_pre": "-125",
+      "flu_rt": "-3.39",
+      "acc_trde_qty": "2290554",
+      "sel_bid": "-3565",
+      "sel_req": "4256",
+      "buy_bid": "-3555",
+      "buy_req": "1855",
+      "dt_prft_rt_n": "-1.93"
+    },
+    {
+      "stk_cd": "010170",
+      "stk_nm": "대한광통신",
+      "cur_prc": "-15310",
+      "flu_sig": "5",
+      "pred_pre": "-1570",
+      "flu_rt": "-9.30",
+      "acc_trde_qty": "6599018",
+      "sel_bid": "-15310",
+      "sel_req": "59",
+      "buy_bid": "-15300",
+      "buy_req": "8537",
+      "dt_prft_rt_n": "-0.39"
+    },
+    {
+      "stk_cd": "091440",
+      "stk_nm": "한울소재과학",
+      "cur_prc": "-1016",
+      "flu_sig": "5",
+      "pred_pre": "-124",
+      "flu_rt": "-10.88",
+      "acc_trde_qty": "333852",
+      "sel_bid": "-1016",
+      "sel_req": "42",
+      "buy_bid": "-1015",
+      "buy_req": "42",
+      "dt_prft_rt_n": "-13.90"
+    }
+  ]
+}

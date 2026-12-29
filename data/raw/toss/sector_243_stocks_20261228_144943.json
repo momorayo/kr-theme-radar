@@ -1,0 +1,46 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "418470",
+        "name": "KT밀리의서재",
+        "volume": "18536",
+        "tradingAmount": "165174270",
+        "marketCapitalization": "76321179990",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "068290",
+        "name": "삼성출판사",
+        "volume": "3655",
+        "tradingAmount": "24414115",
+        "marketCapitalization": "68000000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "033130",
+        "name": "디지틀조선",
+        "volume": "33700",
+        "tradingAmount": "53512151",
+        "marketCapitalization": "59755579870",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "127710",
+        "name": "아시아경제",
+        "volume": "1042",
+        "tradingAmount": "1288298",
+        "marketCapitalization": "46016582101",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "057030",
+        "name": "YBM넷",
+        "volume": "13764",
+        "tradingAmount": "23622667",
+        "marketCapitalization": "28025213446",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "018670",
+        "name": "SK가스",
+        "volume": "5269",
+        "tradingAmount": "1105012750",
+        "marketCapitalization": "1923368130000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "017940",
+        "name": "E1",
+        "volume": "2988",
+        "tradingAmount": "229194000",
+        "marketCapitalization": "528220000000",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

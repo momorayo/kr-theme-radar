@@ -1,0 +1,38 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "032830",
+        "name": "삼성생명",
+        "volume": "140145",
+        "tradingAmount": "38258040750",
+        "marketCapitalization": "55700000000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "055550",
+        "name": "신한지주",
+        "volume": "359806",
+        "tradingAmount": "31175820900",
+        "marketCapitalization": "39764117005700",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "088350",
+        "name": "한화생명",
+        "volume": "1992827",
+        "tradingAmount": "8085728218",
+        "marketCapitalization": "3560973000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "085620",
+        "name": "미래에셋생명",
+        "volume": "82934",
+        "tradingAmount": "1596507195",
+        "marketCapitalization": "2615733000000",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

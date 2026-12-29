@@ -1,0 +1,129 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-11T13:15:58+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "610",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "610",
+    "thema_nm": "도시가스",
+    "stk_num": "7",
+    "flu_sig": "5",
+    "flu_rt": "-0.13",
+    "rising_stk_num": "1",
+    "fall_stk_num": "5",
+    "dt_prft_rt": "+5.94",
+    "main_stk": "지에스이, 삼천리"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 7,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 7,
+  "rows": [
+    {
+      "stk_cd": "053050",
+      "stk_nm": "지에스이",
+      "cur_prc": "+1697",
+      "flu_sig": "2",
+      "pred_pre": "+68",
+      "flu_rt": "+4.17",
+      "acc_trde_qty": "406643",
+      "sel_bid": "+1698",
+      "sel_req": "991",
+      "buy_bid": "+1696",
+      "buy_req": "55",
+      "dt_prft_rt_n": "+4.11"
+    },
+    {
+      "stk_cd": "004690",
+      "stk_nm": "삼천리",
+      "cur_prc": "152100",
+      "flu_sig": "3",
+      "pred_pre": "0",
+      "flu_rt": "0.00",
+      "acc_trde_qty": "10613",
+      "sel_bid": "152100",
+      "sel_req": "2",
+      "buy_bid": "-152000",
+      "buy_req": "2",
+      "dt_prft_rt_n": "-5.88"
+    },
+    {
+      "stk_cd": "015360",
+      "stk_nm": "INVENI",
+      "cur_prc": "-13160",
+      "flu_sig": "5",
+      "pred_pre": "-40",
+      "flu_rt": "-0.30",
+      "acc_trde_qty": "4980",
+      "sel_bid": "-13160",
+      "sel_req": "638",
+      "buy_bid": "-13130",
+      "buy_req": "1",
+      "dt_prft_rt_n": "-0.98"
+    },
+    {
+      "stk_cd": "017390",
+      "stk_nm": "서울가스",
+      "cur_prc": "-59700",
+      "flu_sig": "5",
+      "pred_pre": "-300",
+      "flu_rt": "-0.50",
+      "acc_trde_qty": "4195",
+      "sel_bid": "-59700",
+      "sel_req": "132",
+      "buy_bid": "-59600",
+      "buy_req": "1",
+      "dt_prft_rt_n": "-1.16"
+    },
+    {
+      "stk_cd": "117580",
+      "stk_nm": "대성에너지",
+      "cur_prc": "-6660",
+      "flu_sig": "5",
+      "pred_pre": "-40",
+      "flu_rt": "-0.60",
+      "acc_trde_qty": "72971",
+      "sel_bid": "-6660",
+      "sel_req": "295",
+      "buy_bid": "-6650",
+      "buy_req": "323",
+      "dt_prft_rt_n": "-0.89"
+    },
+    {
+      "stk_cd": "034590",
+      "stk_nm": "인천도시가스",
+      "cur_prc": "-26700",
+      "flu_sig": "5",
+      "pred_pre": "-200",
+      "flu_rt": "-0.74",
+      "acc_trde_qty": "933",
+      "sel_bid": "-26750",
+      "sel_req": "10",
+      "buy_bid": "-26650",
+      "buy_req": "7",
+      "dt_prft_rt_n": "0.00"
+    },
+    {
+      "stk_cd": "012320",
+      "stk_nm": "경동인베스트",
+      "cur_prc": "-42600",
+      "flu_sig": "5",
+      "pred_pre": "-1300",
+      "flu_rt": "-2.96",
+      "acc_trde_qty": "4103",
+      "sel_bid": "-42700",
+      "sel_req": "1",
+      "buy_bid": "-42600",
+      "buy_req": "7",
+      "dt_prft_rt_n": "-2.41"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "034220",
+        "name": "LG디스플레이",
+        "volume": "799441",
+        "tradingAmount": "5546738220",
+        "marketCapitalization": "3520000000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "457600",
+        "name": "벡트로보틱스",
+        "volume": "264446",
+        "tradingAmount": "785708442",
+        "marketCapitalization": "42561787500",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

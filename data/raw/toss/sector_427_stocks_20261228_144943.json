@@ -1,0 +1,22 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "054050",
+        "name": "NH농우바이오",
+        "volume": "30756",
+        "tradingAmount": "208109625",
+        "marketCapitalization": "109007814800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "154030",
+        "name": "아시아종묘",
+        "volume": "28910",
+        "tradingAmount": "50347540",
+        "marketCapitalization": "20758473107",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

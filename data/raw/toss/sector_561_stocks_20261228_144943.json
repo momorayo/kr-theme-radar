@@ -1,0 +1,70 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "086280",
+        "name": "현대글로비스",
+        "volume": "144504",
+        "tradingAmount": "32411228750",
+        "marketCapitalization": "17587500000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "381970",
+        "name": "KG모빌리티플랫폼",
+        "volume": "81049",
+        "tradingAmount": "384467660",
+        "marketCapitalization": "237269321280",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "003070",
+        "name": "코오롱글로벌",
+        "volume": "4768",
+        "tradingAmount": "39704960",
+        "marketCapitalization": "223664187260",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "000680",
+        "name": "LS네트웍스",
+        "volume": "59453",
+        "tradingAmount": "145973865",
+        "marketCapitalization": "193855419360",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "067990",
+        "name": "도이치모터스",
+        "volume": "134494",
+        "tradingAmount": "530306771",
+        "marketCapitalization": "111760768190",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "002870",
+        "name": "신풍",
+        "volume": "555423",
+        "tradingAmount": "723336413",
+        "marketCapitalization": "45935731800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "065060",
+        "name": "지엔코",
+        "volume": "13487",
+        "tradingAmount": "33578905",
+        "marketCapitalization": "19873665315",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "026910",
+        "name": "광진실업",
+        "volume": "161702",
+        "tradingAmount": "133739345",
+        "marketCapitalization": "7579924880",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

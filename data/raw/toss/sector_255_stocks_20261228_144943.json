@@ -1,0 +1,126 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "047050",
+        "name": "포스코인터내셔널",
+        "volume": "319937",
+        "tradingAmount": "17161642750",
+        "marketCapitalization": "9376684600400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "036460",
+        "name": "한국가스공사",
+        "volume": "193192",
+        "tradingAmount": "7201054450",
+        "marketCapitalization": "3480200100000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "018670",
+        "name": "SK가스",
+        "volume": "5263",
+        "tradingAmount": "1103766250",
+        "marketCapitalization": "1923368130000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "071320",
+        "name": "지역난방공사",
+        "volume": "21907",
+        "tradingAmount": "1522283000",
+        "marketCapitalization": "798933336000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "004690",
+        "name": "삼천리",
+        "volume": "7476",
+        "tradingAmount": "1132885400",
+        "marketCapitalization": "553083492500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "017940",
+        "name": "E1",
+        "volume": "2970",
+        "tradingAmount": "227821800",
+        "marketCapitalization": "528220000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "015360",
+        "name": "INVENI",
+        "volume": "11308",
+        "tradingAmount": "154681860",
+        "marketCapitalization": "361200000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "017390",
+        "name": "서울가스",
+        "volume": "8212",
+        "tradingAmount": "492723100",
+        "marketCapitalization": "298485000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "117580",
+        "name": "대성에너지",
+        "volume": "49139",
+        "tradingAmount": "338912485",
+        "marketCapitalization": "188925000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "003480",
+        "name": "한진중공업홀딩스",
+        "volume": "9635",
+        "tradingAmount": "46108765",
+        "marketCapitalization": "141890746660",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "267290",
+        "name": "경동도시가스",
+        "volume": "9644",
+        "tradingAmount": "217269050",
+        "marketCapitalization": "133530945900",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "034590",
+        "name": "인천도시가스",
+        "volume": "829",
+        "tradingAmount": "22149650",
+        "marketCapitalization": "116149718700",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "136150",
+        "name": "원일티엔아이",
+        "volume": "4315",
+        "tradingAmount": "30205710",
+        "marketCapitalization": "58751020300",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "016250",
+        "name": "SGC E&C",
+        "volume": "738",
+        "tradingAmount": "7385560",
+        "marketCapitalization": "51276517480",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "053050",
+        "name": "지에스이",
+        "volume": "17529",
+        "tradingAmount": "28609201",
+        "marketCapitalization": "49059708692",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

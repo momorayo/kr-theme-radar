@@ -1,0 +1,54 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "035720",
+        "name": "카카오",
+        "volume": "926814",
+        "tradingAmount": "28808667275",
+        "marketCapitalization": "13666565733500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "020120",
+        "name": "키다리스튜디오",
+        "volume": "152392",
+        "tradingAmount": "634305815",
+        "marketCapitalization": "155699317200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "263720",
+        "name": "디앤씨미디어",
+        "volume": "6709",
+        "tradingAmount": "42612440",
+        "marketCapitalization": "78861412840",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "207760",
+        "name": "미스터블루",
+        "volume": "8097",
+        "tradingAmount": "13721490",
+        "marketCapitalization": "28014501816",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "432430",
+        "name": "와이랩",
+        "volume": "3006",
+        "tradingAmount": "4419983",
+        "marketCapitalization": "24597396800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "417180",
+        "name": "핑거스토리",
+        "volume": "4871",
+        "tradingAmount": "15290325",
+        "marketCapitalization": "24254369205",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

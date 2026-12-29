@@ -1,0 +1,950 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "005380",
+        "name": "현대차",
+        "volume": "771127",
+        "tradingAmount": "240228009500",
+        "marketCapitalization": "76100895212100",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "032830",
+        "name": "삼성생명",
+        "volume": "139735",
+        "tradingAmount": "38145676250",
+        "marketCapitalization": "55700000000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "105560",
+        "name": "KB금융",
+        "volume": "330108",
+        "tradingAmount": "47661961550",
+        "marketCapitalization": "50897689829000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "055550",
+        "name": "신한지주",
+        "volume": "358926",
+        "tradingAmount": "31100163300",
+        "marketCapitalization": "39764117005700",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "086790",
+        "name": "하나금융지주",
+        "volume": "292918",
+        "tradingAmount": "33318264750",
+        "marketCapitalization": "30648690835600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "000810",
+        "name": "삼성화재",
+        "volume": "31285",
+        "tradingAmount": "18816748000",
+        "marketCapitalization": "27916574127000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "035420",
+        "name": "NAVER",
+        "volume": "352523",
+        "tradingAmount": "55037487000",
+        "marketCapitalization": "25199595485200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "138040",
+        "name": "메리츠금융지주",
+        "volume": "84049",
+        "tradingAmount": "11282185100",
+        "marketCapitalization": "22324126218200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "316140",
+        "name": "우리금융지주",
+        "volume": "639204",
+        "tradingAmount": "19319700050",
+        "marketCapitalization": "22175548558800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "006800",
+        "name": "미래에셋증권",
+        "volume": "812744",
+        "tradingAmount": "20904092175",
+        "marketCapitalization": "15610096315330",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "024110",
+        "name": "기업은행",
+        "volume": "440182",
+        "tradingAmount": "8232504030",
+        "marketCapitalization": "15039451851620",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "030200",
+        "name": "KT",
+        "volume": "172792",
+        "tradingAmount": "8182758475",
+        "marketCapitalization": "11996232206000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "005830",
+        "name": "DB손해보험",
+        "volume": "73921",
+        "tradingAmount": "13073036250",
+        "marketCapitalization": "11462561075000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "323410",
+        "name": "카카오뱅크",
+        "volume": "220927",
+        "tradingAmount": "4840783875",
+        "marketCapitalization": "10395339526600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "005940",
+        "name": "NH투자증권",
+        "volume": "160044",
+        "tradingAmount": "4026091325",
+        "marketCapitalization": "9821425037900",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "071050",
+        "name": "한국금융지주",
+        "volume": "129547",
+        "tradingAmount": "19044080250",
+        "marketCapitalization": "9087122963800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "016360",
+        "name": "삼성증권",
+        "volume": "237064",
+        "tradingAmount": "19090139600",
+        "marketCapitalization": "7304740000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "039490",
+        "name": "키움증권",
+        "volume": "160971",
+        "tradingAmount": "40143827750",
+        "marketCapitalization": "6727563054000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "029780",
+        "name": "삼성카드",
+        "volume": "36951",
+        "tradingAmount": "1633092300",
+        "marketCapitalization": "5155720649500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "175330",
+        "name": "JB금융지주",
+        "volume": "147248",
+        "tradingAmount": "3521214500",
+        "marketCapitalization": "4523154232000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "377300",
+        "name": "카카오페이",
+        "volume": "292904",
+        "tradingAmount": "9598701675",
+        "marketCapitalization": "4452580193600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "138930",
+        "name": "BNK금융지주",
+        "volume": "447241",
+        "tradingAmount": "6140823325",
+        "marketCapitalization": "4277346128940",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001450",
+        "name": "현대해상",
+        "volume": "232866",
+        "tradingAmount": "10690764400",
+        "marketCapitalization": "3866008137500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "088350",
+        "name": "한화생명",
+        "volume": "1989825",
+        "tradingAmount": "8073478533",
+        "marketCapitalization": "3560973000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "031210",
+        "name": "서울보증보험",
+        "volume": "36370",
+        "tradingAmount": "1377580350",
+        "marketCapitalization": "2639256404400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "004800",
+        "name": "효성",
+        "volume": "19196",
+        "tradingAmount": "2987555600",
+        "marketCapitalization": "2621547736200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "085620",
+        "name": "미래에셋생명",
+        "volume": "76068",
+        "tradingAmount": "1461093965",
+        "marketCapitalization": "2615733000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "139130",
+        "name": "iM금융지주",
+        "volume": "147795",
+        "tradingAmount": "2394458845",
+        "marketCapitalization": "2561534847300",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "181710",
+        "name": "NHN",
+        "volume": "117084",
+        "tradingAmount": "9006123800",
+        "marketCapitalization": "2489330305000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001720",
+        "name": "신영증권",
+        "volume": "3319",
+        "tradingAmount": "441415800",
+        "marketCapitalization": "2252280000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "003690",
+        "name": "코리안리",
+        "volume": "102333",
+        "tradingAmount": "1279248545",
+        "marketCapitalization": "2203711256570",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "279570",
+        "name": "케이뱅크",
+        "volume": "376340",
+        "tradingAmount": "1764723363",
+        "marketCapitalization": "1914881112720",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "003540",
+        "name": "대신증권",
+        "volume": "23677",
+        "tradingAmount": "549723775",
+        "marketCapitalization": "1716501643350",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "100790",
+        "name": "미래에셋벤처투자",
+        "volume": "3445667",
+        "tradingAmount": "84631394300",
+        "marketCapitalization": "1240365496300",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "030190",
+        "name": "NICE평가정보",
+        "volume": "40847",
+        "tradingAmount": "737713785",
+        "marketCapitalization": "1052333462460",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "003530",
+        "name": "한화투자증권",
+        "volume": "365650",
+        "tradingAmount": "1365866263",
+        "marketCapitalization": "1031345545000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "030610",
+        "name": "교보증권",
+        "volume": "36685",
+        "tradingAmount": "290563510",
+        "marketCapitalization": "915122576830",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "000370",
+        "name": "한화손해보험",
+        "volume": "745824",
+        "tradingAmount": "5972139620",
+        "marketCapitalization": "901224423800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "032190",
+        "name": "다우데이타",
+        "volume": "295415",
+        "tradingAmount": "7073430400",
+        "marketCapitalization": "894305000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "003470",
+        "name": "유안타증권",
+        "volume": "181422",
+        "tradingAmount": "769444173",
+        "marketCapitalization": "884005313980",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "000400",
+        "name": "롯데손해보험",
+        "volume": "339218",
+        "tradingAmount": "896295072",
+        "marketCapitalization": "825494611200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "052400",
+        "name": "코나아이",
+        "volume": "271655",
+        "tradingAmount": "8423202325",
+        "marketCapitalization": "651404085800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001270",
+        "name": "부국증권",
+        "volume": "1777",
+        "tradingAmount": "90186600",
+        "marketCapitalization": "635032026400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "027360",
+        "name": "아주IB투자",
+        "volume": "11548368",
+        "tradingAmount": "58736163767",
+        "marketCapitalization": "616630116540",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "060250",
+        "name": "NHN KCP",
+        "volume": "426923",
+        "tradingAmount": "6366902210",
+        "marketCapitalization": "596786679460",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "211050",
+        "name": "인카금융서비스",
+        "volume": "41422",
+        "tradingAmount": "445397450",
+        "marketCapitalization": "522370328260",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001500",
+        "name": "현대차증권",
+        "volume": "65802",
+        "tradingAmount": "499157285",
+        "marketCapitalization": "474877777920",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "034950",
+        "name": "한국기업평가",
+        "volume": "506",
+        "tradingAmount": "50465900",
+        "marketCapitalization": "453143297200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001510",
+        "name": "SK증권",
+        "volume": "1379116",
+        "tradingAmount": "2430099061",
+        "marketCapitalization": "427038730175",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "016610",
+        "name": "DB증권",
+        "volume": "50476",
+        "tradingAmount": "454687190",
+        "marketCapitalization": "382866428780",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "025770",
+        "name": "한국정보통신",
+        "volume": "424515",
+        "tradingAmount": "4210535350",
+        "marketCapitalization": "369574954770",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001200",
+        "name": "유진투자증권",
+        "volume": "200754",
+        "tradingAmount": "755599426",
+        "marketCapitalization": "368092388400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "036800",
+        "name": "나이스정보통신",
+        "volume": "70369",
+        "tradingAmount": "537553175",
+        "marketCapitalization": "356720000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "244920",
+        "name": "에이플러스에셋",
+        "volume": "10382",
+        "tradingAmount": "149870880",
+        "marketCapitalization": "333463471750",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "041190",
+        "name": "우리기술투자",
+        "volume": "515494",
+        "tradingAmount": "2145897607",
+        "marketCapitalization": "332367000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "006220",
+        "name": "제주은행",
+        "volume": "24672",
+        "tradingAmount": "214725060",
+        "marketCapitalization": "331493344890",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "294570",
+        "name": "쿠콘",
+        "volume": "295528",
+        "tradingAmount": "9975194225",
+        "marketCapitalization": "319403317800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "078020",
+        "name": "LS증권",
+        "volume": "46701",
+        "tradingAmount": "264500700",
+        "marketCapitalization": "316797594900",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001750",
+        "name": "한양증권",
+        "volume": "4904",
+        "tradingAmount": "96127205",
+        "marketCapitalization": "307713924940",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "026890",
+        "name": "스틱인베스트먼트",
+        "volume": "44217",
+        "tradingAmount": "341556150",
+        "marketCapitalization": "304738778820",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "064260",
+        "name": "다날",
+        "volume": "289269",
+        "tradingAmount": "1155112998",
+        "marketCapitalization": "300690691575",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "234340",
+        "name": "헥토파이낸셜",
+        "volume": "122606",
+        "tradingAmount": "2574424125",
+        "marketCapitalization": "297574972800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "035600",
+        "name": "KG이니시스",
+        "volume": "160786",
+        "tradingAmount": "1659641785",
+        "marketCapitalization": "284637303220",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "377450",
+        "name": "리파인",
+        "volume": "3963",
+        "tradingAmount": "61091350",
+        "marketCapitalization": "270174700000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "030210",
+        "name": "다올투자증권",
+        "volume": "142607",
+        "tradingAmount": "584899879",
+        "marketCapitalization": "250649201190",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "023760",
+        "name": "한국캐피탈",
+        "volume": "124721",
+        "tradingAmount": "188401022",
+        "marketCapitalization": "237022791576",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "003460",
+        "name": "유화증권",
+        "volume": "21187",
+        "tradingAmount": "64241145",
+        "marketCapitalization": "222511315650",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "462860",
+        "name": "더즌",
+        "volume": "758552",
+        "tradingAmount": "2301492754",
+        "marketCapitalization": "220947111980",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "000540",
+        "name": "흥국화재",
+        "volume": "22001",
+        "tradingAmount": "70244271",
+        "marketCapitalization": "209005784325",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "094480",
+        "name": "갤럭시아머니트리",
+        "volume": "152309",
+        "tradingAmount": "806580980",
+        "marketCapitalization": "207133544640",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "054920",
+        "name": "한컴위드",
+        "volume": "10588551",
+        "tradingAmount": "80994087830",
+        "marketCapitalization": "202034299960",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "241520",
+        "name": "DSC인베스트먼트",
+        "volume": "1067821",
+        "tradingAmount": "8322308740",
+        "marketCapitalization": "197904000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "064820",
+        "name": "케이프",
+        "volume": "30157",
+        "tradingAmount": "187816860",
+        "marketCapitalization": "193802150200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "092130",
+        "name": "이크레더블",
+        "volume": "8270",
+        "tradingAmount": "114562165",
+        "marketCapitalization": "169092144000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "289080",
+        "name": "SV인베스트먼트",
+        "volume": "1833661",
+        "tradingAmount": "5240501662",
+        "marketCapitalization": "168387052400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "046440",
+        "name": "KG파이낸셜",
+        "volume": "307031",
+        "tradingAmount": "1411373922",
+        "marketCapitalization": "164576752440",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "064850",
+        "name": "에프앤가이드",
+        "volume": "21457",
+        "tradingAmount": "291456665",
+        "marketCapitalization": "158822125710",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "007330",
+        "name": "푸른저축은행",
+        "volume": "9350",
+        "tradingAmount": "94785160",
+        "marketCapitalization": "153090420000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "049720",
+        "name": "고려신용정보",
+        "volume": "13506",
+        "tradingAmount": "122431585",
+        "marketCapitalization": "130130000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "163730",
+        "name": "핑거",
+        "volume": "65044",
+        "tradingAmount": "640564050",
+        "marketCapitalization": "126857726070",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "130580",
+        "name": "나이스디앤비",
+        "volume": "15482",
+        "tradingAmount": "122312345",
+        "marketCapitalization": "122122000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "053350",
+        "name": "이니텍",
+        "volume": "89444",
+        "tradingAmount": "446014535",
+        "marketCapitalization": "106692059925",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "293580",
+        "name": "나우IB",
+        "volume": "32588",
+        "tradingAmount": "147866590",
+        "marketCapitalization": "105490904715",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "063570",
+        "name": "NICE인프라",
+        "volume": "35489",
+        "tradingAmount": "109013571",
+        "marketCapitalization": "104150570400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "038540",
+        "name": "상상인",
+        "volume": "13636",
+        "tradingAmount": "25500819",
+        "marketCapitalization": "104127885066",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "330730",
+        "name": "스톤브릿지벤처스",
+        "volume": "121811",
+        "tradingAmount": "619941000",
+        "marketCapitalization": "92920979800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "309960",
+        "name": "LB인베스트먼트",
+        "volume": "15612",
+        "tradingAmount": "61472155",
+        "marketCapitalization": "91708094050",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001290",
+        "name": "상상인증권",
+        "volume": "33940",
+        "tradingAmount": "135446265",
+        "marketCapitalization": "87319718720",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "021080",
+        "name": "에이티넘인베스트",
+        "volume": "146975",
+        "tradingAmount": "263705490",
+        "marketCapitalization": "87120000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "307930",
+        "name": "컴퍼니케이",
+        "volume": "34361",
+        "tradingAmount": "186311370",
+        "marketCapitalization": "85230600000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "036120",
+        "name": "서울평가정보",
+        "volume": "41331",
+        "tradingAmount": "75523914",
+        "marketCapitalization": "65721150000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "012700",
+        "name": "리드코프",
+        "volume": "20988",
+        "tradingAmount": "52527572",
+        "marketCapitalization": "65247078520",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "332370",
+        "name": "아이디피",
+        "volume": "2433",
+        "tradingAmount": "11712965",
+        "marketCapitalization": "64709414250",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "038460",
+        "name": "바이오스마트",
+        "volume": "32575",
+        "tradingAmount": "77471110",
+        "marketCapitalization": "60785273510",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "089850",
+        "name": "유비벨록스",
+        "volume": "58287",
+        "tradingAmount": "221621253",
+        "marketCapitalization": "55680152220",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "105760",
+        "name": "포스뱅크",
+        "volume": "13001",
+        "tradingAmount": "61356970",
+        "marketCapitalization": "48916257600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "094940",
+        "name": "푸른로보틱스",
+        "volume": "20438",
+        "tradingAmount": "118004200",
+        "marketCapitalization": "47994355640",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "440290",
+        "name": "HB인베스트먼트",
+        "volume": "48740",
+        "tradingAmount": "82164781",
+        "marketCapitalization": "46540879560",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "408470",
+        "name": "한패스",
+        "volume": "136030",
+        "tradingAmount": "591547250",
+        "marketCapitalization": "46358220000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "040350",
+        "name": "크레오에스지",
+        "volume": "64234",
+        "tradingAmount": "141776910",
+        "marketCapitalization": "42988664340",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "019550",
+        "name": "SBI인베스트먼트",
+        "volume": "155848",
+        "tradingAmount": "80463257",
+        "marketCapitalization": "42698376220",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "199480",
+        "name": "뱅크웨어글로벌",
+        "volume": "60740",
+        "tradingAmount": "237748875",
+        "marketCapitalization": "39664727320",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "246690",
+        "name": "TS인베스트먼트",
+        "volume": "24211",
+        "tradingAmount": "40488505",
+        "marketCapitalization": "38228469732",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "027830",
+        "name": "대성창투",
+        "volume": "4952",
+        "tradingAmount": "17574065",
+        "marketCapitalization": "37692000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "190650",
+        "name": "코리아에셋투자증권",
+        "volume": "933",
+        "tradingAmount": "5540290",
+        "marketCapitalization": "37625320000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "277070",
+        "name": "린드먼아시아",
+        "volume": "386",
+        "tradingAmount": "1093115",
+        "marketCapitalization": "37136127000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "224110",
+        "name": "에이텍모빌리티",
+        "volume": "1192",
+        "tradingAmount": "8545855",
+        "marketCapitalization": "36527975340",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "057540",
+        "name": "옴니시스템",
+        "volume": "2855",
+        "tradingAmount": "8116625",
+        "marketCapitalization": "34092308110",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "052600",
+        "name": "한네트",
+        "volume": "16830",
+        "tradingAmount": "49321400",
+        "marketCapitalization": "33881641000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "452300",
+        "name": "캡스톤파트너스",
+        "volume": "29426",
+        "tradingAmount": "61846560",
+        "marketCapitalization": "29472570400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "016600",
+        "name": "큐캐피탈",
+        "volume": "17456",
+        "tradingAmount": "31788877",
+        "marketCapitalization": "25591614633",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "019570",
+        "name": "GMI벤처",
+        "volume": "18903",
+        "tradingAmount": "42285455",
+        "marketCapitalization": "24671062705",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "462980",
+        "name": "아이지넷",
+        "volume": "29390",
+        "tradingAmount": "37740898",
+        "marketCapitalization": "23686533663",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "089150",
+        "name": "케이씨티",
+        "volume": "42006",
+        "tradingAmount": "52729366",
+        "marketCapitalization": "22174950000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "067730",
+        "name": "로지시스",
+        "volume": "7676",
+        "tradingAmount": "18037765",
+        "marketCapitalization": "22153281380",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "021880",
+        "name": "메이슨캐피탈",
+        "volume": "9994",
+        "tradingAmount": "10025805",
+        "marketCapitalization": "21642808800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "239340",
+        "name": "이스트에이드",
+        "volume": "15503",
+        "tradingAmount": "42739400",
+        "marketCapitalization": "14676918720",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "070300",
+        "name": "퀀텀레일",
+        "volume": "10152824",
+        "tradingAmount": "3483430377",
+        "marketCapitalization": "11190289635",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

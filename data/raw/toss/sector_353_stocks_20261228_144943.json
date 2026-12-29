@@ -1,0 +1,70 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "180640",
+        "name": "한진칼",
+        "volume": "102139",
+        "tradingAmount": "16830756000",
+        "marketCapitalization": "11441967884800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "032350",
+        "name": "롯데관광개발",
+        "volume": "200075",
+        "tradingAmount": "1564060150",
+        "marketCapitalization": "634614645680",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "039130",
+        "name": "하나투어",
+        "volume": "27477",
+        "tradingAmount": "787178675",
+        "marketCapitalization": "426023449950",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "080160",
+        "name": "모두투어",
+        "volume": "22637",
+        "tradingAmount": "211683195",
+        "marketCapitalization": "176904000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "038390",
+        "name": "레드캡투어",
+        "volume": "13712",
+        "tradingAmount": "136534890",
+        "marketCapitalization": "165536137800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "104620",
+        "name": "노랑풍선",
+        "volume": "138798",
+        "tradingAmount": "502382233",
+        "marketCapitalization": "61526620320",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "094850",
+        "name": "참좋은여행",
+        "volume": "9023",
+        "tradingAmount": "33506470",
+        "marketCapitalization": "52360000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "039310",
+        "name": "세중",
+        "volume": "8529",
+        "tradingAmount": "9585191",
+        "marketCapitalization": "20096928703",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

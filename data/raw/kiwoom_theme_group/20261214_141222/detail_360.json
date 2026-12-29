@@ -1,0 +1,101 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-14T14:12:54+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "360",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "360",
+    "thema_nm": "바이오_바이오시밀러/베터",
+    "stk_num": "5",
+    "flu_sig": "2",
+    "flu_rt": "+3.23",
+    "rising_stk_num": "5",
+    "fall_stk_num": "0",
+    "dt_prft_rt": "+0.42",
+    "main_stk": "메디톡스, 한미약품"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 5,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 5,
+  "rows": [
+    {
+      "stk_cd": "086900",
+      "stk_nm": "메디톡스",
+      "cur_prc": "+80600",
+      "flu_sig": "2",
+      "pred_pre": "+4900",
+      "flu_rt": "+6.47",
+      "acc_trde_qty": "26211",
+      "sel_bid": "+80800",
+      "sel_req": "1",
+      "buy_bid": "+80600",
+      "buy_req": "61",
+      "dt_prft_rt_n": "+3.87"
+    },
+    {
+      "stk_cd": "128940",
+      "stk_nm": "한미약품",
+      "cur_prc": "+470500",
+      "flu_sig": "2",
+      "pred_pre": "+17000",
+      "flu_rt": "+3.75",
+      "acc_trde_qty": "44727",
+      "sel_bid": "+471000",
+      "sel_req": "124",
+      "buy_bid": "+470500",
+      "buy_req": "5",
+      "dt_prft_rt_n": "-0.95"
+    },
+    {
+      "stk_cd": "068270",
+      "stk_nm": "셀트리온",
+      "cur_prc": "+224500",
+      "flu_sig": "2",
+      "pred_pre": "+7000",
+      "flu_rt": "+3.22",
+      "acc_trde_qty": "319975",
+      "sel_bid": "+224500",
+      "sel_req": "2846",
+      "buy_bid": "+224000",
+      "buy_req": "2312",
+      "dt_prft_rt_n": "+1.13"
+    },
+    {
+      "stk_cd": "086890",
+      "stk_nm": "이수앱지스",
+      "cur_prc": "+3355",
+      "flu_sig": "2",
+      "pred_pre": "+65",
+      "flu_rt": "+1.98",
+      "acc_trde_qty": "30973",
+      "sel_bid": "+3355",
+      "sel_req": "1779",
+      "buy_bid": "+3330",
+      "buy_req": "2",
+      "dt_prft_rt_n": "-0.74"
+    },
+    {
+      "stk_cd": "003060",
+      "stk_nm": "에이프로젠바이오로직스",
+      "cur_prc": "+1020",
+      "flu_sig": "2",
+      "pred_pre": "+5",
+      "flu_rt": "+0.49",
+      "acc_trde_qty": "80476",
+      "sel_bid": "+1020",
+      "sel_req": "16285",
+      "buy_bid": "+1019",
+      "buy_req": "168",
+      "dt_prft_rt_n": "-2.30"
+    }
+  ]
+}

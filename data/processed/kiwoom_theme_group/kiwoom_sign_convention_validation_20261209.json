@@ -1,0 +1,38 @@
+{
+  "source": "User-provided Kiwoom ka90002 CSV snapshot, run_id 20261209_121812",
+  "interpretation": "Signed price-like fields carry direction signs; price magnitude and direction must be represented separately.",
+  "verified_on_snapshot": {
+    "rows_after_exact_pair_dedup": 896,
+    "direction_code_counts": {
+      "2": 432,
+      "5": 403,
+      "3": 61
+    },
+    "direction_flu_rt_sign_mismatch": 0,
+    "direction_pred_pre_sign_mismatch": 0,
+    "cur_prc_sign_vs_direction_mismatch": 0,
+    "negative_cur_prc_raw": 403,
+    "negative_pred_pre_raw": 403,
+    "negative_flu_rt_raw": 403,
+    "negative_dt_prft_rt_n_raw": 205
+  },
+  "rules": {
+    "cur_prc": "Price magnitude candidate = abs(cur_prc_raw); direction separately from flu_sig.",
+    "pred_pre": "Keep signed as daily price difference.",
+    "flu_rt": "Keep signed as daily percentage change.",
+    "flu_sig": {
+      "1": "LIMIT_UP",
+      "2": "UP",
+      "3": "FLAT",
+      "4": "LIMIT_DOWN",
+      "5": "DOWN"
+    },
+    "sel_bid_buy_bid": "Keep raw values and absolute candidates only. Sign semantics not confirmed.",
+    "dt_prft_rt_n": "Keep signed as period-return percentage; do not overwrite with daily direction."
+  },
+  "limitations": [
+    "Uploaded CSV snapshot, not raw API response; local raw ka90002 JSON was not inspected here.",
+    "Official guide confirms signed numeric convention and direction code mapping in comparable Kiwoom response; exact ka90002 official detail page was not retrievable.",
+    "sel_bid/buy_bid sign convention and dt_prft_rt_n exact period definition remain unconfirmed."
+  ]
+}

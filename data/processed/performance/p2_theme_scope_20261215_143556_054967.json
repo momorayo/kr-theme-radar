@@ -1,0 +1,40 @@
+{
+  "scope": "T10",
+  "ranking_request": {
+    "path": "/api/v1/sectors/rankings",
+    "rate_group": "SECTOR_DATA_UNSPECIFIED",
+    "attempts": 1,
+    "retries": [],
+    "last_attempt": {
+      "attempt": 1,
+      "limiter_reported_wait_seconds": 0.0,
+      "limiter_call_seconds": 0.148194000008516,
+      "token_call_seconds": 0.002622600004542619,
+      "http_seconds": 0.362145099992631,
+      "response_json_for_status_seconds": 0.0002237000153400004,
+      "rate_limit_observe_seconds": 0.1240356000198517,
+      "request_event_write_seconds": 0.14466900000115857,
+      "status_code": 200
+    },
+    "final_response_json_seconds": 0.0001939999929163605,
+    "total_seconds": 0.7821009999897797
+  },
+  "ranking_request_seconds": 0.7821009999897797,
+  "member_fetch_wall_seconds": 0.0,
+  "member_http_elapsed_seconds": 0,
+  "member_rate_limiter_wait_seconds": 0,
+  "member_normalize_seconds": 0.0,
+  "cache_read_seconds": 0.002424899983452633,
+  "cache_write_seconds": 0.0,
+  "member_api_calls": 0,
+  "member_cache_hits": 10,
+  "member_cache_misses": 0,
+  "member_requests": [],
+  "token_metrics": [
+    {
+      "source": "shared_token_store",
+      "total_seconds": 0.002583599998615682
+    }
+  ],
+  "total_seconds": 0.7864484000019729
+}

@@ -1,0 +1,38 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "213500",
+        "name": "한솔제지",
+        "volume": "36675",
+        "tradingAmount": "245372480",
+        "marketCapitalization": "159463859200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "027970",
+        "name": "한국제지",
+        "volume": "62051",
+        "tradingAmount": "110793061",
+        "marketCapitalization": "66780932864",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "004540",
+        "name": "깨끗한나라",
+        "volume": "169840",
+        "tradingAmount": "272900117",
+        "marketCapitalization": "61818060107",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "009460",
+        "name": "한창제지",
+        "volume": "2848",
+        "tradingAmount": "6278235",
+        "marketCapitalization": "27640896640",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

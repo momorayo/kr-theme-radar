@@ -1,0 +1,59 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T16:24:52+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "611",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "611",
+    "thema_nm": "부탄가스",
+    "stk_num": "2",
+    "flu_sig": "5",
+    "flu_rt": "-0.51",
+    "rising_stk_num": "0",
+    "fall_stk_num": "1",
+    "dt_prft_rt": "+3.82",
+    "main_stk": "대륙제관, 태양"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 2,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 2,
+  "rows": [
+    {
+      "stk_cd": "004780",
+      "stk_nm": "대륙제관",
+      "cur_prc": "3970",
+      "flu_sig": "3",
+      "pred_pre": "0",
+      "flu_rt": "0.00",
+      "acc_trde_qty": "4490",
+      "sel_bid": "+3990",
+      "sel_req": "114",
+      "buy_bid": "-3900",
+      "buy_req": "200",
+      "dt_prft_rt_n": "+1.02"
+    },
+    {
+      "stk_cd": "053620",
+      "stk_nm": "태양",
+      "cur_prc": "-6780",
+      "flu_sig": "5",
+      "pred_pre": "-70",
+      "flu_rt": "-1.02",
+      "acc_trde_qty": "5013",
+      "sel_bid": "6850",
+      "sel_req": "37",
+      "buy_bid": "-6770",
+      "buy_req": "1",
+      "dt_prft_rt_n": "+1.19"
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "028260",
+        "name": "삼성물산",
+        "volume": "204286",
+        "tradingAmount": "64365423500",
+        "marketCapitalization": "52436265651500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "329180",
+        "name": "HD현대중공업",
+        "volume": "94852",
+        "tradingAmount": "25960276750",
+        "marketCapitalization": "29126739937500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "042660",
+        "name": "한화오션",
+        "volume": "559123",
+        "tradingAmount": "28470490325",
+        "marketCapitalization": "15994779166800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "028050",
+        "name": "삼성E&A",
+        "volume": "818775",
+        "tradingAmount": "56849565650",
+        "marketCapitalization": "13896400000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "000720",
+        "name": "현대건설",
+        "volume": "290847",
+        "tradingAmount": "25743020650",
+        "marketCapitalization": "10168223653300",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "064350",
+        "name": "현대로템",
+        "volume": "174535",
+        "tradingAmount": "12572893100",
+        "marketCapitalization": "7967387389000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "006360",
+        "name": "GS건설",
+        "volume": "669007",
+        "tradingAmount": "20844176300",
+        "marketCapitalization": "2781398425000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "375500",
+        "name": "DL이앤씨",
+        "volume": "64136",
+        "tradingAmount": "3224185725",
+        "marketCapitalization": "2113061156650",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "051600",
+        "name": "한전KPS",
+        "volume": "94922",
+        "tradingAmount": "3588947325",
+        "marketCapitalization": "1694250000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "097230",
+        "name": "HJ중공업",
+        "volume": "179709",
+        "tradingAmount": "2222870795",
+        "marketCapitalization": "1127788846560",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "100090",
+        "name": "SK오션플랜트",
+        "volume": "118454",
+        "tradingAmount": "1157593330",
+        "marketCapitalization": "613535226780",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "005090",
+        "name": "SGC에너지",
+        "volume": "30600",
+        "tradingAmount": "957783450",
+        "marketCapitalization": "453173522850",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "045100",
+        "name": "한양이엔지",
+        "volume": "35277",
+        "tradingAmount": "886506450",
+        "marketCapitalization": "449750000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "009410",
+        "name": "태영건설",
+        "volume": "138054",
+        "tradingAmount": "164186813",
+        "marketCapitalization": "430461426760",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "035890",
+        "name": "서희건설",
+        "volume": "94167",
+        "tradingAmount": "176355892",
+        "marketCapitalization": "390889213288",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "002990",
+        "name": "금호건설",
+        "volume": "449276",
+        "tradingAmount": "4526970195",
+        "marketCapitalization": "376630166960",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "317400",
+        "name": "자이에스앤디",
+        "volume": "127265",
+        "tradingAmount": "888018520",
+        "marketCapitalization": "276907192800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "389260",
+        "name": "대명에너지",
+        "volume": "118767",
+        "tradingAmount": "1671271395",
+        "marketCapitalization": "243124530250",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "005950",
+        "name": "이수화학",
+        "volume": "83991",
+        "tradingAmount": "740926300",
+        "marketCapitalization": "231914570580",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "036190",
+        "name": "금화피에스시",
+        "volume": "7513",
+        "tradingAmount": "256219875",
+        "marketCapitalization": "210600000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "418550",
+        "name": "제이오",
+        "volume": "16831",
+        "tradingAmount": "65631175",
+        "marketCapitalization": "126469808350",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "282720",
+        "name": "금양그린파워",
+        "volume": "81443",
+        "tradingAmount": "719658810",
+        "marketCapitalization": "105924430000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "012320",
+        "name": "경동인베스트",
+        "volume": "1634",
+        "tradingAmount": "69276150",
+        "marketCapitalization": "100986482100",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "037350",
+        "name": "성도이엔지",
+        "volume": "109645",
+        "tradingAmount": "655726950",
+        "marketCapitalization": "90955800000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "016250",
+        "name": "SGC E&C",
+        "volume": "738",
+        "tradingAmount": "7385560",
+        "marketCapitalization": "51276517480",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "023960",
+        "name": "에쓰씨엔지니어링",
+        "volume": "8730",
+        "tradingAmount": "8480639",
+        "marketCapitalization": "37275253540",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "037370",
+        "name": "EG",
+        "volume": "49459",
+        "tradingAmount": "195423995",
+        "marketCapitalization": "32559269300",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "013810",
+        "name": "스페코",
+        "volume": "75521",
+        "tradingAmount": "70130805",
+        "marketCapitalization": "13614931630",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

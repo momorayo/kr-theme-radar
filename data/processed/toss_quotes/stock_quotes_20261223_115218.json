@@ -1,0 +1,1030 @@
+{
+  "run_id": "20261223_115218",
+  "collected_at": "2026-12-23T11:52:18+09:00",
+  "provider": "Kiwoom REST",
+  "endpoint": "POST /api/dostk/stkinfo",
+  "api_id": "ka10001",
+  "market": "KRX",
+  "requested_count": 195,
+  "request_count": 0,
+  "success_count": 0,
+  "request_attempt_count": 0,
+  "retry_count": 0,
+  "rate_limiter_wait_seconds": 0.0,
+  "request_metrics": [],
+  "failure_count": 195,
+  "errors": [
+    {
+      "stk_cd": "010130",
+      "stk_nm": "고려아연",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "000670",
+      "stk_nm": "영풍",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "007770",
+      "stk_nm": "한일화학",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "079170",
+      "stk_nm": "한창산업",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "034020",
+      "stk_nm": "두산에너빌리티",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "015760",
+      "stk_nm": "한국전력",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "052690",
+      "stk_nm": "한전기술",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "051600",
+      "stk_nm": "한전KPS",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "032820",
+      "stk_nm": "우리기술",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "126720",
+      "stk_nm": "수산인더스트리",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "036190",
+      "stk_nm": "금화피에스시",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "105840",
+      "stk_nm": "우진",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "046120",
+      "stk_nm": "오르비텍",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "250060",
+      "stk_nm": "모비스",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "457550",
+      "stk_nm": "우진엔텍",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "096350",
+      "stk_nm": "대창솔루션",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "047050",
+      "stk_nm": "포스코인터내셔널",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "078930",
+      "stk_nm": "GS",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "083650",
+      "stk_nm": "비에이치아이",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "071320",
+      "stk_nm": "지역난방공사",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "004690",
+      "stk_nm": "삼천리",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "100840",
+      "stk_nm": "SNT에너지",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "130660",
+      "stk_nm": "한전산업",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "094820",
+      "stk_nm": "일진파워",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "036460",
+      "stk_nm": "한국가스공사",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "015360",
+      "stk_nm": "INVENI",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "017390",
+      "stk_nm": "서울가스",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "117580",
+      "stk_nm": "대성에너지",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "003480",
+      "stk_nm": "한진중공업홀딩스",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "267290",
+      "stk_nm": "경동도시가스",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "034590",
+      "stk_nm": "인천도시가스",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "053050",
+      "stk_nm": "지에스이",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "004800",
+      "stk_nm": "효성",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "489790",
+      "stk_nm": "한화비전",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "011210",
+      "stk_nm": "현대위아",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "323280",
+      "stk_nm": "태성",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "160190",
+      "stk_nm": "하이젠알앤엠",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "093370",
+      "stk_nm": "후성",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "023160",
+      "stk_nm": "태광",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "137400",
+      "stk_nm": "피엔티",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "029460",
+      "stk_nm": "케이씨",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "014620",
+      "stk_nm": "성광벤드",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "019210",
+      "stk_nm": "와이지-원",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "044490",
+      "stk_nm": "태웅",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "082270",
+      "stk_nm": "젬백스",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "018290",
+      "stk_nm": "브이티",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "013030",
+      "stk_nm": "하이록코리아",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "009160",
+      "stk_nm": "SIMPAC",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "101930",
+      "stk_nm": "인화정공",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "475400",
+      "stk_nm": "씨메스로보틱스",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "160980",
+      "stk_nm": "싸이맥스",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "452280",
+      "stk_nm": "한선엔지니어링",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "092460",
+      "stk_nm": "한라IMS",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "129920",
+      "stk_nm": "대성하이텍",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "199430",
+      "stk_nm": "케이엔알시스템",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "099440",
+      "stk_nm": "스맥",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "036560",
+      "stk_nm": "KZ정밀",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "098070",
+      "stk_nm": "한텍",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "086670",
+      "stk_nm": "비엠티",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "114190",
+      "stk_nm": "강원에너지",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "168360",
+      "stk_nm": "펨트론",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "025560",
+      "stk_nm": "미래산업",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "0015M0",
+      "stk_nm": "디티에스",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "085910",
+      "stk_nm": "네오티스",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "101970",
+      "stk_nm": "우양에이치씨",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "101170",
+      "stk_nm": "우림피티에스",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "138360",
+      "stk_nm": "앤로보틱스",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "452190",
+      "stk_nm": "한빛레이저",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "012200",
+      "stk_nm": "계양전기",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "015590",
+      "stk_nm": "DKME",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "073010",
+      "stk_nm": "케이에스피",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "105740",
+      "stk_nm": "디케이락",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "095190",
+      "stk_nm": "신화프리텍",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "010660",
+      "stk_nm": "화천기계",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "101330",
+      "stk_nm": "모베이스",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "153890",
+      "stk_nm": "져스텍",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "066310",
+      "stk_nm": "큐에스아이",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "126880",
+      "stk_nm": "제이엔케이글로벌",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "011700",
+      "stk_nm": "한신기계",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "104460",
+      "stk_nm": "디와이피엔에프",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "163560",
+      "stk_nm": "동일고무벨트",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "000850",
+      "stk_nm": "화천기공",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "054540",
+      "stk_nm": "삼영엠텍",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "085310",
+      "stk_nm": "엔케이",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "024880",
+      "stk_nm": "케이피에프",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "060310",
+      "stk_nm": "3S",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "419080",
+      "stk_nm": "엔젯",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "306620",
+      "stk_nm": "지아이에스",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "039610",
+      "stk_nm": "화성밸브",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "417970",
+      "stk_nm": "모델솔루션",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "347000",
+      "stk_nm": "센코",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "048770",
+      "stk_nm": "TPC로보틱스",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "059270",
+      "stk_nm": "해성에어로보틱스",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "382840",
+      "stk_nm": "원준",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "092440",
+      "stk_nm": "기신정기",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "163280",
+      "stk_nm": "에어레인",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "101140",
+      "stk_nm": "인바이오젠",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "119500",
+      "stk_nm": "포메탈",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "019990",
+      "stk_nm": "에너토크",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "071670",
+      "stk_nm": "에이테크솔루션",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "040610",
+      "stk_nm": "SG&G",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "024910",
+      "stk_nm": "경창산업",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "360350",
+      "stk_nm": "코셈",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "258610",
+      "stk_nm": "케일럼",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "049800",
+      "stk_nm": "우진플라임",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "100660",
+      "stk_nm": "서암기계공업",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "089140",
+      "stk_nm": "넥스턴앤롤코리아",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "320000",
+      "stk_nm": "한울반도체",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "051490",
+      "stk_nm": "나라엠앤디",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "033540",
+      "stk_nm": "파라텍",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "016920",
+      "stk_nm": "카스",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "047400",
+      "stk_nm": "유니온머티리얼",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "044780",
+      "stk_nm": "에이치케이",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "138070",
+      "stk_nm": "신진에스엠",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "008470",
+      "stk_nm": "부스타",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "351330",
+      "stk_nm": "이삭엔지니어링",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "109960",
+      "stk_nm": "앱토크롬",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "043340",
+      "stk_nm": "에쎈테크",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "101680",
+      "stk_nm": "한국정밀기계",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "254120",
+      "stk_nm": "자비스",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "195990",
+      "stk_nm": "루트K",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "103230",
+      "stk_nm": "에스앤더블류",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "056730",
+      "stk_nm": "CNT85",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "018670",
+      "stk_nm": "SK가스",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "017940",
+      "stk_nm": "E1",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "136150",
+      "stk_nm": "원일티엔아이",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "016250",
+      "stk_nm": "SGC E&C",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "004170",
+      "stk_nm": "신세계",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "023530",
+      "stk_nm": "롯데쇼핑",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "069960",
+      "stk_nm": "현대백화점",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "452260",
+      "stk_nm": "한화갤러리아",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "037710",
+      "stk_nm": "광주신세계",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "000050",
+      "stk_nm": "경방",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "019010",
+      "stk_nm": "베뉴지",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "006370",
+      "stk_nm": "대구백화점",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "278470",
+      "stk_nm": "에이피알",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "383220",
+      "stk_nm": "F&F",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "081660",
+      "stk_nm": "미스토홀딩스",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "120110",
+      "stk_nm": "코오롱인더",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "093050",
+      "stk_nm": "LF",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "020000",
+      "stk_nm": "한섬",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "031430",
+      "stk_nm": "신세계인터내셔날",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "001460",
+      "stk_nm": "BYC",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "036620",
+      "stk_nm": "감성코퍼레이션",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "472850",
+      "stk_nm": "폰드그룹",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "000680",
+      "stk_nm": "LS네트웍스",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "419530",
+      "stk_nm": "SAMG엔터",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "013990",
+      "stk_nm": "아가방컴퍼니",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "481070",
+      "stk_nm": "에이유브랜즈",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "005800",
+      "stk_nm": "신영와코루",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "009270",
+      "stk_nm": "신원",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "047770",
+      "stk_nm": "코데즈컴바인",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "016090",
+      "stk_nm": "대현",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "366030",
+      "stk_nm": "나인앤컴퍼니",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "039980",
+      "stk_nm": "폴라리스AI",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "298540",
+      "stk_nm": "더네이쳐홀딩스",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "110790",
+      "stk_nm": "크리스에프앤씨",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "084680",
+      "stk_nm": "이월드",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "337930",
+      "stk_nm": "젝시믹스",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "084870",
+      "stk_nm": "TBH글로벌",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "033340",
+      "stk_nm": "좋은사람들",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "014990",
+      "stk_nm": "인디에프",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "900110",
+      "stk_nm": "딥커머스",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "088790",
+      "stk_nm": "진도",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "004060",
+      "stk_nm": "SG세계물산",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "159580",
+      "stk_nm": "제로투세븐",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "204020",
+      "stk_nm": "그리티",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "016670",
+      "stk_nm": "디모아",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "090370",
+      "stk_nm": "메타랩스",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "026040",
+      "stk_nm": "제이에스티나",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "462310",
+      "stk_nm": "뉴키즈온",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "267790",
+      "stk_nm": "배럴",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "098660",
+      "stk_nm": "에스티오",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "093240",
+      "stk_nm": "형지엘리트",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "065060",
+      "stk_nm": "지엔코",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "014100",
+      "stk_nm": "메디앙스",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "215480",
+      "stk_nm": "토박스코리아",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "225590",
+      "stk_nm": "패션플랫폼",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "306040",
+      "stk_nm": "에스제이그룹",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "038530",
+      "stk_nm": "케이바이오랩스",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "900100",
+      "stk_nm": "파이온엑스",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "111770",
+      "stk_nm": "영원무역",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "061090",
+      "stk_nm": "세나테크놀로지",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "024950",
+      "stk_nm": "삼천리자전거",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "123750",
+      "stk_nm": "알톤",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "006040",
+      "stk_nm": "동원산업",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "003960",
+      "stk_nm": "사조대림",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "007160",
+      "stk_nm": "사조산업",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "014710",
+      "stk_nm": "사조씨푸드",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "004970",
+      "stk_nm": "신라교역",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "006090",
+      "stk_nm": "사조오양",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "011150",
+      "stk_nm": "CJ씨푸드",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "0013V0",
+      "stk_nm": "삼진식품",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "030720",
+      "stk_nm": "동원수산",
+      "error": "authentication_failed"
+    },
+    {
+      "stk_cd": "003680",
+      "stk_nm": "한성기업",
+      "error": "authentication_failed"
+    }
+  ],
+  "quote_freshness": {
+    "timestamp_valid_count": 0,
+    "timestamp_missing_count": 0,
+    "timestamp_invalid_count": 0,
+    "timestamp_future_count": 0,
+    "timestamp_age_min_seconds": null,
+    "timestamp_age_median_seconds": null,
+    "timestamp_age_max_seconds": null,
+    "freshness_policy": "기준시각 나이 진단만 수행하며, 오래된 마지막 체결 시각만으로 시세를 제외하지 않습니다."
+  },
+  "diagnostics": {
+    "requested_symbol_count": 195,
+    "raw_response_row_count": 0,
+    "matched_symbol_count": 0,
+    "valid_price_and_timestamp_count": 0,
+    "valid_price_count": 0,
+    "missing_price_count": 0,
+    "missing_timestamp_count": 0,
+    "missing_both_count": 0,
+    "not_matched_count": 0,
+    "request_error_count": 195,
+    "unmatched_response_row_count": 0,
+    "unmatched_response_code_samples": [],
+    "missing_symbol_samples": [],
+    "batch_diagnostics": [
+      {
+        "batch_index": 1,
+        "requested_count": 195,
+        "raw_response_row_count": 0,
+        "matched_symbol_count": 0,
+        "missing_requested_count": 195,
+        "unmatched_response_row_count": 0,
+        "error": "authentication_failed"
+      }
+    ],
+    "count_invariant": true
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "010060",
+        "name": "OCI홀딩스",
+        "volume": "273240",
+        "tradingAmount": "53879586800",
+        "marketCapitalization": "3417958033600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "178320",
+        "name": "서진시스템",
+        "volume": "675649",
+        "tradingAmount": "18136995700",
+        "marketCapitalization": "1710975679650",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "475150",
+        "name": "SK이터닉스",
+        "volume": "299001",
+        "tradingAmount": "9944726275",
+        "marketCapitalization": "1107177630000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "417200",
+        "name": "LS머트리얼즈",
+        "volume": "282747",
+        "tradingAmount": "2995930325",
+        "marketCapitalization": "707646813140",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "107640",
+        "name": "한중엔시에스",
+        "volume": "69650",
+        "tradingAmount": "2208288750",
+        "marketCapitalization": "293191316750",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "057540",
+        "name": "옴니시스템",
+        "volume": "2855",
+        "tradingAmount": "8116625",
+        "marketCapitalization": "34092308110",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "026960",
+        "name": "동서",
+        "volume": "67716",
+        "tradingAmount": "1684653550",
+        "marketCapitalization": "2492500000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "005440",
+        "name": "현대지에프홀딩스",
+        "volume": "159705",
+        "tradingAmount": "2080599400",
+        "marketCapitalization": "2291355140760",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "039200",
+        "name": "오스코텍",
+        "volume": "108218",
+        "tradingAmount": "3165484725",
+        "marketCapitalization": "1113312921600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "453340",
+        "name": "현대그린푸드",
+        "volume": "22030",
+        "tradingAmount": "441710115",
+        "marketCapitalization": "636090520650",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "005610",
+        "name": "삼립",
+        "volume": "1098",
+        "tradingAmount": "43595000",
+        "marketCapitalization": "341277305950",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "017810",
+        "name": "풀무원",
+        "volume": "5681",
+        "tradingAmount": "45378045",
+        "marketCapitalization": "304964336000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "051500",
+        "name": "CJ프레시웨이",
+        "volume": "5441",
+        "tradingAmount": "116508925",
+        "marketCapitalization": "255239099000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "004970",
+        "name": "신라교역",
+        "volume": "5559",
+        "tradingAmount": "47378640",
+        "marketCapitalization": "136480000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "189980",
+        "name": "흥국에프엔비",
+        "volume": "68155",
+        "tradingAmount": "84876830",
+        "marketCapitalization": "48928011113",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "250000",
+        "name": "보라티알",
+        "volume": "6092",
+        "tradingAmount": "37128650",
+        "marketCapitalization": "41179471300",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "475460",
+        "name": "미트박스",
+        "volume": "4306",
+        "tradingAmount": "7331734",
+        "marketCapitalization": "28492365150",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "007720",
+        "name": "소노스퀘어",
+        "volume": "13875",
+        "tradingAmount": "15833897",
+        "marketCapitalization": "23503952824",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "353190",
+        "name": "휴럼",
+        "volume": "538959",
+        "tradingAmount": "669942808",
+        "marketCapitalization": "8426981880",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

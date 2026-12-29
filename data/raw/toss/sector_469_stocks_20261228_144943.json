@@ -1,0 +1,22 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "123890",
+        "name": "한국자산신탁",
+        "volume": "70333",
+        "tradingAmount": "151485813",
+        "marketCapitalization": "262492071270",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "034830",
+        "name": "한국토지신탁",
+        "volume": "467094",
+        "tradingAmount": "466157569",
+        "marketCapitalization": "252236740770",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

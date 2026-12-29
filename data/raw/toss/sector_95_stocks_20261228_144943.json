@@ -1,0 +1,38 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "009150",
+        "name": "삼성전기",
+        "volume": "373825",
+        "tradingAmount": "343562702500",
+        "marketCapitalization": "70512217124000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "005070",
+        "name": "코스모신소재",
+        "volume": "71132",
+        "tradingAmount": "2331924025",
+        "marketCapitalization": "1102723757200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001820",
+        "name": "삼화콘덴서",
+        "volume": "112032",
+        "tradingAmount": "10113853200",
+        "marketCapitalization": "961537500000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "126730",
+        "name": "코칩",
+        "volume": "21121",
+        "tradingAmount": "334631240",
+        "marketCapitalization": "139094198360",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

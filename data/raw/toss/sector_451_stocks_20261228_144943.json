@@ -1,0 +1,46 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "006040",
+        "name": "동원산업",
+        "volume": "64401",
+        "tradingAmount": "2613222500",
+        "marketCapitalization": "1770046841900",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "007160",
+        "name": "사조산업",
+        "volume": "3833",
+        "tradingAmount": "153453250",
+        "marketCapitalization": "206500000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "004970",
+        "name": "신라교역",
+        "volume": "5559",
+        "tradingAmount": "47378640",
+        "marketCapitalization": "136480000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "030720",
+        "name": "동원수산",
+        "volume": "34007",
+        "tradingAmount": "196968430",
+        "marketCapitalization": "26200922150",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "003680",
+        "name": "한성기업",
+        "volume": "24475",
+        "tradingAmount": "85284065",
+        "marketCapitalization": "21671207350",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

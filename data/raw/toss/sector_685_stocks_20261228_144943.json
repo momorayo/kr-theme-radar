@@ -1,0 +1,46 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "373220",
+        "name": "LG에너지솔루션",
+        "volume": "142752",
+        "tradingAmount": "48878182250",
+        "marketCapitalization": "79092000000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "006400",
+        "name": "삼성SDI",
+        "volume": "278022",
+        "tradingAmount": "118253588250",
+        "marketCapitalization": "33251089070600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "096770",
+        "name": "SK이노베이션",
+        "volume": "137904",
+        "tradingAmount": "12721425850",
+        "marketCapitalization": "15702176199400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "054210",
+        "name": "이랜텍",
+        "volume": "48913",
+        "tradingAmount": "300567215",
+        "marketCapitalization": "155540941500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "126730",
+        "name": "코칩",
+        "volume": "21094",
+        "tradingAmount": "334200590",
+        "marketCapitalization": "139094198360",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

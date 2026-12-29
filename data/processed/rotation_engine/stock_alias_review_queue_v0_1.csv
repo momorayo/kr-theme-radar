@@ -1,0 +1,357 @@
+﻿stock_code,kiwoom_name,krx_name,market,name_difference_class,match_status,review_note,alias_status,auto_merge_allowed
+000080,하이트진로,하이트진로보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+000100,유한양행,유한양행보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+000120,CJ대한통운,씨제이대한통운보통주,KOSPI,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+000150,두산,두산보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+000210,DL,DL보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+000270,기아,기아보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+000370,한화손해보험,한화손해보험보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+000400,롯데손해보험,롯데손해보험보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+000540,흥국화재,흥국화재해상보험보통주,KOSPI,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+000640,동아제약,동아제약보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+000660,SK하이닉스,에스케이하이닉스보통주,KOSPI,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+000670,영풍,영풍보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+000680,LS네트웍스,LS네트웍스보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+000720,현대건설,현대건설보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+000810,삼성화재,삼성화재해상보험보통주,KOSPI,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+000850,화천기공,화천기공보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+000910,유니온,유니온보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+000990,DB하이텍,DB하이텍보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+001020,페이퍼코리아,페이퍼코리아보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+001120,LX인터내셔널,LX인터내셔널보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+001130,대한제분,대한제분보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+001200,유진투자증권,유진투자증권보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+001210,금호전기,금호전기보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+001270,부국증권,부국증권보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+001450,현대해상,현대해상화재보험보통주,KOSPI,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+001500,현대차증권,현대차증권보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+001510,SK증권,SK증권보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+001680,대상,대상보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+001720,신영증권,신영증권보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+001740,SK네트웍스,SK네트웍스보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+001750,한양증권,한양증권보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+001790,대한제당,대한제당보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+001800,오리온홀딩스,오리온홀딩스보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+001820,삼화콘덴서,삼화콘덴서공업보통주,KOSPI,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+002030,아세아,아세아보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+002140,고려산업,고려산업보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+002200,한국수출포장,한국수출포장공업보통주,KOSPI,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+002310,아세아제지,아세아제지보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+002320,한진,한진보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+002350,넥센타이어,넥센타이어보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+002790,아모레퍼시픽홀딩스,아모레퍼시픽홀딩스보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+002810,삼영무역,삼영무역보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+002870,신풍,신풍보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+003010,혜인,혜인보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+003030,세아제강지주,세아제강지주보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+003060,에이프로젠바이오로직스,에이프로젠바이오로직스보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+003230,삼양식품,삼양식품보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+003240,태광산업,태광산업보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+003280,흥아해운,흥아해운보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+003300,한일홀딩스,한일홀딩스보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+003350,한국화장품제조,한국화장품제조보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+003460,유화증권,유화증권보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+003470,유안타증권,유안타증권보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+003490,대한항공,대한항공보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+003530,한화투자증권,한화투자증권보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+003540,대신증권,대신증권보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+003570,SNT다이내믹스,SNT다이내믹스보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+003670,포스코퓨처엠,포스코퓨처엠보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+003680,한성기업,한성기업보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+003690,코리안리,코리안리재보험보통주,KOSPI,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+003920,남양유업,남양유업보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+003960,사조대림,사조대림보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+004000,롯데정밀화학,롯데정밀화학보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+004080,신흥,신흥보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+004140,동방,동방보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+004150,한솔홀딩스,한솔홀딩스보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+004170,신세계,신세계보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+004360,세방,세방보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+004370,농심,농심보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+004380,삼익THK,삼익THK보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+004540,깨끗한나라,깨끗한나라보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+004690,삼천리,삼천리보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+004710,한솔테크닉스,한솔테크닉스보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+004800,효성,효성보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+004890,동일산업,동일산업보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+004970,신라교역,신라교역보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+004980,성신양회,성신양회보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+004990,롯데지주,롯데지주보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+005010,휴스틸,휴스틸보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+005070,코스모신소재,코스모신소재보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+005180,빙그레,빙그레보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+005300,롯데칠성,롯데칠성음료보통주,KOSPI,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+005380,현대차,현대자동차보통주,KOSPI,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+005420,코스모화학,코스모화학보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+005440,현대지에프홀딩스,현대지에프홀딩스보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+005680,삼영전자,삼영전자공업보통주,KOSPI,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+005690,파미셀,파미셀보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+005740,크라운해태홀딩스,크라운해태홀딩스보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+005830,DB손해보험,DB손해보험보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+005850,에스엘,에스엘보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+005880,대한해운,대한해운보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+005930,삼성전자,삼성전자보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+005940,NH투자증권,엔에이치투자증권보통주,KOSPI,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+006040,동원산업,동원산업보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+006090,사조오양,사조오양보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+006120,SK디스커버리,에스케이디스커버리보통주,KOSPI,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+006220,제주은행,제주은행보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+006260,LS,LS보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+006280,녹십자,녹십자보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+006360,GS건설,GS건설보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+006370,대구백화점,대구백화점보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+006380,카프로,,,KRX 마스터 미매칭,NOT_FOUND_IN_KRX_MASTER,해당 KRX 파일에서 코드 미발견; 상장상태/기준일 추가 확인 필요,REVIEW_REQUIRED,False
+006400,삼성SDI,삼성SDI보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+006650,대한유화,대한유화보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+006800,미래에셋증권,미래에셋증권보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+006980,우성,우성보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+007160,사조산업,사조산업보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+007310,오뚜기,오뚜기보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+007340,DN오토모티브,디엔오토모티브보통주,KOSPI,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+007660,이수페타시스,이수페타시스보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+007810,코리아써키트,코리아써키트보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+007980,TP,티피보통주,KOSPI,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+008040,사조동아원,사조동아원보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+008060,대덕,대덕보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+008350,남선알미늄,남선알미늄보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+008490,서흥,서흥보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+008970,KBI동양철관,케이비아이동양철관보통주,KOSPI,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+009150,삼성전기,삼성전기보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+009160,SIMPAC,SIMPAC보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+009180,한솔로지스틱스,한솔로지스틱스보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+009200,무림페이퍼,무림페이퍼보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+009240,한샘,한샘보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+009270,신원,신원보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+009310,참엔지니어링,참엔지니어링보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+009440,KC그린홀딩스,케이씨그린홀딩스보통주,KOSPI,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+009470,삼화전기,삼화전기보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+009520,포스코엠텍,(주)포스코엠텍,KOSDAQ GLOBAL,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+009540,HD한국조선해양,에이치디한국조선해양보통주,KOSPI,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+009830,한화솔루션,한화솔루션보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+009970,영원무역홀딩스,영원무역홀딩스보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+010060,OCI홀딩스,오씨아이홀딩스보통주,KOSPI,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+010120,LS ELECTRIC,LS ELECTRIC보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+010130,고려아연,고려아연보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+010140,삼성중공업,삼성중공업보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+010660,화천기계,화천기계보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+010690,화신,화신보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+010820,퍼스텍,퍼스텍보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+010950,S-Oil,S-Oil보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+011070,LG이노텍,LG이노텍보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+011150,CJ씨푸드,CJ씨푸드보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+011170,롯데케미칼,롯데케미칼보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+011200,HMM,에이치엠엠보통주,KOSPI,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+011210,현대위아,현대위아보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+011280,태림포장,태림포장보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+011760,현대코퍼레이션,현대코퍼레이션보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+011780,금호석유화학,금호석유화학보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+011790,SKC,SKC보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+011930,신성이엔지,신성이엔지보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+012030,DB,DB Inc.보통주,KOSPI,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+012170,아센디오,아센디오보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+012320,경동인베스트,경동인베스트보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+012330,현대모비스,현대모비스보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+012630,HDC,HDC보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+012800,대창,대창보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+013570,디와이,디와이보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+013580,계룡건설,계룡건설산업보통주,KOSPI,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+013990,아가방컴퍼니,아가방앤컴퍼니,KOSDAQ,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+014280,금강공업,금강공업보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+014790,HL D&I,HL D&I보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+014820,동원시스템즈,동원시스템즈보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+014910,성문전자,성문전자보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+015230,대창단조,대창단조보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+015260,에이엔피,에이엔피보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+015360,INVENI,INVENI보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+015590,DKME,디케이엠이보통주,KOSPI,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+015890,태경산업,태경산업보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+016360,삼성증권,삼성증권보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+016590,신대양제지,신대양제지보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+016610,DB증권,DB증권보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+016800,퍼시스,퍼시스보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+017040,광명전기,광명전기보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+017390,서울가스,서울도시가스보통주,KOSPI,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+017550,수산세보틱스,수산세보틱스보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+017670,SK텔레콤,SK텔레콤보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+017890,한국알콜,한국알콜산업,KOSDAQ,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+017940,E1,E1보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+017960,한국카본,한국카본보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+018500,동원모빌리티,동원모빌리티보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+018670,SK가스,SK가스보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+018880,한온시스템,한온시스템보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+019550,SBI인베스트먼트,에스비아이인베스트먼트,KOSDAQ,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+019680,대교,대교보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+020560,아시아나항공,아시아나항공 보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+020760,일진디스플,일진디스플레이보통주,KOSPI,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+021050,서원,서원보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+021080,에이티넘인베스트,에이티넘인베스트먼트,KOSDAQ,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+021240,코웨이,코웨이보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+022100,포스코DX,포스코DX보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+023150,MH에탄올,MH에탄올보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+023530,롯데쇼핑,롯데쇼핑 보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+023590,다우기술,다우기술보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+023770,플레이위드,플레이위드코리아,KOSDAQ,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+023800,인지컨트롤스,인지컨트롤스보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+023900,풍국주정,풍국주정공업,KOSDAQ,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+024110,기업은행,중소기업은행보통주,KOSPI,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+024890,대원화성,대원화성보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+025440,DH오토웨어,디에이치오토웨어,KOSDAQ,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+025540,한국단자,한국단자공업보통주,KOSPI,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+025820,이구산업,이구산업보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+026890,스틱인베스트먼트,스틱인베스트먼트보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+027050,코리아나,코리아나화장품,KOSDAQ,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+027740,마니커,마니커보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+028050,삼성E&A,삼성E&A보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+028670,팬오션,팬오션보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+029460,케이씨,케이씨보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+030000,제일기획,제일기획보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+030200,KT,케이티보통주,KOSPI,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+030210,다올투자증권,다올투자증권보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+030610,교보증권,교보증권보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+030720,동원수산,동원수산보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+031820,아이티센씨티에스,아이티센씨티에스보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+032640,LG유플러스,LG유플러스보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+032830,삼성생명,삼성생명보험보통주,KOSPI,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+033240,자화전자,자화전자보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+033920,무학,무학보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+034020,두산에너빌리티,두산에너빌리티보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+034120,SBS,에스비에스보통주,KOSPI,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+034230,파라다이스,파라다이스보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+034590,인천도시가스,인천도시가스 보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+034730,SK,SK보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+035250,강원랜드,강원랜드보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+035420,NAVER,NAVER보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+035510,신세계 I&C,신세계아이앤씨 보통주,KOSPI,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+035600,KG이니시스,케이지이니시스,KOSDAQ,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+035720,카카오,카카오보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+035760,CJ ENM,씨제이이엔엠,KOSDAQ GLOBAL,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+035900,JYP Ent.,제이와이피엔터테인먼트,KOSDAQ GLOBAL,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+036420,콘텐트리중앙,콘텐트리중앙보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+036460,한국가스공사,한국가스공사보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+036540,SFA반도체,에스에프에이반도체,KOSDAQ,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+036570,NC,엔씨보통주,KOSPI,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+036580,팜스코,팜스코보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+037370,EG,이지,KOSDAQ,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+037560,LG헬로비전,엘지헬로비전보통주,KOSPI,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+037710,광주신세계,광주신세계보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+039130,하나투어,하나투어보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+039490,키움증권,키움증권보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+039830,오로라,오로라월드,KOSDAQ,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+040300,YTN,와이티엔,KOSDAQ,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+041510,에스엠,에스엠엔터테인먼트,KOSDAQ GLOBAL,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+042660,한화오션,한화오션보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+042700,한미반도체,한미반도체보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+043610,KT지니뮤직,케이티지니뮤직,KOSDAQ,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+044820,코스맥스비티아이,코스맥스비티아이 주식회사 보통주,KOSPI,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+047040,대우건설,대우건설보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+047050,포스코인터내셔널,포스코인터내셔널보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+047810,한국항공우주,한국항공우주산업보통주,KOSPI,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+048530,인트론바이오,인트론바이오테크놀로지,KOSDAQ,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+048550,SM C&C,에스엠컬처앤콘텐츠,KOSDAQ,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+049800,우진플라임,우진플라임 보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+051500,CJ프레시웨이,씨제이프레시웨이,KOSDAQ,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+051900,LG생활건강,LG생활건강보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+051910,LG화학,LG화학보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+052220,iMBC,아이엠비씨,KOSDAQ,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+052860,아이앤씨,아이앤씨테크놀로지,KOSDAQ,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+053210,스카이라이프,케이티스카이라이프,KOSPI,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+053280,예스24,예스이십사,KOSDAQ,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+053290,NE능률,엔이능률,KOSDAQ,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+054620,APS,에이피에스,KOSDAQ,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+055550,신한지주,신한금융지주회사보통주,KOSPI,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+056190,SFA,에스에프에이,KOSDAQ GLOBAL,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+057030,YBM넷,와이비엠넷,KOSDAQ,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+058400,KNN,케이엔엔,KOSDAQ,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+058850,KTcs,케이티씨에스보통주,KOSPI,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+058860,KTis,케이티아이에스보통주,KOSPI,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+060250,NHN KCP,엔에이치엔케이씨피,KOSDAQ,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+060720,KH바텍,케이에이치바텍,KOSDAQ,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+060980,HL홀딩스,HL홀딩스보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+061970,LB세미콘,엘비세미콘,KOSDAQ,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+064960,SNT모티브,SNT모티브보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+065680,우주일렉트로,우주일렉트로닉스,KOSDAQ,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+066970,엘앤에프,엘앤에프보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+067160,SOOP,숲,KOSDAQ GLOBAL,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+068270,셀트리온,셀트리온보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+068290,삼성출판사,삼성출판사보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+068790,DMS,디엠에스,KOSDAQ,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+069260,TKG휴켐스,티케이지휴켐스보통주,KOSPI,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+069960,현대백화점,현대백화점보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+071050,한국금융지주,한국투자금융지주보통주,KOSPI,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+071090,하이스틸,하이스틸 보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+072130,유엔젤,유엔젤보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+073240,금호타이어,금호타이어보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+074600,원익QnC,원익큐엔씨,KOSDAQ,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+078000,텔코웨어,텔코웨어 보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+078020,LS증권,엘에스증권,KOSDAQ,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+078520,에이블씨엔씨,에이블씨엔씨보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+078930,GS,GS보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+079160,CJ CGV,씨제이씨지브이 보통주,KOSPI,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+079430,현대리바트,현대리바트보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+079980,휴비스,휴비스보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+080160,모두투어,모두투어네트워크,KOSDAQ,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+081000,일진다이아,일진다이아몬드 보통주,KOSPI,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+081660,미스토홀딩스,미스토홀딩스보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+082740,한화엔진,한화엔진보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+084870,TBH글로벌,TBH글로벌보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+086280,현대글로비스,현대글로비스보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+086790,하나금융지주,하나금융지주보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+088350,한화생명,한화생명보험보통주,KOSPI,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+088800,에이스테크,에이스테크놀로지,KOSDAQ,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+089230,THE E&M,더이앤엠,KOSDAQ,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+089470,HDC현대EP,에이치디씨현대이피보통주,KOSPI,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+090370,메타랩스,메타랩스보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+090430,아모레퍼시픽,아모레퍼시픽 보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+090460,비에이치,비에이치보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+092200,디아이씨,디아이씨 보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+092440,기신정기,기신정기 보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+093050,LF,LF보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+093370,후성,후성 보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+094280,효성ITX,효성아이티엑스 보통주,KOSPI,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+095340,ISC,아이에스시,KOSDAQ,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+095720,웅진씽크빅,웅진씽크빅 보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+096770,SK이노베이션,SK이노베이션 보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+097230,HJ중공업,HJ중공업보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+097520,엠씨넥스,엠씨넥스보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+097950,CJ제일제당,씨제이제일제당 주식회사 보통주,KOSPI,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+098120,마이크로컨텍솔,(주)마이크로컨텍솔루션,KOSDAQ,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+098460,고영,고영테크놀러지,KOSDAQ,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+099220,SDN,에스디엔,KOSDAQ,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+100090,SK오션플랜트,SK오션플랜트보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+100130,동국S&C,동국에스엔씨,KOSDAQ,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+100220,비상교육,비상교육 보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+100840,SNT에너지,SNT에너지보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+103140,풍산,풍산 보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+103590,일진전기,일진전기 보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+104200,NHN벅스,엔에이치엔벅스,KOSDAQ,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+105560,KB금융,KB금융지주 보통주,KOSPI,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+105630,한세실업,한세실업보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+105840,우진,우진보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+108320,LX세미콘,LX세미콘보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+108860,셀바스AI,셀바스에이아이,KOSDAQ,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+111770,영원무역,영원무역보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+114090,GKL,그랜드코리아레저보통주,KOSPI,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+115450,HLB테라퓨틱스,에이치엘비테라퓨틱스,KOSDAQ,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+115480,씨유메디칼,씨유메디칼시스템,KOSDAQ,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+117580,대성에너지,대성에너지보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+119650,KC코트렐,케이씨코트렐보통주,KOSPI,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+120110,코오롱인더,코오롱인더스트리보통주,KOSPI,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+121850,코이즈,,,KRX 마스터 미매칭,NOT_FOUND_IN_KRX_MASTER,해당 KRX 파일에서 코드 미발견; 상장상태/기준일 추가 확인 필요,REVIEW_REQUIRED,False
+122450,KX,케이엑스이노베이션,KOSDAQ,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+122900,아이마켓코리아,아이마켓코리아보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+123690,한국화장품,한국화장품보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+126560,현대퓨처넷,현대퓨처넷보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+126600,BGF에코머티리얼즈,비지에프에코머티리얼즈,KOSDAQ,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+128820,대성산업,대성산업보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+128940,한미약품,한미약품보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+129260,인터지스,인터지스보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+136490,선진,선진보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+138930,BNK금융지주,BNK금융지주보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+139130,iM금융지주,아이엠금융지주보통주,KOSPI,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+145990,삼양사,삼양사보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+160550,NEW,넥스트엔터테인먼트월드,KOSDAQ,표기·영문/한글·명칭 차이 확인 필요,MATCHED,종목코드 일치; 영문/한글 음역·브랜드명·실제 명칭 변경 여부 확인 필요,REVIEW_REQUIRED,False
+161000,애경케미칼,애경케미칼보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+161390,한국타이어앤테크놀로지,한국타이어앤테크놀로지보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+161890,한국콜마,한국콜마보통주,KOSPI,보통주 접미사 차이,MATCHED,종목코드 일치; KRX 명칭의 보통주 접미사 차이,REVIEW_REQUIRED,False
+173940,에프엔씨엔터,에프엔씨엔터테인먼트,KOSDAQ,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False
+182360,큐브엔터,큐브엔터테인먼트,KOSDAQ,약칭·확장 공식명 포함 관계,MATCHED,종목코드 일치; 약칭 또는 확장 공식명 가능,REVIEW_REQUIRED,False

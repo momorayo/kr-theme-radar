@@ -1,0 +1,38 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "033780",
+        "name": "KT&G",
+        "volume": "73219",
+        "tradingAmount": "11659442150",
+        "marketCapitalization": "16557767732000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "078130",
+        "name": "에스엠국일",
+        "volume": "38251",
+        "tradingAmount": "118038350",
+        "marketCapitalization": "378889611360",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "054210",
+        "name": "이랜텍",
+        "volume": "48913",
+        "tradingAmount": "300567215",
+        "marketCapitalization": "155540941500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "091120",
+        "name": "이엠텍",
+        "volume": "23888",
+        "tradingAmount": "133606580",
+        "marketCapitalization": "95087794800",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

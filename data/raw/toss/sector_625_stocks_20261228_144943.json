@@ -1,0 +1,38 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "161000",
+        "name": "애경케미칼",
+        "volume": "121462",
+        "tradingAmount": "1128836725",
+        "marketCapitalization": "442216764810",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "151860",
+        "name": "KG에코솔루션",
+        "volume": "81865",
+        "tradingAmount": "316168455",
+        "marketCapitalization": "185889722810",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "017860",
+        "name": "DS단석",
+        "volume": "38698",
+        "tradingAmount": "321467530",
+        "marketCapitalization": "144759798800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "137950",
+        "name": "제이씨케미칼",
+        "volume": "37187",
+        "tradingAmount": "111064055",
+        "marketCapitalization": "66246746650",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

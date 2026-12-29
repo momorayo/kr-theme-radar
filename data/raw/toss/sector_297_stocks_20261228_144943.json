@@ -1,0 +1,22 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "005610",
+        "name": "삼립",
+        "volume": "1098",
+        "tradingAmount": "43595000",
+        "marketCapitalization": "341277305950",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "004410",
+        "name": "서울식품",
+        "volume": "63130",
+        "tradingAmount": "78514798",
+        "marketCapitalization": "49358221263",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

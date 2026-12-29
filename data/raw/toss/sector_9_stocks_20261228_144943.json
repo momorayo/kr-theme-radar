@@ -1,0 +1,70 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "180640",
+        "name": "한진칼",
+        "volume": "102139",
+        "tradingAmount": "16830756000",
+        "marketCapitalization": "11441967884800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "035250",
+        "name": "강원랜드",
+        "volume": "182959",
+        "tradingAmount": "2459926085",
+        "marketCapitalization": "2903172585000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "008770",
+        "name": "호텔신라",
+        "volume": "81526",
+        "tradingAmount": "2896435775",
+        "marketCapitalization": "1442744367650",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "034230",
+        "name": "파라다이스",
+        "volume": "236965",
+        "tradingAmount": "2099295590",
+        "marketCapitalization": "833664438000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "006730",
+        "name": "서부T&D",
+        "volume": "247703",
+        "tradingAmount": "2269579270",
+        "marketCapitalization": "606131383890",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "499790",
+        "name": "GS피앤엘",
+        "volume": "56629",
+        "tradingAmount": "1616311550",
+        "marketCapitalization": "581043641300",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "025980",
+        "name": "아난티",
+        "volume": "350318",
+        "tradingAmount": "1129672561",
+        "marketCapitalization": "315255207600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "070960",
+        "name": "모나용평",
+        "volume": "4006",
+        "tradingAmount": "7268591",
+        "marketCapitalization": "88565332720",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

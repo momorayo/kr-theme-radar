@@ -1,0 +1,78 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "072870",
+        "name": "메가스터디",
+        "volume": "33005",
+        "tradingAmount": "422964450",
+        "marketCapitalization": "153541951920",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "096240",
+        "name": "크레버스",
+        "volume": "13767",
+        "tradingAmount": "112260640",
+        "marketCapitalization": "83134021600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "095720",
+        "name": "웅진씽크빅",
+        "volume": "38106",
+        "tradingAmount": "47020899",
+        "marketCapitalization": "70408758315",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "019680",
+        "name": "대교",
+        "volume": "1540",
+        "tradingAmount": "2297226",
+        "marketCapitalization": "69908854080",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "100220",
+        "name": "비상교육",
+        "volume": "34767",
+        "tradingAmount": "185093350",
+        "marketCapitalization": "69272629530",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "036000",
+        "name": "예림당",
+        "volume": "25887",
+        "tradingAmount": "70313274",
+        "marketCapitalization": "62307719285",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "133750",
+        "name": "메가엠디",
+        "volume": "4792",
+        "tradingAmount": "7143614",
+        "marketCapitalization": "35695792425",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "053290",
+        "name": "NE능률",
+        "volume": "5321",
+        "tradingAmount": "7936289",
+        "marketCapitalization": "25913249376",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "134060",
+        "name": "이퓨쳐",
+        "volume": "299",
+        "tradingAmount": "1561200",
+        "marketCapitalization": "24752407500",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

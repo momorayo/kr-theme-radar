@@ -1,0 +1,118 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "028260",
+        "name": "삼성물산",
+        "volume": "203532",
+        "tradingAmount": "64129390000",
+        "marketCapitalization": "52436265651500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "086280",
+        "name": "현대글로비스",
+        "volume": "143386",
+        "tradingAmount": "32162818750",
+        "marketCapitalization": "17587500000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "047050",
+        "name": "포스코인터내셔널",
+        "volume": "320120",
+        "tradingAmount": "17171433150",
+        "marketCapitalization": "9376684600400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "000100",
+        "name": "유한양행",
+        "volume": "110010",
+        "tradingAmount": "8242851800",
+        "marketCapitalization": "5522898898000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001120",
+        "name": "LX인터내셔널",
+        "volume": "48370",
+        "tradingAmount": "1644556900",
+        "marketCapitalization": "1313964000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "298020",
+        "name": "효성티앤씨",
+        "volume": "19303",
+        "tradingAmount": "5541079250",
+        "marketCapitalization": "1211750960000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001740",
+        "name": "SK네트웍스",
+        "volume": "371579",
+        "tradingAmount": "2195748975",
+        "marketCapitalization": "1201557395110",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "011760",
+        "name": "현대코퍼레이션",
+        "volume": "10059",
+        "tradingAmount": "231909375",
+        "marketCapitalization": "307573459500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "060280",
+        "name": "큐렉소",
+        "volume": "208718",
+        "tradingAmount": "1413407575",
+        "marketCapitalization": "271489418200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001250",
+        "name": "GS글로벌",
+        "volume": "170527",
+        "tradingAmount": "450705833",
+        "marketCapitalization": "219952481060",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "227840",
+        "name": "현대코퍼레이션홀딩스",
+        "volume": "4545",
+        "tradingAmount": "62066170",
+        "marketCapitalization": "125318511720",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "003010",
+        "name": "혜인",
+        "volume": "476982",
+        "tradingAmount": "3225683445",
+        "marketCapitalization": "86700934540",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "064800",
+        "name": "포니링크",
+        "volume": "71325",
+        "tradingAmount": "148102225",
+        "marketCapitalization": "51761954475",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "002870",
+        "name": "신풍",
+        "volume": "555423",
+        "tradingAmount": "723336413",
+        "marketCapitalization": "45935731800",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

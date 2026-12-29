@@ -1,0 +1,73 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-11T13:15:51+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "314",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "314",
+    "thema_nm": "유가공",
+    "stk_num": "3",
+    "flu_sig": "5",
+    "flu_rt": "-1.54",
+    "rising_stk_num": "0",
+    "fall_stk_num": "2",
+    "dt_prft_rt": "+7.99",
+    "main_stk": "빙그레, 매일홀딩스"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 3,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 3,
+  "rows": [
+    {
+      "stk_cd": "005180",
+      "stk_nm": "빙그레",
+      "cur_prc": "83100",
+      "flu_sig": "3",
+      "pred_pre": "0",
+      "flu_rt": "0.00",
+      "acc_trde_qty": "7848",
+      "sel_bid": "83100",
+      "sel_req": "19",
+      "buy_bid": "-83000",
+      "buy_req": "64",
+      "dt_prft_rt_n": "-0.24"
+    },
+    {
+      "stk_cd": "005990",
+      "stk_nm": "매일홀딩스",
+      "cur_prc": "-10690",
+      "flu_sig": "5",
+      "pred_pre": "-150",
+      "flu_rt": "-1.38",
+      "acc_trde_qty": "1973",
+      "sel_bid": "-10690",
+      "sel_req": "1",
+      "buy_bid": "-10640",
+      "buy_req": "16",
+      "dt_prft_rt_n": "-0.74"
+    },
+    {
+      "stk_cd": "003920",
+      "stk_nm": "남양유업",
+      "cur_prc": "-43500",
+      "flu_sig": "5",
+      "pred_pre": "-1450",
+      "flu_rt": "-3.23",
+      "acc_trde_qty": "198",
+      "sel_bid": "-43550",
+      "sel_req": "48",
+      "buy_bid": "-43400",
+      "buy_req": "14",
+      "dt_prft_rt_n": "-0.46"
+    }
+  ]
+}

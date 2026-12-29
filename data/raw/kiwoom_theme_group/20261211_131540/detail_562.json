@@ -1,0 +1,143 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-11T13:16:04+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "562",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "562",
+    "thema_nm": "LCD_부품",
+    "stk_num": "8",
+    "flu_sig": "5",
+    "flu_rt": "-0.55",
+    "rising_stk_num": "1",
+    "fall_stk_num": "7",
+    "dt_prft_rt": "+4.18",
+    "main_stk": "코이즈, 엘엠에스"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 8,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 8,
+  "rows": [
+    {
+      "stk_cd": "121850",
+      "stk_nm": "코이즈",
+      "cur_prc": "+150",
+      "flu_sig": "2",
+      "pred_pre": "+23",
+      "flu_rt": "+18.11",
+      "acc_trde_qty": "3885",
+      "sel_bid": "+149",
+      "sel_req": "791",
+      "buy_bid": "+131",
+      "buy_req": "1000",
+      "dt_prft_rt_n": "+0.67"
+    },
+    {
+      "stk_cd": "073110",
+      "stk_nm": "엘엠에스",
+      "cur_prc": "-4585",
+      "flu_sig": "5",
+      "pred_pre": "-30",
+      "flu_rt": "-0.65",
+      "acc_trde_qty": "405",
+      "sel_bid": "-4585",
+      "sel_req": "20",
+      "buy_bid": "-4505",
+      "buy_req": "4",
+      "dt_prft_rt_n": "-0.54"
+    },
+    {
+      "stk_cd": "056700",
+      "stk_nm": "신화인터텍",
+      "cur_prc": "-1288",
+      "flu_sig": "5",
+      "pred_pre": "-20",
+      "flu_rt": "-1.53",
+      "acc_trde_qty": "41274",
+      "sel_bid": "-1288",
+      "sel_req": "40",
+      "buy_bid": "-1285",
+      "buy_req": "17",
+      "dt_prft_rt_n": "-1.53"
+    },
+    {
+      "stk_cd": "041520",
+      "stk_nm": "이엘씨",
+      "cur_prc": "-13150",
+      "flu_sig": "5",
+      "pred_pre": "-260",
+      "flu_rt": "-1.94",
+      "acc_trde_qty": "14156",
+      "sel_bid": "-13180",
+      "sel_req": "3",
+      "buy_bid": "-13140",
+      "buy_req": "124",
+      "dt_prft_rt_n": "+0.77"
+    },
+    {
+      "stk_cd": "095500",
+      "stk_nm": "미래나노텍",
+      "cur_prc": "-5520",
+      "flu_sig": "5",
+      "pred_pre": "-180",
+      "flu_rt": "-3.16",
+      "acc_trde_qty": "20906",
+      "sel_bid": "-5520",
+      "sel_req": "774",
+      "buy_bid": "-5510",
+      "buy_req": "160",
+      "dt_prft_rt_n": "-1.95"
+    },
+    {
+      "stk_cd": "108320",
+      "stk_nm": "LX세미콘",
+      "cur_prc": "-23000",
+      "flu_sig": "5",
+      "pred_pre": "-1100",
+      "flu_rt": "-4.56",
+      "acc_trde_qty": "33504",
+      "sel_bid": "-23100",
+      "sel_req": "240",
+      "buy_bid": "-23000",
+      "buy_req": "203",
+      "dt_prft_rt_n": "-4.56"
+    },
+    {
+      "stk_cd": "027580",
+      "stk_nm": "상보",
+      "cur_prc": "-1866",
+      "flu_sig": "5",
+      "pred_pre": "-94",
+      "flu_rt": "-4.80",
+      "acc_trde_qty": "13698",
+      "sel_bid": "-1869",
+      "sel_req": "1",
+      "buy_bid": "-1866",
+      "buy_req": "5",
+      "dt_prft_rt_n": "-8.75"
+    },
+    {
+      "stk_cd": "004710",
+      "stk_nm": "한솔테크닉스",
+      "cur_prc": "-5600",
+      "flu_sig": "5",
+      "pred_pre": "-350",
+      "flu_rt": "-5.88",
+      "acc_trde_qty": "241014",
+      "sel_bid": "-5620",
+      "sel_req": "214",
+      "buy_bid": "-5600",
+      "buy_req": "1053",
+      "dt_prft_rt_n": "-5.56"
+    }
+  ]
+}

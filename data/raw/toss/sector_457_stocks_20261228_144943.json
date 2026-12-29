@@ -1,0 +1,22 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "008730",
+        "name": "율촌화학",
+        "volume": "18618",
+        "tradingAmount": "173979920",
+        "marketCapitalization": "233120000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "003720",
+        "name": "삼영",
+        "volume": "115166",
+        "tradingAmount": "395027892",
+        "marketCapitalization": "117300000000",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

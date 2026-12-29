@@ -1,0 +1,22 @@
+{
+  "target_date": "20261221",
+  "target_count": 500,
+  "universe_sha256": "f2b5ef489b2d9eb68be886eab2acae77f4276d33d8de412fa92bc7a7f71bdcf2",
+  "master_stats": {
+    "master_rows": 7924,
+    "unique_nonempty_raw_codes": 2440,
+    "unique_six_digit_numeric_codes": 2413,
+    "excluded_non_six_digit_or_blank_unique_codes": 28
+  },
+  "kis_credentials_present": true,
+  "kis_base_host": "openapi.koreainvestment.com",
+  "kiwoom_credentials_present": true,
+  "kiwoom_base_host": "api.kiwoom.com",
+  "kis_interval_seconds": 0.2,
+  "kiwoom_interval_seconds": 0.5,
+  "expected_min_quote_wall_seconds_kis": 99.8,
+  "expected_min_quote_wall_seconds_kiwoom": 1206.5,
+  "no_credentials_or_token_values_in_report": true,
+  "full_universe_sha256": "f2b5ef489b2d9eb68be886eab2acae77f4276d33d8de412fa92bc7a7f71bdcf2",
+  "sample_limit": 500
+}

@@ -1,0 +1,150 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "300720",
+        "name": "한일시멘트",
+        "volume": "72263",
+        "tradingAmount": "1131146225",
+        "marketCapitalization": "1164220658470",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "038500",
+        "name": "삼표시멘트",
+        "volume": "1736798",
+        "tradingAmount": "12143218355",
+        "marketCapitalization": "764047446480",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "003300",
+        "name": "한일홀딩스",
+        "volume": "7283",
+        "tradingAmount": "125461100",
+        "marketCapitalization": "539858584440",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "183190",
+        "name": "아세아시멘트",
+        "volume": "23832",
+        "tradingAmount": "194153535",
+        "marketCapitalization": "297900092160",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "023410",
+        "name": "유진기업",
+        "volume": "126154",
+        "tradingAmount": "435289145",
+        "marketCapitalization": "265562814405",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "004980",
+        "name": "성신양회",
+        "volume": "40020",
+        "tradingAmount": "291044530",
+        "marketCapitalization": "187208629160",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "079650",
+        "name": "서산",
+        "volume": "225086",
+        "tradingAmount": "1341315580",
+        "marketCapitalization": "118400000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "067900",
+        "name": "와이엔텍",
+        "volume": "21084",
+        "tradingAmount": "132063960",
+        "marketCapitalization": "111563909670",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001520",
+        "name": "동양",
+        "volume": "71131",
+        "tradingAmount": "71116969",
+        "marketCapitalization": "108944455660",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "225530",
+        "name": "HC보광산업",
+        "volume": "20970",
+        "tradingAmount": "44630125",
+        "marketCapitalization": "77401488510",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "198440",
+        "name": "강동씨앤엘",
+        "volume": "66420",
+        "tradingAmount": "79698875",
+        "marketCapitalization": "74154117432",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "004440",
+        "name": "삼일씨엔에스",
+        "volume": "3430",
+        "tradingAmount": "14864915",
+        "marketCapitalization": "56275205740",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "228340",
+        "name": "동양파일",
+        "volume": "85607",
+        "tradingAmount": "230295285",
+        "marketCapitalization": "53300000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "011390",
+        "name": "부산산업",
+        "volume": "3838",
+        "tradingAmount": "169177650",
+        "marketCapitalization": "47520000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "000910",
+        "name": "유니온",
+        "volume": "3667448",
+        "tradingAmount": "12702156366",
+        "marketCapitalization": "44336997960",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "006920",
+        "name": "모헨즈",
+        "volume": "50496",
+        "tradingAmount": "147914755",
+        "marketCapitalization": "31504200000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "004870",
+        "name": "티웨이홀딩스",
+        "volume": "14183",
+        "tradingAmount": "14016498",
+        "marketCapitalization": "22270574832",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "013810",
+        "name": "스페코",
+        "volume": "75521",
+        "tradingAmount": "70130805",
+        "marketCapitalization": "13614931630",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

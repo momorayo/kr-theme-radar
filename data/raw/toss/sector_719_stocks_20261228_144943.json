@@ -1,0 +1,46 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "105560",
+        "name": "KB금융",
+        "volume": "331932",
+        "tradingAmount": "47922705750",
+        "marketCapitalization": "50897689829000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "055550",
+        "name": "신한지주",
+        "volume": "359806",
+        "tradingAmount": "31175820900",
+        "marketCapitalization": "39764117005700",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "086790",
+        "name": "하나금융지주",
+        "volume": "295622",
+        "tradingAmount": "33622992950",
+        "marketCapitalization": "30648690835600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "316140",
+        "name": "우리금융지주",
+        "volume": "642434",
+        "tradingAmount": "19416826900",
+        "marketCapitalization": "22175548558800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "024110",
+        "name": "기업은행",
+        "volume": "441904",
+        "tradingAmount": "8264350095",
+        "marketCapitalization": "15039451851620",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

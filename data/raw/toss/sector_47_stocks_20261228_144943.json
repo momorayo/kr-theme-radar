@@ -1,0 +1,174 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "016590",
+        "name": "신대양제지",
+        "volume": "3392",
+        "tradingAmount": "33797070",
+        "marketCapitalization": "407007982000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "078130",
+        "name": "에스엠국일",
+        "volume": "38251",
+        "tradingAmount": "118038350",
+        "marketCapitalization": "378889611360",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "002310",
+        "name": "아세아제지",
+        "volume": "15360",
+        "tradingAmount": "99897065",
+        "marketCapitalization": "252786656500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "213500",
+        "name": "한솔제지",
+        "volume": "36638",
+        "tradingAmount": "245125320",
+        "marketCapitalization": "159463859200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "023600",
+        "name": "삼보판지",
+        "volume": "2195",
+        "tradingAmount": "19057955",
+        "marketCapitalization": "138311712000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "009580",
+        "name": "무림P&P",
+        "volume": "33600",
+        "tradingAmount": "61575986",
+        "marketCapitalization": "114757716160",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "002200",
+        "name": "한국수출포장",
+        "volume": "198660",
+        "tradingAmount": "545559950",
+        "marketCapitalization": "91789838340",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "017650",
+        "name": "대림제지",
+        "volume": "163793",
+        "tradingAmount": "328738315",
+        "marketCapitalization": "87498600000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "011280",
+        "name": "태림포장",
+        "volume": "11879",
+        "tradingAmount": "12842534",
+        "marketCapitalization": "77107668660",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "027970",
+        "name": "한국제지",
+        "volume": "62041",
+        "tradingAmount": "110774743",
+        "marketCapitalization": "66780932864",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "009770",
+        "name": "삼정펄프",
+        "volume": "589",
+        "tradingAmount": "14546800",
+        "marketCapitalization": "62624273550",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "004540",
+        "name": "깨끗한나라",
+        "volume": "169514",
+        "tradingAmount": "272380793",
+        "marketCapitalization": "61818060107",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001020",
+        "name": "페이퍼코리아",
+        "volume": "3953",
+        "tradingAmount": "6509935",
+        "marketCapitalization": "59410828878",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "009200",
+        "name": "무림페이퍼",
+        "volume": "12826",
+        "tradingAmount": "17923900",
+        "marketCapitalization": "57920159520",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "014160",
+        "name": "대영포장",
+        "volume": "8467",
+        "tradingAmount": "22130990",
+        "marketCapitalization": "55931585220",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "109070",
+        "name": "주성코퍼레이션",
+        "volume": "33550",
+        "tradingAmount": "150265960",
+        "marketCapitalization": "55218416000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "012690",
+        "name": "모나리자",
+        "volume": "74726",
+        "tradingAmount": "95028622",
+        "marketCapitalization": "47213490205",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "002870",
+        "name": "신풍",
+        "volume": "555423",
+        "tradingAmount": "723336413",
+        "marketCapitalization": "45935731800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "006740",
+        "name": "블루산업개발",
+        "volume": "7224",
+        "tradingAmount": "22435245",
+        "marketCapitalization": "31267785030",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "009460",
+        "name": "한창제지",
+        "volume": "2848",
+        "tradingAmount": "6278235",
+        "marketCapitalization": "27640896640",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001810",
+        "name": "무림SP",
+        "volume": "26988",
+        "tradingAmount": "28414996",
+        "marketCapitalization": "24129875000",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

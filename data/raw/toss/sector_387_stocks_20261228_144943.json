@@ -1,0 +1,46 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "241560",
+        "name": "두산밥캣",
+        "volume": "79895",
+        "tradingAmount": "3882678700",
+        "marketCapitalization": "4658604759000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "267270",
+        "name": "HD건설기계",
+        "volume": "155091",
+        "tradingAmount": "13277689200",
+        "marketCapitalization": "4217739638400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "079900",
+        "name": "전진건설로봇",
+        "volume": "48973",
+        "tradingAmount": "1815252250",
+        "marketCapitalization": "555246337250",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "013570",
+        "name": "디와이",
+        "volume": "14832",
+        "tradingAmount": "60917015",
+        "marketCapitalization": "109752869610",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "041440",
+        "name": "현대에버다임",
+        "volume": "41402",
+        "tradingAmount": "216809365",
+        "marketCapitalization": "94561073600",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

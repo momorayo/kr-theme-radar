@@ -1,0 +1,30 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "036630",
+        "name": "세종텔레콤",
+        "volume": "1185",
+        "tradingAmount": "11575300",
+        "marketCapitalization": "137760000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "031310",
+        "name": "아이즈비전",
+        "volume": "22482",
+        "tradingAmount": "22275164",
+        "marketCapitalization": "29925130906",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "006490",
+        "name": "프리티",
+        "volume": "7227",
+        "tradingAmount": "17397530",
+        "marketCapitalization": "14402667055",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

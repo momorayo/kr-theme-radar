@@ -1,0 +1,54 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "180640",
+        "name": "한진칼",
+        "volume": "102486",
+        "tradingAmount": "16886549700",
+        "marketCapitalization": "11441967884800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "093050",
+        "name": "LF",
+        "volume": "12489",
+        "tradingAmount": "307939400",
+        "marketCapitalization": "736848000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001460",
+        "name": "BYC",
+        "volume": "1619",
+        "tradingAmount": "59785500",
+        "marketCapitalization": "284178412500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "034810",
+        "name": "해성산업",
+        "volume": "15209",
+        "tradingAmount": "96343670",
+        "marketCapitalization": "209815973080",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "210980",
+        "name": "SK디앤디",
+        "volume": "89586",
+        "tradingAmount": "186653240",
+        "marketCapitalization": "133873165575",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001000",
+        "name": "신라섬유",
+        "volume": "3897",
+        "tradingAmount": "7151903",
+        "marketCapitalization": "9036100388",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

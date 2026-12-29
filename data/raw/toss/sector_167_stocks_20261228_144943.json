@@ -1,0 +1,86 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "039830",
+        "name": "오로라",
+        "volume": "65181",
+        "tradingAmount": "1278695500",
+        "marketCapitalization": "211598417400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "037270",
+        "name": "YG PLUS",
+        "volume": "163783",
+        "tradingAmount": "511827179",
+        "marketCapitalization": "197992272100",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "403850",
+        "name": "더핑크퐁컴퍼니",
+        "volume": "31728",
+        "tradingAmount": "380496495",
+        "marketCapitalization": "167973941360",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "419530",
+        "name": "SAMG엔터",
+        "volume": "18200",
+        "tradingAmount": "293542135",
+        "marketCapitalization": "165358859400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "473980",
+        "name": "노머스",
+        "volume": "37429",
+        "tradingAmount": "412475580",
+        "marketCapitalization": "121886822400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "048910",
+        "name": "대원미디어",
+        "volume": "133720",
+        "tradingAmount": "1036832815",
+        "marketCapitalization": "100883146920",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "317530",
+        "name": "에피소드컴퍼니",
+        "volume": "13427",
+        "tradingAmount": "40226070",
+        "marketCapitalization": "68746378150",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "900270",
+        "name": "헝셩그룹",
+        "volume": "61836",
+        "tradingAmount": "83627209",
+        "marketCapitalization": "44901434561",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "369370",
+        "name": "블리츠웨이엔터테인먼트",
+        "volume": "11475",
+        "tradingAmount": "30975485",
+        "marketCapitalization": "27080447130",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "066910",
+        "name": "손오공",
+        "volume": "73858",
+        "tradingAmount": "97117635",
+        "marketCapitalization": "20541153720",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:50+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "312",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "312",
+    "thema_nm": "곡물가공품_설탕/밀가루/유지",
+    "stk_num": "6",
+    "flu_sig": "2",
+    "flu_rt": "+0.84",
+    "rising_stk_num": "4",
+    "fall_stk_num": "1",
+    "dt_prft_rt": "+5.83",
+    "main_stk": "사조동아원, 한탑"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 6,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 6,
+  "rows": [
+    {
+      "stk_cd": "008040",
+      "stk_nm": "사조동아원",
+      "cur_prc": "+6580",
+      "flu_sig": "2",
+      "pred_pre": "+140",
+      "flu_rt": "+2.17",
+      "acc_trde_qty": "2158",
+      "sel_bid": "+6580",
+      "sel_req": "12",
+      "buy_bid": "+6570",
+      "buy_req": "3",
+      "dt_prft_rt_n": "+4.94"
+    },
+    {
+      "stk_cd": "002680",
+      "stk_nm": "한탑",
+      "cur_prc": "+3345",
+      "flu_sig": "2",
+      "pred_pre": "+55",
+      "flu_rt": "+1.67",
+      "acc_trde_qty": "17771",
+      "sel_bid": "+3345",
+      "sel_req": "16",
+      "buy_bid": "+3315",
+      "buy_req": "10",
+      "dt_prft_rt_n": "+1.21"
+    },
+    {
+      "stk_cd": "001130",
+      "stk_nm": "대한제분",
+      "cur_prc": "+10710",
+      "flu_sig": "2",
+      "pred_pre": "+110",
+      "flu_rt": "+1.04",
+      "acc_trde_qty": "3964",
+      "sel_bid": "+10720",
+      "sel_req": "3",
+      "buy_bid": "+10710",
+      "buy_req": "314",
+      "dt_prft_rt_n": "+4.18"
+    },
+    {
+      "stk_cd": "097950",
+      "stk_nm": "CJ제일제당",
+      "cur_prc": "+192000",
+      "flu_sig": "2",
+      "pred_pre": "+400",
+      "flu_rt": "+0.21",
+      "acc_trde_qty": "24002",
+      "sel_bid": "+192200",
+      "sel_req": "151",
+      "buy_bid": "+192000",
+      "buy_req": "291",
+      "dt_prft_rt_n": "-0.16"
+    },
+    {
+      "stk_cd": "001790",
+      "stk_nm": "대한제당",
+      "cur_prc": "2880",
+      "flu_sig": "3",
+      "pred_pre": "0",
+      "flu_rt": "0.00",
+      "acc_trde_qty": "26942",
+      "sel_bid": "2880",
+      "sel_req": "3757",
+      "buy_bid": "-2875",
+      "buy_req": "539",
+      "dt_prft_rt_n": "+1.23"
+    },
+    {
+      "stk_cd": "145990",
+      "stk_nm": "삼양사",
+      "cur_prc": "-43650",
+      "flu_sig": "5",
+      "pred_pre": "-50",
+      "flu_rt": "-0.11",
+      "acc_trde_qty": "2982",
+      "sel_bid": "43700",
+      "sel_req": "3",
+      "buy_bid": "-43650",
+      "buy_req": "1",
+      "dt_prft_rt_n": "+4.55"
+    }
+  ]
+}

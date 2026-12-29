@@ -1,0 +1,30 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "097950",
+        "name": "CJ제일제당",
+        "volume": "17326",
+        "tradingAmount": "3206574250",
+        "marketCapitalization": "2936137494900",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "145990",
+        "name": "삼양사",
+        "volume": "1244",
+        "tradingAmount": "57466250",
+        "marketCapitalization": "481908765000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001790",
+        "name": "대한제당",
+        "volume": "71357",
+        "tradingAmount": "204017758",
+        "marketCapitalization": "260375667750",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

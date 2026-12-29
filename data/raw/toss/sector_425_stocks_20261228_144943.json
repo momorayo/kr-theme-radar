@@ -1,0 +1,30 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "002960",
+        "name": "한국쉘석유",
+        "volume": "2028",
+        "tradingAmount": "914460500",
+        "marketCapitalization": "579800000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "003650",
+        "name": "미창석유",
+        "volume": "1705",
+        "tradingAmount": "186971900",
+        "marketCapitalization": "187884576000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "014530",
+        "name": "극동유화",
+        "volume": "70731",
+        "tradingAmount": "216626809",
+        "marketCapitalization": "107049119400",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

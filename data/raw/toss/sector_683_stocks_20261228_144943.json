@@ -1,0 +1,230 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "003670",
+        "name": "포스코퓨처엠",
+        "volume": "240141",
+        "tradingAmount": "41088344800",
+        "marketCapitalization": "14996332692000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "247540",
+        "name": "에코프로비엠",
+        "volume": "261376",
+        "tradingAmount": "25266295400",
+        "marketCapitalization": "10148300140800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "086520",
+        "name": "에코프로",
+        "volume": "325681",
+        "tradingAmount": "22363872750",
+        "marketCapitalization": "9259933566400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "011790",
+        "name": "SKC",
+        "volume": "89731",
+        "tradingAmount": "5909377600",
+        "marketCapitalization": "3288367157400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "066970",
+        "name": "엘앤에프",
+        "volume": "185083",
+        "tradingAmount": "12510873200",
+        "marketCapitalization": "2792331165350",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "011780",
+        "name": "금호석유화학",
+        "volume": "125534",
+        "tradingAmount": "13915518700",
+        "marketCapitalization": "2730641225600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "457190",
+        "name": "이수스페셜티케미컬",
+        "volume": "164112",
+        "tradingAmount": "14013852300",
+        "marketCapitalization": "2553494684000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "020150",
+        "name": "롯데에너지머티리얼즈",
+        "volume": "140586",
+        "tradingAmount": "6372716725",
+        "marketCapitalization": "2327644830350",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "450080",
+        "name": "에코프로머티",
+        "volume": "158040",
+        "tradingAmount": "4715439550",
+        "marketCapitalization": "2089009165000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "014680",
+        "name": "한솔케미칼",
+        "volume": "23648",
+        "tradingAmount": "4289951300",
+        "marketCapitalization": "1972070377200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "357780",
+        "name": "솔브레인",
+        "volume": "13589",
+        "tradingAmount": "3079716500",
+        "marketCapitalization": "1800738029000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "078600",
+        "name": "대주전자재료",
+        "volume": "193765",
+        "tradingAmount": "20069489600",
+        "marketCapitalization": "1553139248200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "005070",
+        "name": "코스모신소재",
+        "volume": "71166",
+        "tradingAmount": "2333021275",
+        "marketCapitalization": "1102723757200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "121600",
+        "name": "나노신소재",
+        "volume": "323547",
+        "tradingAmount": "27939172000",
+        "marketCapitalization": "953229431700",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "093370",
+        "name": "후성",
+        "volume": "662408",
+        "tradingAmount": "5699451035",
+        "marketCapitalization": "922576015940",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "361610",
+        "name": "SK아이이테크놀로지",
+        "volume": "38441",
+        "tradingAmount": "414556410",
+        "marketCapitalization": "880847067000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "036830",
+        "name": "솔브레인홀딩스",
+        "volume": "17780",
+        "tradingAmount": "685520550",
+        "marketCapitalization": "805806453300",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "033790",
+        "name": "피노",
+        "volume": "681523",
+        "tradingAmount": "4396528675",
+        "marketCapitalization": "588328598520",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001530",
+        "name": "DI동일",
+        "volume": "11716",
+        "tradingAmount": "305219700",
+        "marketCapitalization": "539489456400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "336370",
+        "name": "솔루스첨단소재",
+        "volume": "129706",
+        "tradingAmount": "726850705",
+        "marketCapitalization": "414625900476",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "278280",
+        "name": "천보",
+        "volume": "22101",
+        "tradingAmount": "554590200",
+        "marketCapitalization": "300811763750",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "005420",
+        "name": "코스모화학",
+        "volume": "52500",
+        "tradingAmount": "409807005",
+        "marketCapitalization": "299200096120",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "025900",
+        "name": "동화기업",
+        "volume": "61008",
+        "tradingAmount": "265043585",
+        "marketCapitalization": "220176976175",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "220260",
+        "name": "켐트로스",
+        "volume": "168326",
+        "tradingAmount": "661069105",
+        "marketCapitalization": "128288220000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "418550",
+        "name": "제이오",
+        "volume": "16828",
+        "tradingAmount": "65619535",
+        "marketCapitalization": "126469808350",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "393890",
+        "name": "더블유씨피",
+        "volume": "1880429",
+        "tradingAmount": "6135353018",
+        "marketCapitalization": "122253504020",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "125210",
+        "name": "아모그린텍",
+        "volume": "113133",
+        "tradingAmount": "768675755",
+        "marketCapitalization": "109703653500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "029480",
+        "name": "광무",
+        "volume": "62332",
+        "tradingAmount": "73930971",
+        "marketCapitalization": "71304643608",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "000120",
+        "name": "CJ대한통운",
+        "volume": "39933",
+        "tradingAmount": "2856157600",
+        "marketCapitalization": "1637926299200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "002320",
+        "name": "한진",
+        "volume": "23496",
+        "tradingAmount": "471214055",
+        "marketCapitalization": "319081143600",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

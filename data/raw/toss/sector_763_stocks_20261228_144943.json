@@ -1,0 +1,22 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "236200",
+        "name": "슈프리마",
+        "volume": "45691",
+        "tradingAmount": "3200250200",
+        "marketCapitalization": "500755529800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "192650",
+        "name": "드림텍",
+        "volume": "166585",
+        "tradingAmount": "1032706390",
+        "marketCapitalization": "417063627570",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

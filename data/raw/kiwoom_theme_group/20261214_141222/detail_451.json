@@ -1,0 +1,73 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-14T14:12:41+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "451",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "451",
+    "thema_nm": "컴퓨터전화통합(CTI)",
+    "stk_num": "3",
+    "flu_sig": "2",
+    "flu_rt": "+0.66",
+    "rising_stk_num": "3",
+    "fall_stk_num": "0",
+    "dt_prft_rt": "+3.14",
+    "main_stk": "KTis, KTcs"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 3,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 3,
+  "rows": [
+    {
+      "stk_cd": "058860",
+      "stk_nm": "KTis",
+      "cur_prc": "+2740",
+      "flu_sig": "2",
+      "pred_pre": "+30",
+      "flu_rt": "+1.11",
+      "acc_trde_qty": "50092",
+      "sel_bid": "+2745",
+      "sel_req": "32",
+      "buy_bid": "+2735",
+      "buy_req": "879",
+      "dt_prft_rt_n": "+0.18"
+    },
+    {
+      "stk_cd": "058850",
+      "stk_nm": "KTcs",
+      "cur_prc": "+2495",
+      "flu_sig": "2",
+      "pred_pre": "+15",
+      "flu_rt": "+0.60",
+      "acc_trde_qty": "289041",
+      "sel_bid": "+2500",
+      "sel_req": "1058",
+      "buy_bid": "+2495",
+      "buy_req": "936",
+      "dt_prft_rt_n": "-0.40"
+    },
+    {
+      "stk_cd": "094280",
+      "stk_nm": "효성ITX",
+      "cur_prc": "+11430",
+      "flu_sig": "2",
+      "pred_pre": "+30",
+      "flu_rt": "+0.26",
+      "acc_trde_qty": "2211",
+      "sel_bid": "+11440",
+      "sel_req": "7",
+      "buy_bid": "+11430",
+      "buy_req": "14",
+      "dt_prft_rt_n": "+0.09"
+    }
+  ]
+}

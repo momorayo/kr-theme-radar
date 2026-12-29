@@ -1,0 +1,115 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T16:24:18+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "150",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "150",
+    "thema_nm": "합성수지",
+    "stk_num": "6",
+    "flu_sig": "5",
+    "flu_rt": "-0.29",
+    "rising_stk_num": "1",
+    "fall_stk_num": "5",
+    "dt_prft_rt": "+17.84",
+    "main_stk": "LG화학, DL"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 6,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 6,
+  "rows": [
+    {
+      "stk_cd": "051910",
+      "stk_nm": "LG화학",
+      "cur_prc": "+257000",
+      "flu_sig": "2",
+      "pred_pre": "+9500",
+      "flu_rt": "+3.84",
+      "acc_trde_qty": "313091",
+      "sel_bid": "+257000",
+      "sel_req": "35",
+      "buy_bid": "+256500",
+      "buy_req": "105",
+      "dt_prft_rt_n": "+13.97"
+    },
+    {
+      "stk_cd": "000210",
+      "stk_nm": "DL",
+      "cur_prc": "-50600",
+      "flu_sig": "5",
+      "pred_pre": "-400",
+      "flu_rt": "-0.78",
+      "acc_trde_qty": "127777",
+      "sel_bid": "-50900",
+      "sel_req": "2",
+      "buy_bid": "-50600",
+      "buy_req": "8",
+      "dt_prft_rt_n": "+7.32"
+    },
+    {
+      "stk_cd": "011170",
+      "stk_nm": "롯데케미칼",
+      "cur_prc": "-49200",
+      "flu_sig": "5",
+      "pred_pre": "-500",
+      "flu_rt": "-1.01",
+      "acc_trde_qty": "58837",
+      "sel_bid": "-49400",
+      "sel_req": "4",
+      "buy_bid": "-49100",
+      "buy_req": "101",
+      "dt_prft_rt_n": "+7.89"
+    },
+    {
+      "stk_cd": "006650",
+      "stk_nm": "대한유화",
+      "cur_prc": "-87400",
+      "flu_sig": "5",
+      "pred_pre": "-900",
+      "flu_rt": "-1.02",
+      "acc_trde_qty": "16829",
+      "sel_bid": "+88600",
+      "sel_req": "1",
+      "buy_bid": "-86700",
+      "buy_req": "18",
+      "dt_prft_rt_n": "+8.30"
+    },
+    {
+      "stk_cd": "009830",
+      "stk_nm": "한화솔루션",
+      "cur_prc": "-23000",
+      "flu_sig": "5",
+      "pred_pre": "-300",
+      "flu_rt": "-1.29",
+      "acc_trde_qty": "1019454",
+      "sel_bid": "-23000",
+      "sel_req": "68",
+      "buy_bid": "-22950",
+      "buy_req": "1335",
+      "dt_prft_rt_n": "+2.22"
+    },
+    {
+      "stk_cd": "011780",
+      "stk_nm": "금호석유화학",
+      "cur_prc": "-99800",
+      "flu_sig": "5",
+      "pred_pre": "-1500",
+      "flu_rt": "-1.48",
+      "acc_trde_qty": "32288",
+      "sel_bid": "-100400",
+      "sel_req": "18",
+      "buy_bid": "-99900",
+      "buy_req": "1",
+      "dt_prft_rt_n": "+3.63"
+    }
+  ]
+}

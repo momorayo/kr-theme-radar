@@ -1,0 +1,101 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T16:24:38+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "353",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "353",
+    "thema_nm": "U-헬스케어",
+    "stk_num": "5",
+    "flu_sig": "2",
+    "flu_rt": "+0.64",
+    "rising_stk_num": "4",
+    "fall_stk_num": "1",
+    "dt_prft_rt": "+9.89",
+    "main_stk": "씨유메디칼, GC메디아이"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 5,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 5,
+  "rows": [
+    {
+      "stk_cd": "115480",
+      "stk_nm": "씨유메디칼",
+      "cur_prc": "+1993",
+      "flu_sig": "2",
+      "pred_pre": "+75",
+      "flu_rt": "+3.91",
+      "acc_trde_qty": "10856",
+      "sel_bid": "+1986",
+      "sel_req": "17",
+      "buy_bid": "-1875",
+      "buy_req": "72",
+      "dt_prft_rt_n": "+6.98"
+    },
+    {
+      "stk_cd": "032620",
+      "stk_nm": "GC메디아이",
+      "cur_prc": "+3100",
+      "flu_sig": "2",
+      "pred_pre": "+60",
+      "flu_rt": "+1.97",
+      "acc_trde_qty": "69961",
+      "sel_bid": "+3100",
+      "sel_req": "802",
+      "buy_bid": "-3030",
+      "buy_req": "11",
+      "dt_prft_rt_n": "+2.99"
+    },
+    {
+      "stk_cd": "054950",
+      "stk_nm": "제이브이엠",
+      "cur_prc": "+28050",
+      "flu_sig": "2",
+      "pred_pre": "+300",
+      "flu_rt": "+1.08",
+      "acc_trde_qty": "21500",
+      "sel_bid": "+28100",
+      "sel_req": "11",
+      "buy_bid": "+28000",
+      "buy_req": "5",
+      "dt_prft_rt_n": "+1.45"
+    },
+    {
+      "stk_cd": "032850",
+      "stk_nm": "비트컴퓨터",
+      "cur_prc": "+4180",
+      "flu_sig": "2",
+      "pred_pre": "+35",
+      "flu_rt": "+0.84",
+      "acc_trde_qty": "80445",
+      "sel_bid": "+4215",
+      "sel_req": "1",
+      "buy_bid": "+4180",
+      "buy_req": "1",
+      "dt_prft_rt_n": "+6.09"
+    },
+    {
+      "stk_cd": "071200",
+      "stk_nm": "인피니트헬스케어",
+      "cur_prc": "-9740",
+      "flu_sig": "5",
+      "pred_pre": "-470",
+      "flu_rt": "-4.60",
+      "acc_trde_qty": "43978",
+      "sel_bid": "-9740",
+      "sel_req": "16",
+      "buy_bid": "-9660",
+      "buy_req": "63",
+      "dt_prft_rt_n": "-4.60"
+    }
+  ]
+}

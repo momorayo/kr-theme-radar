@@ -1,0 +1,102 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "092200",
+        "name": "디아이씨",
+        "volume": "2615535",
+        "tradingAmount": "20242775775",
+        "marketCapitalization": "279608811110",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "012210",
+        "name": "삼미금속",
+        "volume": "1811737",
+        "tradingAmount": "17067891475",
+        "marketCapitalization": "217376389970",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "036890",
+        "name": "진성티이씨",
+        "volume": "75062",
+        "tradingAmount": "677741810",
+        "marketCapitalization": "202479805370",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "102260",
+        "name": "동성케미컬",
+        "volume": "19959",
+        "tradingAmount": "69981425",
+        "marketCapitalization": "175439017350",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "015230",
+        "name": "대창단조",
+        "volume": "15017",
+        "tradingAmount": "87705895",
+        "marketCapitalization": "161504539000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "101170",
+        "name": "우림피티에스",
+        "volume": "132215",
+        "tradingAmount": "1323633550",
+        "marketCapitalization": "133650000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "210540",
+        "name": "디와이파워",
+        "volume": "18907",
+        "tradingAmount": "187022430",
+        "marketCapitalization": "110196245840",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "017550",
+        "name": "수산세보틱스",
+        "volume": "72482",
+        "tradingAmount": "115448762",
+        "marketCapitalization": "100836994080",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "109860",
+        "name": "동일금속",
+        "volume": "234",
+        "tradingAmount": "1661520",
+        "marketCapitalization": "61770000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "010240",
+        "name": "흥국",
+        "volume": "15370",
+        "tradingAmount": "77620390",
+        "marketCapitalization": "58344861720",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "317850",
+        "name": "대모",
+        "volume": "57724",
+        "tradingAmount": "289174840",
+        "marketCapitalization": "42787518800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "053160",
+        "name": "프리엠스",
+        "volume": "1828",
+        "tradingAmount": "12936180",
+        "marketCapitalization": "42180000000",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

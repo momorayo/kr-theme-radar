@@ -1,0 +1,101 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T16:24:19+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "410",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "410",
+    "thema_nm": "창투",
+    "stk_num": "5",
+    "flu_sig": "2",
+    "flu_rt": "+1.10",
+    "rising_stk_num": "3",
+    "fall_stk_num": "2",
+    "dt_prft_rt": "+17.11",
+    "main_stk": "SBI인베스트먼트, 스틱인베스트먼트"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 5,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 5,
+  "rows": [
+    {
+      "stk_cd": "019550",
+      "stk_nm": "SBI인베스트먼트",
+      "cur_prc": "+589",
+      "flu_sig": "2",
+      "pred_pre": "+35",
+      "flu_rt": "+6.32",
+      "acc_trde_qty": "535337",
+      "sel_bid": "+590",
+      "sel_req": "5159",
+      "buy_bid": "+589",
+      "buy_req": "8502",
+      "dt_prft_rt_n": "+10.92"
+    },
+    {
+      "stk_cd": "026890",
+      "stk_nm": "스틱인베스트먼트",
+      "cur_prc": "+7170",
+      "flu_sig": "2",
+      "pred_pre": "+140",
+      "flu_rt": "+1.99",
+      "acc_trde_qty": "17519",
+      "sel_bid": "+7140",
+      "sel_req": "1",
+      "buy_bid": "+7120",
+      "buy_req": "1",
+      "dt_prft_rt_n": "+1.70"
+    },
+    {
+      "stk_cd": "021080",
+      "stk_nm": "에이티넘인베스트",
+      "cur_prc": "+1705",
+      "flu_sig": "2",
+      "pred_pre": "+1",
+      "flu_rt": "+0.06",
+      "acc_trde_qty": "128265",
+      "sel_bid": "+1705",
+      "sel_req": "48",
+      "buy_bid": "-1700",
+      "buy_req": "5",
+      "dt_prft_rt_n": "+4.09"
+    },
+    {
+      "stk_cd": "030210",
+      "stk_nm": "다올투자증권",
+      "cur_prc": "-4140",
+      "flu_sig": "5",
+      "pred_pre": "-55",
+      "flu_rt": "-1.31",
+      "acc_trde_qty": "491877",
+      "sel_bid": "-4140",
+      "sel_req": "2118",
+      "buy_bid": "-4115",
+      "buy_req": "125",
+      "dt_prft_rt_n": "-5.59"
+    },
+    {
+      "stk_cd": "071050",
+      "stk_nm": "한국금융지주",
+      "cur_prc": "-150500",
+      "flu_sig": "5",
+      "pred_pre": "-2400",
+      "flu_rt": "-1.57",
+      "acc_trde_qty": "220305",
+      "sel_bid": "-151000",
+      "sel_req": "1",
+      "buy_bid": "-150200",
+      "buy_req": "234",
+      "dt_prft_rt_n": "-2.78"
+    }
+  ]
+}

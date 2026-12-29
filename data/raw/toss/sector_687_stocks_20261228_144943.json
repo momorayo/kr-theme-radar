@@ -1,0 +1,38 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "365340",
+        "name": "성일하이텍",
+        "volume": "52524",
+        "tradingAmount": "916425900",
+        "marketCapitalization": "232321647700",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "017860",
+        "name": "DS단석",
+        "volume": "38698",
+        "tradingAmount": "321467530",
+        "marketCapitalization": "144759798800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "493330",
+        "name": "지에프아이",
+        "volume": "119132",
+        "tradingAmount": "1189987090",
+        "marketCapitalization": "76696954020",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "107600",
+        "name": "새빗켐",
+        "volume": "33362",
+        "tradingAmount": "234752280",
+        "marketCapitalization": "39267875300",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

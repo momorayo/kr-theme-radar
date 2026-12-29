@@ -1,0 +1,102 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "005930",
+        "name": "삼성전자",
+        "volume": "11805847",
+        "tradingAmount": "2132155828400",
+        "marketCapitalization": "1200758998382300",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "066570",
+        "name": "LG전자",
+        "volume": "553284",
+        "tradingAmount": "95171029650",
+        "marketCapitalization": "29897264219400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "021240",
+        "name": "코웨이",
+        "volume": "45652",
+        "tradingAmount": "4357808050",
+        "marketCapitalization": "6697311191500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "192400",
+        "name": "쿠쿠홀딩스",
+        "volume": "10903",
+        "tradingAmount": "298837000",
+        "marketCapitalization": "979738196750",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "284740",
+        "name": "쿠쿠홈시스",
+        "volume": "16673",
+        "tradingAmount": "377428675",
+        "marketCapitalization": "512692990500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "352090",
+        "name": "스톰테크",
+        "volume": "78379",
+        "tradingAmount": "300003525",
+        "marketCapitalization": "103998502260",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "014470",
+        "name": "부방",
+        "volume": "67208",
+        "tradingAmount": "72561200",
+        "marketCapitalization": "59194128543",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "256150",
+        "name": "한독크린텍",
+        "volume": "1145",
+        "tradingAmount": "5626620",
+        "marketCapitalization": "40147200000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "066130",
+        "name": "하츠",
+        "volume": "4189",
+        "tradingAmount": "11228230",
+        "marketCapitalization": "34240000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "317870",
+        "name": "엔바이오니아",
+        "volume": "2736",
+        "tradingAmount": "8576845",
+        "marketCapitalization": "28824577700",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "376180",
+        "name": "피코그램",
+        "volume": "12138",
+        "tradingAmount": "14078904",
+        "marketCapitalization": "21716414460",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "024940",
+        "name": "PN풍년",
+        "volume": "8901",
+        "tradingAmount": "13936370",
+        "marketCapitalization": "15740000000",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

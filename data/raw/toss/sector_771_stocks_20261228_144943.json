@@ -1,0 +1,102 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "005490",
+        "name": "POSCO홀딩스",
+        "volume": "138940",
+        "tradingAmount": "38814169750",
+        "marketCapitalization": "22108386033000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "004020",
+        "name": "현대제철",
+        "volume": "397664",
+        "tradingAmount": "12593129475",
+        "marketCapitalization": "4210214516750",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "016380",
+        "name": "KG스틸",
+        "volume": "335227",
+        "tradingAmount": "1481966765",
+        "marketCapitalization": "446539725105",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001230",
+        "name": "동국홀딩스",
+        "volume": "317789",
+        "tradingAmount": "693696662",
+        "marketCapitalization": "348337281600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "002710",
+        "name": "TCC스틸",
+        "volume": "37196",
+        "tradingAmount": "361523720",
+        "marketCapitalization": "256369956660",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "058430",
+        "name": "포스코스틸리온",
+        "volume": "97858",
+        "tradingAmount": "398448123",
+        "marketCapitalization": "247200000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "005160",
+        "name": "동국산업",
+        "volume": "63581",
+        "tradingAmount": "189559068",
+        "marketCapitalization": "161377333950",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "024090",
+        "name": "디씨엠",
+        "volume": "1835",
+        "tradingAmount": "23682090",
+        "marketCapitalization": "149454000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "024800",
+        "name": "유성티엔에스",
+        "volume": "37449",
+        "tradingAmount": "127645580",
+        "marketCapitalization": "120823019100",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "139990",
+        "name": "아주스틸",
+        "volume": "4976",
+        "tradingAmount": "10285591",
+        "marketCapitalization": "80223706980",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "100130",
+        "name": "동국S&C",
+        "volume": "57021",
+        "tradingAmount": "70615806",
+        "marketCapitalization": "72057323000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "002220",
+        "name": "한일철강",
+        "volume": "106949",
+        "tradingAmount": "260987383",
+        "marketCapitalization": "65809238900",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

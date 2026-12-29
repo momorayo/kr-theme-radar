@@ -1,0 +1,30 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "055550",
+        "name": "신한지주",
+        "volume": "359613",
+        "tradingAmount": "31159227400",
+        "marketCapitalization": "39764117005700",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "030200",
+        "name": "KT",
+        "volume": "173416",
+        "tradingAmount": "8212235025",
+        "marketCapitalization": "11996232206000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "029780",
+        "name": "삼성카드",
+        "volume": "37091",
+        "tradingAmount": "1639278950",
+        "marketCapitalization": "5155720649500",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "475560",
+        "name": "더본코리아",
+        "volume": "6923",
+        "tradingAmount": "94818050",
+        "marketCapitalization": "206998461200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "339770",
+        "name": "교촌에프앤비",
+        "volume": "43852",
+        "tradingAmount": "178943227",
+        "marketCapitalization": "204607002600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "072870",
+        "name": "메가스터디",
+        "volume": "33005",
+        "tradingAmount": "422964450",
+        "marketCapitalization": "153541951920",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "047820",
+        "name": "초록뱀미디어",
+        "volume": "25641",
+        "tradingAmount": "64434270",
+        "marketCapitalization": "63091139400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "131100",
+        "name": "티엔엔터테인먼트",
+        "volume": "970",
+        "tradingAmount": "2922089",
+        "marketCapitalization": "19606005760",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "065150",
+        "name": "대산F&B",
+        "volume": "5514",
+        "tradingAmount": "5486180",
+        "marketCapitalization": "16145437120",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

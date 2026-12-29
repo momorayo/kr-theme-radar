@@ -1,0 +1,30 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "475580",
+        "name": "에이럭스",
+        "volume": "101170",
+        "tradingAmount": "666559560",
+        "marketCapitalization": "88561850000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "417030",
+        "name": "니어스랩",
+        "volume": "61945",
+        "tradingAmount": "540774095",
+        "marketCapitalization": "48997924950",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "047080",
+        "name": "한빛소프트",
+        "volume": "25554",
+        "tradingAmount": "27266993",
+        "marketCapitalization": "26857795684",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

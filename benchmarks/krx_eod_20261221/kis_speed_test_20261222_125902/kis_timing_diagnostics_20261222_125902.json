@@ -1,0 +1,777 @@
+{
+  "measurement_note": "wait, request/response, post-response processing, checkpoint save, and logging are measured separately",
+  "request_timing": [
+    {
+      "symbol": "000020",
+      "wait_elapsed_ms": 0.0,
+      "request_elapsed_ms": 29.243,
+      "post_response_processing_ms": 0.477,
+      "cycle_elapsed_ms": 29.723
+    },
+    {
+      "symbol": "000040",
+      "wait_elapsed_ms": 170.407,
+      "request_elapsed_ms": 22.812,
+      "post_response_processing_ms": 0.065,
+      "cycle_elapsed_ms": 193.288
+    },
+    {
+      "symbol": "000050",
+      "wait_elapsed_ms": 178.326,
+      "request_elapsed_ms": 27.846,
+      "post_response_processing_ms": 0.054,
+      "cycle_elapsed_ms": 206.229
+    },
+    {
+      "symbol": "000070",
+      "wait_elapsed_ms": 172.029,
+      "request_elapsed_ms": 32.478,
+      "post_response_processing_ms": 0.057,
+      "cycle_elapsed_ms": 204.568
+    },
+    {
+      "symbol": "000080",
+      "wait_elapsed_ms": 167.815,
+      "request_elapsed_ms": 32.082,
+      "post_response_processing_ms": 0.054,
+      "cycle_elapsed_ms": 199.955
+    },
+    {
+      "symbol": "000100",
+      "wait_elapsed_ms": 167.807,
+      "request_elapsed_ms": 26.476,
+      "post_response_processing_ms": 0.09,
+      "cycle_elapsed_ms": 194.378
+    },
+    {
+      "symbol": "000120",
+      "wait_elapsed_ms": 173.278,
+      "request_elapsed_ms": 28.096,
+      "post_response_processing_ms": 0.055,
+      "cycle_elapsed_ms": 201.433
+    },
+    {
+      "symbol": "000140",
+      "wait_elapsed_ms": 172.19,
+      "request_elapsed_ms": 27.359,
+      "post_response_processing_ms": 0.059,
+      "cycle_elapsed_ms": 199.612
+    },
+    {
+      "symbol": "000150",
+      "wait_elapsed_ms": 172.384,
+      "request_elapsed_ms": 29.042,
+      "post_response_processing_ms": 0.055,
+      "cycle_elapsed_ms": 201.485
+    },
+    {
+      "symbol": "000180",
+      "wait_elapsed_ms": 171.229,
+      "request_elapsed_ms": 32.678,
+      "post_response_processing_ms": 0.061,
+      "cycle_elapsed_ms": 203.972
+    },
+    {
+      "symbol": "000210",
+      "wait_elapsed_ms": 167.553,
+      "request_elapsed_ms": 17.279,
+      "post_response_processing_ms": 0.053,
+      "cycle_elapsed_ms": 184.89
+    },
+    {
+      "symbol": "000220",
+      "wait_elapsed_ms": 182.611,
+      "request_elapsed_ms": 23.666,
+      "post_response_processing_ms": 0.089,
+      "cycle_elapsed_ms": 206.371
+    },
+    {
+      "symbol": "000230",
+      "wait_elapsed_ms": 176.075,
+      "request_elapsed_ms": 25.758,
+      "post_response_processing_ms": 0.054,
+      "cycle_elapsed_ms": 201.891
+    },
+    {
+      "symbol": "000240",
+      "wait_elapsed_ms": 174.466,
+      "request_elapsed_ms": 22.335,
+      "post_response_processing_ms": 0.054,
+      "cycle_elapsed_ms": 196.859
+    },
+    {
+      "symbol": "000250",
+      "wait_elapsed_ms": 177.544,
+      "request_elapsed_ms": 29.825,
+      "post_response_processing_ms": 0.057,
+      "cycle_elapsed_ms": 207.431
+    },
+    {
+      "symbol": "000270",
+      "wait_elapsed_ms": 170.045,
+      "request_elapsed_ms": 19.741,
+      "post_response_processing_ms": 0.059,
+      "cycle_elapsed_ms": 189.85
+    },
+    {
+      "symbol": "000320",
+      "wait_elapsed_ms": 180.143,
+      "request_elapsed_ms": 47.739,
+      "post_response_processing_ms": 0.057,
+      "cycle_elapsed_ms": 227.943
+    },
+    {
+      "symbol": "000370",
+      "wait_elapsed_ms": 152.139,
+      "request_elapsed_ms": 22.422,
+      "post_response_processing_ms": 0.06,
+      "cycle_elapsed_ms": 174.625
+    },
+    {
+      "symbol": "000390",
+      "wait_elapsed_ms": 177.458,
+      "request_elapsed_ms": 31.696,
+      "post_response_processing_ms": 0.064,
+      "cycle_elapsed_ms": 209.222
+    },
+    {
+      "symbol": "000400",
+      "wait_elapsed_ms": 168.906,
+      "request_elapsed_ms": 23.567,
+      "post_response_processing_ms": 0.059,
+      "cycle_elapsed_ms": 192.536
+    },
+    {
+      "symbol": "000430",
+      "wait_elapsed_ms": 176.286,
+      "request_elapsed_ms": 30.894,
+      "post_response_processing_ms": 0.054,
+      "cycle_elapsed_ms": 207.238
+    },
+    {
+      "symbol": "000440",
+      "wait_elapsed_ms": 168.98,
+      "request_elapsed_ms": 29.886,
+      "post_response_processing_ms": 0.064,
+      "cycle_elapsed_ms": 198.934
+    },
+    {
+      "symbol": "000480",
+      "wait_elapsed_ms": 170.329,
+      "request_elapsed_ms": 19.672,
+      "post_response_processing_ms": 0.055,
+      "cycle_elapsed_ms": 190.061
+    },
+    {
+      "symbol": "000490",
+      "wait_elapsed_ms": 180.818,
+      "request_elapsed_ms": 27.82,
+      "post_response_processing_ms": 0.067,
+      "cycle_elapsed_ms": 208.709
+    },
+    {
+      "symbol": "000500",
+      "wait_elapsed_ms": 172.057,
+      "request_elapsed_ms": 25.479,
+      "post_response_processing_ms": 0.058,
+      "cycle_elapsed_ms": 197.597
+    },
+    {
+      "symbol": "000520",
+      "wait_elapsed_ms": 174.404,
+      "request_elapsed_ms": 43.409,
+      "post_response_processing_ms": 0.059,
+      "cycle_elapsed_ms": 217.875
+    },
+    {
+      "symbol": "000540",
+      "wait_elapsed_ms": 157.286,
+      "request_elapsed_ms": 22.184,
+      "post_response_processing_ms": 0.084,
+      "cycle_elapsed_ms": 179.558
+    },
+    {
+      "symbol": "000590",
+      "wait_elapsed_ms": 177.599,
+      "request_elapsed_ms": 22.197,
+      "post_response_processing_ms": 0.055,
+      "cycle_elapsed_ms": 199.857
+    },
+    {
+      "symbol": "000640",
+      "wait_elapsed_ms": 177.69,
+      "request_elapsed_ms": 29.991,
+      "post_response_processing_ms": 0.053,
+      "cycle_elapsed_ms": 207.738
+    },
+    {
+      "symbol": "000650",
+      "wait_elapsed_ms": 169.884,
+      "request_elapsed_ms": 20.913,
+      "post_response_processing_ms": 0.066,
+      "cycle_elapsed_ms": 190.867
+    },
+    {
+      "symbol": "000660",
+      "wait_elapsed_ms": 179.34,
+      "request_elapsed_ms": 48.703,
+      "post_response_processing_ms": 0.057,
+      "cycle_elapsed_ms": 228.105
+    },
+    {
+      "symbol": "000670",
+      "wait_elapsed_ms": 152.128,
+      "request_elapsed_ms": 41.678,
+      "post_response_processing_ms": 0.056,
+      "cycle_elapsed_ms": 193.866
+    },
+    {
+      "symbol": "000680",
+      "wait_elapsed_ms": 158.202,
+      "request_elapsed_ms": 23.108,
+      "post_response_processing_ms": 0.055,
+      "cycle_elapsed_ms": 181.368
+    },
+    {
+      "symbol": "000700",
+      "wait_elapsed_ms": 177.554,
+      "request_elapsed_ms": 15.032,
+      "post_response_processing_ms": 0.055,
+      "cycle_elapsed_ms": 192.645
+    },
+    {
+      "symbol": "000720",
+      "wait_elapsed_ms": 185.811,
+      "request_elapsed_ms": 17.051,
+      "post_response_processing_ms": 0.068,
+      "cycle_elapsed_ms": 202.935
+    },
+    {
+      "symbol": "000760",
+      "wait_elapsed_ms": 182.757,
+      "request_elapsed_ms": 19.236,
+      "post_response_processing_ms": 0.056,
+      "cycle_elapsed_ms": 202.054
+    },
+    {
+      "symbol": "000810",
+      "wait_elapsed_ms": 180.641,
+      "request_elapsed_ms": 14.666,
+      "post_response_processing_ms": 0.052,
+      "cycle_elapsed_ms": 195.364
+    },
+    {
+      "symbol": "000850",
+      "wait_elapsed_ms": 186.084,
+      "request_elapsed_ms": 18.124,
+      "post_response_processing_ms": 0.053,
+      "cycle_elapsed_ms": 204.265
+    },
+    {
+      "symbol": "000860",
+      "wait_elapsed_ms": 182.296,
+      "request_elapsed_ms": 20.637,
+      "post_response_processing_ms": 0.051,
+      "cycle_elapsed_ms": 202.988
+    },
+    {
+      "symbol": "000880",
+      "wait_elapsed_ms": 180.135,
+      "request_elapsed_ms": 25.483,
+      "post_response_processing_ms": 0.056,
+      "cycle_elapsed_ms": 205.677
+    },
+    {
+      "symbol": "000890",
+      "wait_elapsed_ms": 174.45,
+      "request_elapsed_ms": 22.401,
+      "post_response_processing_ms": 0.058,
+      "cycle_elapsed_ms": 196.912
+    },
+    {
+      "symbol": "000910",
+      "wait_elapsed_ms": 178.038,
+      "request_elapsed_ms": 16.074,
+      "post_response_processing_ms": 0.067,
+      "cycle_elapsed_ms": 194.183
+    },
+    {
+      "symbol": "000950",
+      "wait_elapsed_ms": 184.671,
+      "request_elapsed_ms": 27.588,
+      "post_response_processing_ms": 0.056,
+      "cycle_elapsed_ms": 212.319
+    },
+    {
+      "symbol": "000970",
+      "wait_elapsed_ms": 172.292,
+      "request_elapsed_ms": 22.192,
+      "post_response_processing_ms": 0.057,
+      "cycle_elapsed_ms": 194.545
+    },
+    {
+      "symbol": "000990",
+      "wait_elapsed_ms": 177.673,
+      "request_elapsed_ms": 22.526,
+      "post_response_processing_ms": 0.054,
+      "cycle_elapsed_ms": 200.258
+    },
+    {
+      "symbol": "001000",
+      "wait_elapsed_ms": 177.619,
+      "request_elapsed_ms": 23.697,
+      "post_response_processing_ms": 0.053,
+      "cycle_elapsed_ms": 201.372
+    },
+    {
+      "symbol": "001020",
+      "wait_elapsed_ms": 176.305,
+      "request_elapsed_ms": 20.336,
+      "post_response_processing_ms": 0.058,
+      "cycle_elapsed_ms": 196.703
+    },
+    {
+      "symbol": "001040",
+      "wait_elapsed_ms": 180.45,
+      "request_elapsed_ms": 16.578,
+      "post_response_processing_ms": 0.093,
+      "cycle_elapsed_ms": 197.125
+    },
+    {
+      "symbol": "001060",
+      "wait_elapsed_ms": 183.25,
+      "request_elapsed_ms": 18.627,
+      "post_response_processing_ms": 0.057,
+      "cycle_elapsed_ms": 201.938
+    },
+    {
+      "symbol": "001070",
+      "wait_elapsed_ms": 181.236,
+      "request_elapsed_ms": 17.742,
+      "post_response_processing_ms": 0.057,
+      "cycle_elapsed_ms": 199.039
+    },
+    {
+      "symbol": "001080",
+      "wait_elapsed_ms": 164.585,
+      "request_elapsed_ms": 37.79,
+      "post_response_processing_ms": 0.056,
+      "cycle_elapsed_ms": 202.436
+    },
+    {
+      "symbol": "001120",
+      "wait_elapsed_ms": 162.075,
+      "request_elapsed_ms": 20.753,
+      "post_response_processing_ms": 0.058,
+      "cycle_elapsed_ms": 182.891
+    },
+    {
+      "symbol": "001130",
+      "wait_elapsed_ms": 179.11,
+      "request_elapsed_ms": 18.053,
+      "post_response_processing_ms": 0.056,
+      "cycle_elapsed_ms": 197.223
+    },
+    {
+      "symbol": "001200",
+      "wait_elapsed_ms": 182.627,
+      "request_elapsed_ms": 16.763,
+      "post_response_processing_ms": 0.06,
+      "cycle_elapsed_ms": 199.454
+    },
+    {
+      "symbol": "001210",
+      "wait_elapsed_ms": 183.091,
+      "request_elapsed_ms": 19.79,
+      "post_response_processing_ms": 0.06,
+      "cycle_elapsed_ms": 202.946
+    },
+    {
+      "symbol": "001230",
+      "wait_elapsed_ms": 180.568,
+      "request_elapsed_ms": 33.916,
+      "post_response_processing_ms": 0.056,
+      "cycle_elapsed_ms": 214.543
+    },
+    {
+      "symbol": "001250",
+      "wait_elapsed_ms": 166.618,
+      "request_elapsed_ms": 18.974,
+      "post_response_processing_ms": 0.057,
+      "cycle_elapsed_ms": 185.654
+    },
+    {
+      "symbol": "001260",
+      "wait_elapsed_ms": 181.567,
+      "request_elapsed_ms": 19.899,
+      "post_response_processing_ms": 0.062,
+      "cycle_elapsed_ms": 201.533
+    },
+    {
+      "symbol": "001270",
+      "wait_elapsed_ms": 179.977,
+      "request_elapsed_ms": 19.695,
+      "post_response_processing_ms": 0.055,
+      "cycle_elapsed_ms": 199.731
+    },
+    {
+      "symbol": "001290",
+      "wait_elapsed_ms": 180.187,
+      "request_elapsed_ms": 21.631,
+      "post_response_processing_ms": 0.059,
+      "cycle_elapsed_ms": 201.881
+    },
+    {
+      "symbol": "001340",
+      "wait_elapsed_ms": 178.245,
+      "request_elapsed_ms": 16.467,
+      "post_response_processing_ms": 0.061,
+      "cycle_elapsed_ms": 194.778
+    },
+    {
+      "symbol": "001360",
+      "wait_elapsed_ms": 183.413,
+      "request_elapsed_ms": 23.666,
+      "post_response_processing_ms": 0.061,
+      "cycle_elapsed_ms": 207.144
+    },
+    {
+      "symbol": "001380",
+      "wait_elapsed_ms": 177.169,
+      "request_elapsed_ms": 31.162,
+      "post_response_processing_ms": 0.061,
+      "cycle_elapsed_ms": 208.395
+    },
+    {
+      "symbol": "001390",
+      "wait_elapsed_ms": 168.693,
+      "request_elapsed_ms": 25.093,
+      "post_response_processing_ms": 0.055,
+      "cycle_elapsed_ms": 193.846
+    },
+    {
+      "symbol": "001420",
+      "wait_elapsed_ms": 175.73,
+      "request_elapsed_ms": 19.549,
+      "post_response_processing_ms": 0.052,
+      "cycle_elapsed_ms": 195.336
+    },
+    {
+      "symbol": "001430",
+      "wait_elapsed_ms": 180.319,
+      "request_elapsed_ms": 18.371,
+      "post_response_processing_ms": 0.055,
+      "cycle_elapsed_ms": 198.749
+    },
+    {
+      "symbol": "001440",
+      "wait_elapsed_ms": 181.501,
+      "request_elapsed_ms": 17.28,
+      "post_response_processing_ms": 0.058,
+      "cycle_elapsed_ms": 198.843
+    },
+    {
+      "symbol": "001450",
+      "wait_elapsed_ms": 183.485,
+      "request_elapsed_ms": 21.276,
+      "post_response_processing_ms": 0.069,
+      "cycle_elapsed_ms": 204.833
+    },
+    {
+      "symbol": "001460",
+      "wait_elapsed_ms": 179.344,
+      "request_elapsed_ms": 38.065,
+      "post_response_processing_ms": 0.056,
+      "cycle_elapsed_ms": 217.469
+    },
+    {
+      "symbol": "001500",
+      "wait_elapsed_ms": 161.796,
+      "request_elapsed_ms": 29.685,
+      "post_response_processing_ms": 0.059,
+      "cycle_elapsed_ms": 191.543
+    },
+    {
+      "symbol": "001510",
+      "wait_elapsed_ms": 170.234,
+      "request_elapsed_ms": 26.072,
+      "post_response_processing_ms": 0.059,
+      "cycle_elapsed_ms": 196.369
+    },
+    {
+      "symbol": "001520",
+      "wait_elapsed_ms": 173.836,
+      "request_elapsed_ms": 23.946,
+      "post_response_processing_ms": 0.061,
+      "cycle_elapsed_ms": 197.848
+    },
+    {
+      "symbol": "001530",
+      "wait_elapsed_ms": 176.868,
+      "request_elapsed_ms": 33.208,
+      "post_response_processing_ms": 0.054,
+      "cycle_elapsed_ms": 210.134
+    },
+    {
+      "symbol": "001540",
+      "wait_elapsed_ms": 167.113,
+      "request_elapsed_ms": 28.115,
+      "post_response_processing_ms": 0.057,
+      "cycle_elapsed_ms": 195.289
+    },
+    {
+      "symbol": "001550",
+      "wait_elapsed_ms": 171.748,
+      "request_elapsed_ms": 22.647,
+      "post_response_processing_ms": 0.054,
+      "cycle_elapsed_ms": 194.454
+    },
+    {
+      "symbol": "001560",
+      "wait_elapsed_ms": 177.703,
+      "request_elapsed_ms": 23.436,
+      "post_response_processing_ms": 0.053,
+      "cycle_elapsed_ms": 201.196
+    },
+    {
+      "symbol": "001620",
+      "wait_elapsed_ms": 177.409,
+      "request_elapsed_ms": 18.405,
+      "post_response_processing_ms": 0.061,
+      "cycle_elapsed_ms": 195.881
+    },
+    {
+      "symbol": "001630",
+      "wait_elapsed_ms": 182.288,
+      "request_elapsed_ms": 29.581,
+      "post_response_processing_ms": 0.055,
+      "cycle_elapsed_ms": 211.929
+    },
+    {
+      "symbol": "001680",
+      "wait_elapsed_ms": 170.311,
+      "request_elapsed_ms": 18.205,
+      "post_response_processing_ms": 0.058,
+      "cycle_elapsed_ms": 188.579
+    },
+    {
+      "symbol": "001720",
+      "wait_elapsed_ms": 181.673,
+      "request_elapsed_ms": 23.6,
+      "post_response_processing_ms": 0.057,
+      "cycle_elapsed_ms": 205.335
+    },
+    {
+      "symbol": "001740",
+      "wait_elapsed_ms": 177.027,
+      "request_elapsed_ms": 24.745,
+      "post_response_processing_ms": 0.062,
+      "cycle_elapsed_ms": 201.837
+    },
+    {
+      "symbol": "001750",
+      "wait_elapsed_ms": 175.313,
+      "request_elapsed_ms": 19.888,
+      "post_response_processing_ms": 0.057,
+      "cycle_elapsed_ms": 195.261
+    },
+    {
+      "symbol": "001780",
+      "wait_elapsed_ms": 180.73,
+      "request_elapsed_ms": 19.561,
+      "post_response_processing_ms": 0.056,
+      "cycle_elapsed_ms": 200.351
+    },
+    {
+      "symbol": "001790",
+      "wait_elapsed_ms": 181.273,
+      "request_elapsed_ms": 21.56,
+      "post_response_processing_ms": 0.057,
+      "cycle_elapsed_ms": 202.894
+    },
+    {
+      "symbol": "001800",
+      "wait_elapsed_ms": 178.923,
+      "request_elapsed_ms": 28.645,
+      "post_response_processing_ms": 0.062,
+      "cycle_elapsed_ms": 207.636
+    },
+    {
+      "symbol": "001810",
+      "wait_elapsed_ms": 171.218,
+      "request_elapsed_ms": 46.837,
+      "post_response_processing_ms": 0.06,
+      "cycle_elapsed_ms": 218.12
+    },
+    {
+      "symbol": "001820",
+      "wait_elapsed_ms": 153.02,
+      "request_elapsed_ms": 24.576,
+      "post_response_processing_ms": 0.057,
+      "cycle_elapsed_ms": 177.657
+    },
+    {
+      "symbol": "001940",
+      "wait_elapsed_ms": 175.581,
+      "request_elapsed_ms": 28.544,
+      "post_response_processing_ms": 0.064,
+      "cycle_elapsed_ms": 204.194
+    },
+    {
+      "symbol": "002020",
+      "wait_elapsed_ms": 171.699,
+      "request_elapsed_ms": 17.116,
+      "post_response_processing_ms": 0.065,
+      "cycle_elapsed_ms": 188.884
+    },
+    {
+      "symbol": "002030",
+      "wait_elapsed_ms": 182.763,
+      "request_elapsed_ms": 24.886,
+      "post_response_processing_ms": 0.059,
+      "cycle_elapsed_ms": 207.713
+    },
+    {
+      "symbol": "002070",
+      "wait_elapsed_ms": 174.974,
+      "request_elapsed_ms": 24.651,
+      "post_response_processing_ms": 0.057,
+      "cycle_elapsed_ms": 199.686
+    },
+    {
+      "symbol": "002100",
+      "wait_elapsed_ms": 175.209,
+      "request_elapsed_ms": 15.693,
+      "post_response_processing_ms": 0.052,
+      "cycle_elapsed_ms": 190.958
+    },
+    {
+      "symbol": "002140",
+      "wait_elapsed_ms": 184.929,
+      "request_elapsed_ms": 15.14,
+      "post_response_processing_ms": 0.054,
+      "cycle_elapsed_ms": 200.128
+    },
+    {
+      "symbol": "002150",
+      "wait_elapsed_ms": 184.731,
+      "request_elapsed_ms": 16.949,
+      "post_response_processing_ms": 0.058,
+      "cycle_elapsed_ms": 201.743
+    },
+    {
+      "symbol": "002170",
+      "wait_elapsed_ms": 182.91,
+      "request_elapsed_ms": 19.658,
+      "post_response_processing_ms": 0.058,
+      "cycle_elapsed_ms": 202.629
+    },
+    {
+      "symbol": "002200",
+      "wait_elapsed_ms": 181.115,
+      "request_elapsed_ms": 29.365,
+      "post_response_processing_ms": 0.056,
+      "cycle_elapsed_ms": 210.54
+    },
+    {
+      "symbol": "002210",
+      "wait_elapsed_ms": 170.517,
+      "request_elapsed_ms": 16.658,
+      "post_response_processing_ms": 0.057,
+      "cycle_elapsed_ms": 187.237
+    },
+    {
+      "symbol": "002220",
+      "wait_elapsed_ms": 183.201,
+      "request_elapsed_ms": 30.129,
+      "post_response_processing_ms": 0.053,
+      "cycle_elapsed_ms": 213.387
+    },
+    {
+      "symbol": "002230",
+      "wait_elapsed_ms": 170.471,
+      "request_elapsed_ms": 23.733,
+      "post_response_processing_ms": 0.059,
+      "cycle_elapsed_ms": 194.266
+    },
+    {
+      "symbol": "002240",
+      "wait_elapsed_ms": 176.128,
+      "request_elapsed_ms": 20.066,
+      "post_response_processing_ms": 0.057,
+      "cycle_elapsed_ms": 196.255
+    },
+    {
+      "symbol": "002290",
+      "wait_elapsed_ms": 161.44,
+      "request_elapsed_ms": 39.634,
+      "post_response_processing_ms": 0.058,
+      "cycle_elapsed_ms": 201.135
+    },
+    {
+      "symbol": "002310",
+      "wait_elapsed_ms": 160.25,
+      "request_elapsed_ms": 18.864,
+      "post_response_processing_ms": 0.057,
+      "cycle_elapsed_ms": 179.175
+    },
+    {
+      "symbol": "002320",
+      "wait_elapsed_ms": 180.998,
+      "request_elapsed_ms": 14.728,
+      "post_response_processing_ms": 0.055,
+      "cycle_elapsed_ms": 195.785
+    },
+    {
+      "symbol": "002350",
+      "wait_elapsed_ms": 185.14,
+      "request_elapsed_ms": 22.56,
+      "post_response_processing_ms": 0.059,
+      "cycle_elapsed_ms": 207.762
+    },
+    {
+      "symbol": "002360",
+      "wait_elapsed_ms": 177.326,
+      "request_elapsed_ms": 15.934,
+      "post_response_processing_ms": 0.057,
+      "cycle_elapsed_ms": 193.321
+    },
+    {
+      "symbol": "002380",
+      "wait_elapsed_ms": 184.606,
+      "request_elapsed_ms": 13.612,
+      "post_response_processing_ms": 0.034,
+      "cycle_elapsed_ms": 198.257
+    }
+  ],
+  "checkpoint_timing": [
+    {
+      "attempted": 50,
+      "save_elapsed_ms": 15.904,
+      "log_elapsed_ms": 0.622,
+      "checkpoint_total_ms": 16.53
+    },
+    {
+      "attempted": 100,
+      "save_elapsed_ms": 15.948,
+      "log_elapsed_ms": 0.754,
+      "checkpoint_total_ms": 16.707
+    },
+    {
+      "attempted": 106,
+      "save_elapsed_ms": 17.834,
+      "log_elapsed_ms": 0.588,
+      "checkpoint_total_ms": 18.427
+    }
+  ],
+  "summary": {
+    "request_timing_count": 106,
+    "checkpoint_count": 3,
+    "max_request_elapsed_ms": 48.703,
+    "max_wait_elapsed_ms": 186.084,
+    "max_cycle_elapsed_ms": 228.105,
+    "max_post_response_processing_ms": 0.477,
+    "max_checkpoint_save_elapsed_ms": 17.834,
+    "max_checkpoint_total_elapsed_ms": 18.427
+  }
+}

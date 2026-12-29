@@ -1,0 +1,62 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "499790",
+        "name": "GS피앤엘",
+        "volume": "56628",
+        "tradingAmount": "1616283250",
+        "marketCapitalization": "581043641300",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001790",
+        "name": "대한제당",
+        "volume": "71356",
+        "tradingAmount": "204014898",
+        "marketCapitalization": "260375667750",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "136490",
+        "name": "선진",
+        "volume": "45716",
+        "tradingAmount": "369584990",
+        "marketCapitalization": "195702881840",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "027710",
+        "name": "팜스토리",
+        "volume": "171961",
+        "tradingAmount": "190970128",
+        "marketCapitalization": "123432123276",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "073560",
+        "name": "우리손에프앤지",
+        "volume": "63220",
+        "tradingAmount": "93862262",
+        "marketCapitalization": "102887137498",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "036580",
+        "name": "팜스코",
+        "volume": "38978",
+        "tradingAmount": "94822555",
+        "marketCapitalization": "91819857500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "900340",
+        "name": "윙입푸드",
+        "volume": "28300",
+        "tradingAmount": "28163832",
+        "marketCapitalization": "35902976588",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

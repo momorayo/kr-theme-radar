@@ -1,0 +1,14 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "900100",
+        "name": "파이온엑스",
+        "volume": "2070927",
+        "tradingAmount": "2663055677",
+        "marketCapitalization": "6094902450",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

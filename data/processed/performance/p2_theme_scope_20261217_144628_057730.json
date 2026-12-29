@@ -1,0 +1,64 @@
+{
+  "scope": "T10",
+  "ranking_request": {
+    "path": "/api/v1/sectors/rankings",
+    "rate_group": "SECTOR_DATA_UNSPECIFIED",
+    "attempts": 1,
+    "request_attempt_count": 1,
+    "retry_count": 0,
+    "retries": [],
+    "attempt_details": [
+      {
+        "attempt": 1,
+        "limiter_reported_wait_seconds": 0.0,
+        "limiter_call_seconds": 0.43226899998262525,
+        "token_call_seconds": 0.002858299994841218,
+        "http_seconds": 0.4252864000154659,
+        "status_code": 200,
+        "retry_after_seconds": null,
+        "response_json_for_status_seconds": 0.0001984999980777502,
+        "record_response_seconds": 0.23857220000354573,
+        "sqlite_write_transactions": 1
+      }
+    ],
+    "final_http_status": 200,
+    "last_attempt": {
+      "attempt": 1,
+      "limiter_reported_wait_seconds": 0.0,
+      "limiter_call_seconds": 0.43226899998262525,
+      "token_call_seconds": 0.002858299994841218,
+      "http_seconds": 0.4252864000154659,
+      "status_code": 200,
+      "retry_after_seconds": null,
+      "response_json_for_status_seconds": 0.0001984999980777502,
+      "record_response_seconds": 0.23857220000354573,
+      "sqlite_write_transactions": 1
+    },
+    "final_response_json_seconds": 0.00021169998217374086,
+    "rate_limiter_wait_seconds": 0.0,
+    "http_elapsed_seconds": 0.4252864000154659,
+    "client_total_seconds": 1.099424900021404,
+    "total_seconds": 1.099424900021404
+  },
+  "ranking_request_seconds": 1.099424900021404,
+  "member_fetch_wall_seconds": 0.0,
+  "member_http_elapsed_seconds": 0,
+  "member_rate_limiter_wait_seconds": 0,
+  "member_normalize_seconds": 0.0,
+  "cache_read_seconds": 0.002985699975397438,
+  "cache_write_seconds": 0.0,
+  "member_api_calls": 0,
+  "member_cache_hits": 10,
+  "member_cache_misses": 0,
+  "member_requests": [],
+  "token_metrics": [
+    {
+      "source": "shared_token_store",
+      "total_seconds": 0.0028253000346012414,
+      "refresh_fetch": {
+        "oauth_request_attempt_count": 0
+      }
+    }
+  ],
+  "total_seconds": 1.104293999960646
+}

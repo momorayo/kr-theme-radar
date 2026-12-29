@@ -1,0 +1,110 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "204270",
+        "name": "제이앤티씨",
+        "volume": "541122",
+        "tradingAmount": "13107368325",
+        "marketCapitalization": "1402825300500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "049520",
+        "name": "유아이엘",
+        "volume": "122279",
+        "tradingAmount": "455440699",
+        "marketCapitalization": "116739335625",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "148150",
+        "name": "세경하이테크",
+        "volume": "32386",
+        "tradingAmount": "96544045",
+        "marketCapitalization": "107872452630",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "093920",
+        "name": "서원인텍",
+        "volume": "58600",
+        "tradingAmount": "256351559",
+        "marketCapitalization": "82305000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "066670",
+        "name": "디티씨",
+        "volume": "12714",
+        "tradingAmount": "41017322",
+        "marketCapitalization": "59720678010",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "376290",
+        "name": "씨유테크",
+        "volume": "1225",
+        "tradingAmount": "2831715",
+        "marketCapitalization": "41186138000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "191410",
+        "name": "육일씨엔에쓰",
+        "volume": "84521",
+        "tradingAmount": "226086050",
+        "marketCapitalization": "40714201500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "178780",
+        "name": "일월지엠엘",
+        "volume": "7306",
+        "tradingAmount": "14940120",
+        "marketCapitalization": "38862721575",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "198080",
+        "name": "캐프",
+        "volume": "40832",
+        "tradingAmount": "67774790",
+        "marketCapitalization": "35339238585",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "089140",
+        "name": "넥스턴앤롤코리아",
+        "volume": "14533",
+        "tradingAmount": "29379560",
+        "marketCapitalization": "30709049170",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "060540",
+        "name": "에스에이티",
+        "volume": "13166",
+        "tradingAmount": "14890564",
+        "marketCapitalization": "29948342364",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "365590",
+        "name": "하이딥",
+        "volume": "214398",
+        "tradingAmount": "305677874",
+        "marketCapitalization": "24150344800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "115610",
+        "name": "이미지스",
+        "volume": "57843",
+        "tradingAmount": "46399294",
+        "marketCapitalization": "10057772419",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

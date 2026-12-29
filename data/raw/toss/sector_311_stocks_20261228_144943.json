@@ -1,0 +1,94 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "068270",
+        "name": "셀트리온",
+        "volume": "604385",
+        "tradingAmount": "133640577250",
+        "marketCapitalization": "49327452662500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "196170",
+        "name": "알테오젠",
+        "volume": "294154",
+        "tradingAmount": "51558197900",
+        "marketCapitalization": "12303736657800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "0126Z0",
+        "name": "삼성에피스홀딩스",
+        "volume": "170636",
+        "tradingAmount": "75485977500",
+        "marketCapitalization": "10214491614500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "068760",
+        "name": "셀트리온제약",
+        "volume": "118874",
+        "tradingAmount": "5079196800",
+        "marketCapitalization": "1820495612000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "950210",
+        "name": "프레스티지바이오파마",
+        "volume": "32385",
+        "tradingAmount": "119836295",
+        "marketCapitalization": "227764427450",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "086890",
+        "name": "이수앱지스",
+        "volume": "294643",
+        "tradingAmount": "987163128",
+        "marketCapitalization": "126004520580",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "334970",
+        "name": "프레스티지바이오로직스",
+        "volume": "21310",
+        "tradingAmount": "21574758",
+        "marketCapitalization": "79774205562",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "067370",
+        "name": "선바이오",
+        "volume": "2237",
+        "tradingAmount": "11860560",
+        "marketCapitalization": "65344049350",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "222110",
+        "name": "팬젠",
+        "volume": "1261",
+        "tradingAmount": "5964955",
+        "marketCapitalization": "64869643200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "007460",
+        "name": "에이프로젠",
+        "volume": "77198",
+        "tradingAmount": "98621905",
+        "marketCapitalization": "36717215640",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "003060",
+        "name": "에이프로젠바이오로직스",
+        "volume": "27673",
+        "tradingAmount": "28252030",
+        "marketCapitalization": "31701091020",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

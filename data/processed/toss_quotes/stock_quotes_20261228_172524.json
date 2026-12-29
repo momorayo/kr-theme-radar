@@ -1,0 +1,186 @@
+{
+  "run_id": "20261228_172524",
+  "collected_at": "2026-12-28T17:25:24+09:00",
+  "provider": "LS Securities OpenAPI",
+  "endpoint": "POST /stock/market-data",
+  "api_id": "t8407",
+  "market": "KRX",
+  "requested_count": 482,
+  "request_count": 10,
+  "success_count": 482,
+  "request_attempt_count": 10,
+  "retry_count": 0,
+  "rate_limiter_wait_seconds": 0.40800000005401676,
+  "request_metrics": [
+    {
+      "tr_cd": "t8407",
+      "symbols": 50,
+      "elapsed_ms": 170.3
+    },
+    {
+      "tr_cd": "t8407",
+      "symbols": 50,
+      "elapsed_ms": 84.49
+    },
+    {
+      "tr_cd": "t8407",
+      "symbols": 50,
+      "elapsed_ms": 454.67
+    },
+    {
+      "tr_cd": "t8407",
+      "symbols": 50,
+      "elapsed_ms": 329.62
+    },
+    {
+      "tr_cd": "t8407",
+      "symbols": 50,
+      "elapsed_ms": 161.9
+    },
+    {
+      "tr_cd": "t8407",
+      "symbols": 50,
+      "elapsed_ms": 208.9
+    },
+    {
+      "tr_cd": "t8407",
+      "symbols": 50,
+      "elapsed_ms": 306.31
+    },
+    {
+      "tr_cd": "t8407",
+      "symbols": 50,
+      "elapsed_ms": 94.49
+    },
+    {
+      "tr_cd": "t8407",
+      "symbols": 50,
+      "elapsed_ms": 77.2
+    },
+    {
+      "tr_cd": "t8407",
+      "symbols": 32,
+      "elapsed_ms": 154.14
+    }
+  ],
+  "failure_count": 0,
+  "errors": [],
+  "quote_freshness": {
+    "timestamp_valid_count": 0,
+    "timestamp_missing_count": 482,
+    "timestamp_invalid_count": 0,
+    "timestamp_future_count": 0,
+    "timestamp_age_min_seconds": null,
+    "timestamp_age_median_seconds": null,
+    "timestamp_age_max_seconds": null,
+    "freshness_policy": "기준시각 나이 진단만 수행하며, 오래된 마지막 체결 시각만으로 시세를 제외하지 않습니다."
+  },
+  "diagnostics": {
+    "requested_symbol_count": 482,
+    "raw_response_row_count": 482,
+    "matched_symbol_count": 482,
+    "valid_price_and_timestamp_count": 0,
+    "valid_price_count": 482,
+    "missing_price_count": 0,
+    "missing_timestamp_count": 482,
+    "missing_both_count": 0,
+    "not_matched_count": 0,
+    "request_error_count": 0,
+    "unmatched_response_row_count": 0,
+    "unmatched_response_code_samples": [],
+    "missing_symbol_samples": [],
+    "batch_diagnostics": [
+      {
+        "batch_index": 1,
+        "requested_count": 50,
+        "raw_response_row_count": 50,
+        "matched_symbol_count": 50,
+        "missing_requested_count": 0,
+        "unmatched_response_row_count": 0,
+        "error": null
+      },
+      {
+        "batch_index": 2,
+        "requested_count": 50,
+        "raw_response_row_count": 50,
+        "matched_symbol_count": 50,
+        "missing_requested_count": 0,
+        "unmatched_response_row_count": 0,
+        "error": null
+      },
+      {
+        "batch_index": 3,
+        "requested_count": 50,
+        "raw_response_row_count": 50,
+        "matched_symbol_count": 50,
+        "missing_requested_count": 0,
+        "unmatched_response_row_count": 0,
+        "error": null
+      },
+      {
+        "batch_index": 4,
+        "requested_count": 50,
+        "raw_response_row_count": 50,
+        "matched_symbol_count": 50,
+        "missing_requested_count": 0,
+        "unmatched_response_row_count": 0,
+        "error": null
+      },
+      {
+        "batch_index": 5,
+        "requested_count": 50,
+        "raw_response_row_count": 50,
+        "matched_symbol_count": 50,
+        "missing_requested_count": 0,
+        "unmatched_response_row_count": 0,
+        "error": null
+      },
+      {
+        "batch_index": 6,
+        "requested_count": 50,
+        "raw_response_row_count": 50,
+        "matched_symbol_count": 50,
+        "missing_requested_count": 0,
+        "unmatched_response_row_count": 0,
+        "error": null
+      },
+      {
+        "batch_index": 7,
+        "requested_count": 50,
+        "raw_response_row_count": 50,
+        "matched_symbol_count": 50,
+        "missing_requested_count": 0,
+        "unmatched_response_row_count": 0,
+        "error": null
+      },
+      {
+        "batch_index": 8,
+        "requested_count": 50,
+        "raw_response_row_count": 50,
+        "matched_symbol_count": 50,
+        "missing_requested_count": 0,
+        "unmatched_response_row_count": 0,
+        "error": null
+      },
+      {
+        "batch_index": 9,
+        "requested_count": 50,
+        "raw_response_row_count": 50,
+        "matched_symbol_count": 50,
+        "missing_requested_count": 0,
+        "unmatched_response_row_count": 0,
+        "error": null
+      },
+      {
+        "batch_index": 10,
+        "requested_count": 32,
+        "raw_response_row_count": 32,
+        "matched_symbol_count": 32,
+        "missing_requested_count": 0,
+        "unmatched_response_row_count": 0,
+        "error": null
+      }
+    ],
+    "count_invariant": true
+  }
+}

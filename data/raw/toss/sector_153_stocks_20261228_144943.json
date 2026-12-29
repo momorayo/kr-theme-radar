@@ -1,0 +1,46 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "017890",
+        "name": "한국알콜",
+        "volume": "74407",
+        "tradingAmount": "1237940145",
+        "marketCapitalization": "358478594040",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "018120",
+        "name": "진로발효",
+        "volume": "741",
+        "tradingAmount": "12155895",
+        "marketCapitalization": "108520156800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "004650",
+        "name": "창해에탄올",
+        "volume": "25761",
+        "tradingAmount": "244751220",
+        "marketCapitalization": "87221498650",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "023900",
+        "name": "풍국주정",
+        "volume": "3361",
+        "tradingAmount": "22325340",
+        "marketCapitalization": "84168000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "023150",
+        "name": "MH에탄올",
+        "volume": "20897",
+        "tradingAmount": "42415434",
+        "marketCapitalization": "24805732000",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

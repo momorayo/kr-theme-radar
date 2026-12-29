@@ -1,0 +1,62 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "002380",
+        "name": "KCC",
+        "volume": "26237",
+        "tradingAmount": "12091554250",
+        "marketCapitalization": "3888231888500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "089010",
+        "name": "켐트로닉스",
+        "volume": "25439",
+        "tradingAmount": "491344060",
+        "marketCapitalization": "328860229470",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "000860",
+        "name": "강남제비스코",
+        "volume": "13946",
+        "tradingAmount": "203815240",
+        "marketCapitalization": "190580000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "090350",
+        "name": "노루페인트",
+        "volume": "15298",
+        "tradingAmount": "123050470",
+        "marketCapitalization": "166765918700",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "000390",
+        "name": "SP삼화",
+        "volume": "27471",
+        "tradingAmount": "166178250",
+        "marketCapitalization": "165125056830",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "007210",
+        "name": "벽산",
+        "volume": "14813",
+        "tradingAmount": "17150456",
+        "marketCapitalization": "75882960000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "004910",
+        "name": "조광페인트",
+        "volume": "9574",
+        "tradingAmount": "27712805",
+        "marketCapitalization": "37504000000",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

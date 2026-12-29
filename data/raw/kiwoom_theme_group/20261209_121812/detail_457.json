@@ -1,0 +1,157 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:29+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "457",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "457",
+    "thema_nm": "클라우드 컴퓨팅",
+    "stk_num": "9",
+    "flu_sig": "5",
+    "flu_rt": "-0.04",
+    "rising_stk_num": "4",
+    "fall_stk_num": "4",
+    "dt_prft_rt": "+14.46",
+    "main_stk": "KT, LG유플러스"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 9,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 9,
+  "rows": [
+    {
+      "stk_cd": "030200",
+      "stk_nm": "KT",
+      "cur_prc": "+46300",
+      "flu_sig": "2",
+      "pred_pre": "+950",
+      "flu_rt": "+2.09",
+      "acc_trde_qty": "273760",
+      "sel_bid": "+46300",
+      "sel_req": "55",
+      "buy_bid": "+46250",
+      "buy_req": "1317",
+      "dt_prft_rt_n": "+2.09"
+    },
+    {
+      "stk_cd": "032640",
+      "stk_nm": "LG유플러스",
+      "cur_prc": "+16100",
+      "flu_sig": "2",
+      "pred_pre": "+180",
+      "flu_rt": "+1.13",
+      "acc_trde_qty": "383141",
+      "sel_bid": "+16100",
+      "sel_req": "2412",
+      "buy_bid": "+16090",
+      "buy_req": "1989",
+      "dt_prft_rt_n": "+2.16"
+    },
+    {
+      "stk_cd": "205100",
+      "stk_nm": "엑셈",
+      "cur_prc": "+6000",
+      "flu_sig": "2",
+      "pred_pre": "+40",
+      "flu_rt": "+0.67",
+      "acc_trde_qty": "32900",
+      "sel_bid": "+6010",
+      "sel_req": "54",
+      "buy_bid": "+6000",
+      "buy_req": "1106",
+      "dt_prft_rt_n": "+2.04"
+    },
+    {
+      "stk_cd": "093320",
+      "stk_nm": "케이아이엔엑스",
+      "cur_prc": "+174500",
+      "flu_sig": "2",
+      "pred_pre": "+400",
+      "flu_rt": "+0.23",
+      "acc_trde_qty": "4004",
+      "sel_bid": "+174500",
+      "sel_req": "170",
+      "buy_bid": "-173700",
+      "buy_req": "36",
+      "dt_prft_rt_n": "+0.40"
+    },
+    {
+      "stk_cd": "023590",
+      "stk_nm": "다우기술",
+      "cur_prc": "35100",
+      "flu_sig": "3",
+      "pred_pre": "0",
+      "flu_rt": "0.00",
+      "acc_trde_qty": "22707",
+      "sel_bid": "+35150",
+      "sel_req": "3",
+      "buy_bid": "35100",
+      "buy_req": "2",
+      "dt_prft_rt_n": "+4.15"
+    },
+    {
+      "stk_cd": "100030",
+      "stk_nm": "인지소프트",
+      "cur_prc": "-20150",
+      "flu_sig": "5",
+      "pred_pre": "-50",
+      "flu_rt": "-0.25",
+      "acc_trde_qty": "5419",
+      "sel_bid": "20200",
+      "sel_req": "97",
+      "buy_bid": "-20150",
+      "buy_req": "1046",
+      "dt_prft_rt_n": "+0.80"
+    },
+    {
+      "stk_cd": "034730",
+      "stk_nm": "SK",
+      "cur_prc": "-593000",
+      "flu_sig": "5",
+      "pred_pre": "-3000",
+      "flu_rt": "-0.50",
+      "acc_trde_qty": "80382",
+      "sel_bid": "-593000",
+      "sel_req": "58",
+      "buy_bid": "-592000",
+      "buy_req": "558",
+      "dt_prft_rt_n": "0.00"
+    },
+    {
+      "stk_cd": "017670",
+      "stk_nm": "SK텔레콤",
+      "cur_prc": "-71200",
+      "flu_sig": "5",
+      "pred_pre": "-1200",
+      "flu_rt": "-1.66",
+      "acc_trde_qty": "299866",
+      "sel_bid": "-71300",
+      "sel_req": "902",
+      "buy_bid": "-71200",
+      "buy_req": "956",
+      "dt_prft_rt_n": "-1.93"
+    },
+    {
+      "stk_cd": "069410",
+      "stk_nm": "엔텔스",
+      "cur_prc": "-2145",
+      "flu_sig": "5",
+      "pred_pre": "-45",
+      "flu_rt": "-2.05",
+      "acc_trde_qty": "6974",
+      "sel_bid": "-2145",
+      "sel_req": "203",
+      "buy_bid": "-2125",
+      "buy_req": "53",
+      "dt_prft_rt_n": "+3.13"
+    }
+  ]
+}

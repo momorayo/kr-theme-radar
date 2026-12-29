@@ -1,0 +1,87 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:28+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "317",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "317",
+    "thema_nm": "제과스낵",
+    "stk_num": "4",
+    "flu_sig": "2",
+    "flu_rt": "+1.91",
+    "rising_stk_num": "4",
+    "fall_stk_num": "0",
+    "dt_prft_rt": "+14.82",
+    "main_stk": "롯데지주, 크라운해태홀딩스"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 4,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 4,
+  "rows": [
+    {
+      "stk_cd": "004990",
+      "stk_nm": "롯데지주",
+      "cur_prc": "+28200",
+      "flu_sig": "2",
+      "pred_pre": "+900",
+      "flu_rt": "+3.30",
+      "acc_trde_qty": "437335",
+      "sel_bid": "+28200",
+      "sel_req": "272",
+      "buy_bid": "+28150",
+      "buy_req": "548",
+      "dt_prft_rt_n": "+8.88"
+    },
+    {
+      "stk_cd": "005740",
+      "stk_nm": "크라운해태홀딩스",
+      "cur_prc": "+5180",
+      "flu_sig": "2",
+      "pred_pre": "+120",
+      "flu_rt": "+2.37",
+      "acc_trde_qty": "55226",
+      "sel_bid": "+5170",
+      "sel_req": "1",
+      "buy_bid": "+5160",
+      "buy_req": "1",
+      "dt_prft_rt_n": "+3.70"
+    },
+    {
+      "stk_cd": "004370",
+      "stk_nm": "농심",
+      "cur_prc": "+361500",
+      "flu_sig": "2",
+      "pred_pre": "+5000",
+      "flu_rt": "+1.40",
+      "acc_trde_qty": "7796",
+      "sel_bid": "+362000",
+      "sel_req": "62",
+      "buy_bid": "+361500",
+      "buy_req": "2",
+      "dt_prft_rt_n": "+1.40"
+    },
+    {
+      "stk_cd": "001800",
+      "stk_nm": "오리온홀딩스",
+      "cur_prc": "+26700",
+      "flu_sig": "2",
+      "pred_pre": "+200",
+      "flu_rt": "+0.75",
+      "acc_trde_qty": "57071",
+      "sel_bid": "+26700",
+      "sel_req": "1204",
+      "buy_bid": "+26650",
+      "buy_req": "154",
+      "dt_prft_rt_n": "+9.43"
+    }
+  ]
+}

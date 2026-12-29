@@ -1,0 +1,70 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "049070",
+        "name": "인탑스",
+        "volume": "70685",
+        "tradingAmount": "1275782230",
+        "marketCapitalization": "279898094000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "052710",
+        "name": "아모텍",
+        "volume": "1994328",
+        "tradingAmount": "26690466775",
+        "marketCapitalization": "250696336000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "054210",
+        "name": "이랜텍",
+        "volume": "48927",
+        "tradingAmount": "300652365",
+        "marketCapitalization": "155540941500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "101330",
+        "name": "모베이스",
+        "volume": "20200",
+        "tradingAmount": "73915668",
+        "marketCapitalization": "84833861285",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "192440",
+        "name": "슈피겐코리아",
+        "volume": "10680",
+        "tradingAmount": "135384225",
+        "marketCapitalization": "77222154460",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "373200",
+        "name": "엑스플러스",
+        "volume": "42953",
+        "tradingAmount": "46530285",
+        "marketCapitalization": "30966286198",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "073570",
+        "name": "리튬포어스",
+        "volume": "74889",
+        "tradingAmount": "181592188",
+        "marketCapitalization": "30222647070",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "154040",
+        "name": "다산솔루에타",
+        "volume": "290",
+        "tradingAmount": "2589840",
+        "marketCapitalization": "19907976810",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

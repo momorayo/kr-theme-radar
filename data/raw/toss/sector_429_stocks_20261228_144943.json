@@ -1,0 +1,22 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "000080",
+        "name": "하이트진로",
+        "volume": "44320",
+        "tradingAmount": "709901555",
+        "marketCapitalization": "1135993267880",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "005300",
+        "name": "롯데칠성",
+        "volume": "10231",
+        "tradingAmount": "1058987050",
+        "marketCapitalization": "1008523663000",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

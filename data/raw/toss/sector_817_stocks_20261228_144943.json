@@ -1,0 +1,78 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "187660",
+        "name": "페니트리움바이오",
+        "volume": "379040",
+        "tradingAmount": "2479135855",
+        "marketCapitalization": "414501319440",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "217730",
+        "name": "강스템바이오텍",
+        "volume": "146437",
+        "tradingAmount": "305101184",
+        "marketCapitalization": "202686691095",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "223250",
+        "name": "드림씨아이에스",
+        "volume": "2171669",
+        "tradingAmount": "10782205620",
+        "marketCapitalization": "103690871460",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "278650",
+        "name": "HLB바이오스텝",
+        "volume": "37844",
+        "tradingAmount": "114373835",
+        "marketCapitalization": "52820159880",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "086040",
+        "name": "바이오톡스텍",
+        "volume": "2086301",
+        "tradingAmount": "8370831177",
+        "marketCapitalization": "51305764105",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "359090",
+        "name": "씨엔알리서치",
+        "volume": "152931",
+        "tradingAmount": "522702530",
+        "marketCapitalization": "36489906700",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "215380",
+        "name": "콜마바이오텍",
+        "volume": "12938",
+        "tradingAmount": "21160071",
+        "marketCapitalization": "28240028528",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "187220",
+        "name": "디티앤씨",
+        "volume": "7540",
+        "tradingAmount": "13903687",
+        "marketCapitalization": "21056052591",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "383930",
+        "name": "디티앤씨알오",
+        "volume": "244501",
+        "tradingAmount": "319313133",
+        "marketCapitalization": "20114292240",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

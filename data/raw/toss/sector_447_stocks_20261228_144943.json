@@ -1,0 +1,22 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "280360",
+        "name": "롯데웰푸드",
+        "volume": "14144",
+        "tradingAmount": "1970527600",
+        "marketCapitalization": "1298765391400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "005180",
+        "name": "빙그레",
+        "volume": "16947",
+        "tradingAmount": "1397207700",
+        "marketCapitalization": "728564402400",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

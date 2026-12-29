@@ -1,0 +1,38 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "000080",
+        "name": "하이트진로",
+        "volume": "44311",
+        "tradingAmount": "709758265",
+        "marketCapitalization": "1135993267880",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "005300",
+        "name": "롯데칠성",
+        "volume": "10230",
+        "tradingAmount": "1058883250",
+        "marketCapitalization": "1008523663000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "033920",
+        "name": "무학",
+        "volume": "15806",
+        "tradingAmount": "116764300",
+        "marketCapitalization": "210045000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "000890",
+        "name": "보해양조",
+        "volume": "71415",
+        "tradingAmount": "86878770",
+        "marketCapitalization": "33756558550",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

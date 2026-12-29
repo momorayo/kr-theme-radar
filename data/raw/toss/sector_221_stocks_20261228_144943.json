@@ -1,0 +1,22 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "035760",
+        "name": "CJ ENM",
+        "volume": "82102",
+        "tradingAmount": "3397400600",
+        "marketCapitalization": "940760706600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "036030",
+        "name": "케이티알파",
+        "volume": "56417",
+        "tradingAmount": "282106655",
+        "marketCapitalization": "248036853460",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

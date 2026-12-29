@@ -1,0 +1,86 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "007310",
+        "name": "오뚜기",
+        "volume": "2155",
+        "tradingAmount": "686699500",
+        "marketCapitalization": "1247483443000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001680",
+        "name": "대상",
+        "volume": "65088",
+        "tradingAmount": "1094287855",
+        "marketCapitalization": "599022709240",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "260970",
+        "name": "에스앤디",
+        "volume": "9829",
+        "tradingAmount": "517887150",
+        "marketCapitalization": "150133932600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "012610",
+        "name": "경인양행",
+        "volume": "67647",
+        "tradingAmount": "194211315",
+        "marketCapitalization": "118398558425",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "248170",
+        "name": "샘표식품",
+        "volume": "5090",
+        "tradingAmount": "117209250",
+        "marketCapitalization": "105488367600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "009780",
+        "name": "엠에스씨",
+        "volume": "3246",
+        "tradingAmount": "19117980",
+        "marketCapitalization": "103136000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "002600",
+        "name": "조흥",
+        "volume": "1",
+        "tradingAmount": "143700",
+        "marketCapitalization": "84960000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "002760",
+        "name": "보락",
+        "volume": "25461",
+        "tradingAmount": "24824700",
+        "marketCapitalization": "58642100000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "277410",
+        "name": "인산가",
+        "volume": "24372",
+        "tradingAmount": "180067770",
+        "marketCapitalization": "27003284500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "311390",
+        "name": "네오크레마",
+        "volume": "8724",
+        "tradingAmount": "16894492",
+        "marketCapitalization": "25004276370",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

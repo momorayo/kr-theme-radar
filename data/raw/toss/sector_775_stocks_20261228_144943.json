@@ -1,0 +1,62 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "004020",
+        "name": "현대제철",
+        "volume": "397664",
+        "tradingAmount": "12593129475",
+        "marketCapitalization": "4210214516750",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "004890",
+        "name": "동일산업",
+        "volume": "35",
+        "tradingAmount": "1288400",
+        "marketCapitalization": "86458914750",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "002220",
+        "name": "한일철강",
+        "volume": "106949",
+        "tradingAmount": "260987383",
+        "marketCapitalization": "65809238900",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "007280",
+        "name": "한국특강",
+        "volume": "10090",
+        "tradingAmount": "18186886",
+        "marketCapitalization": "51277306600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "133820",
+        "name": "화인베스틸",
+        "volume": "22588",
+        "tradingAmount": "17619586",
+        "marketCapitalization": "29209113074",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "002690",
+        "name": "동일제강",
+        "volume": "6250",
+        "tradingAmount": "6318256",
+        "marketCapitalization": "20604865400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "026910",
+        "name": "광진실업",
+        "volume": "161781",
+        "tradingAmount": "133805468",
+        "marketCapitalization": "7579924880",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

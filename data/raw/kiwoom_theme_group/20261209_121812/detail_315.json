@@ -1,0 +1,59 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:20+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "315",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "315",
+    "thema_nm": "빙과",
+    "stk_num": "2",
+    "flu_sig": "2",
+    "flu_rt": "+3.16",
+    "rising_stk_num": "2",
+    "fall_stk_num": "0",
+    "dt_prft_rt": "+17.96",
+    "main_stk": "빙그레, 롯데지주"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 2,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 2,
+  "rows": [
+    {
+      "stk_cd": "004990",
+      "stk_nm": "롯데지주",
+      "cur_prc": "+28200",
+      "flu_sig": "2",
+      "pred_pre": "+900",
+      "flu_rt": "+3.30",
+      "acc_trde_qty": "437142",
+      "sel_bid": "+28200",
+      "sel_req": "449",
+      "buy_bid": "+28150",
+      "buy_req": "548",
+      "dt_prft_rt_n": "+8.88"
+    },
+    {
+      "stk_cd": "005180",
+      "stk_nm": "빙그레",
+      "cur_prc": "+83900",
+      "flu_sig": "2",
+      "pred_pre": "+2600",
+      "flu_rt": "+3.20",
+      "acc_trde_qty": "14904",
+      "sel_bid": "+83900",
+      "sel_req": "28",
+      "buy_bid": "+83800",
+      "buy_req": "94",
+      "dt_prft_rt_n": "+4.09"
+    }
+  ]
+}

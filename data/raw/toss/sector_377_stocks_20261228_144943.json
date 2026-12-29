@@ -1,0 +1,30 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "003720",
+        "name": "삼영",
+        "volume": "115172",
+        "tradingAmount": "395048262",
+        "marketCapitalization": "117300000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "014970",
+        "name": "삼륭물산",
+        "volume": "6676",
+        "tradingAmount": "22579220",
+        "marketCapitalization": "50849750000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "037230",
+        "name": "한국팩키지",
+        "volume": "43934",
+        "tradingAmount": "50884657",
+        "marketCapitalization": "34866382590",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

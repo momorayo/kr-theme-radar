@@ -1,0 +1,73 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:42+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "314",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "314",
+    "thema_nm": "유가공",
+    "stk_num": "3",
+    "flu_sig": "2",
+    "flu_rt": "+4.24",
+    "rising_stk_num": "3",
+    "fall_stk_num": "0",
+    "dt_prft_rt": "+9.33",
+    "main_stk": "매일홀딩스, 남양유업"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 3,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 3,
+  "rows": [
+    {
+      "stk_cd": "005990",
+      "stk_nm": "매일홀딩스",
+      "cur_prc": "+10940",
+      "flu_sig": "2",
+      "pred_pre": "+640",
+      "flu_rt": "+6.21",
+      "acc_trde_qty": "9158",
+      "sel_bid": "+10960",
+      "sel_req": "114",
+      "buy_bid": "+10880",
+      "buy_req": "4",
+      "dt_prft_rt_n": "+12.55"
+    },
+    {
+      "stk_cd": "003920",
+      "stk_nm": "남양유업",
+      "cur_prc": "+43800",
+      "flu_sig": "2",
+      "pred_pre": "+1400",
+      "flu_rt": "+3.30",
+      "acc_trde_qty": "2514",
+      "sel_bid": "+43900",
+      "sel_req": "65",
+      "buy_bid": "+43750",
+      "buy_req": "1",
+      "dt_prft_rt_n": "+4.29"
+    },
+    {
+      "stk_cd": "005180",
+      "stk_nm": "빙그레",
+      "cur_prc": "+83900",
+      "flu_sig": "2",
+      "pred_pre": "+2600",
+      "flu_rt": "+3.20",
+      "acc_trde_qty": "14909",
+      "sel_bid": "+83900",
+      "sel_req": "23",
+      "buy_bid": "+83800",
+      "buy_req": "94",
+      "dt_prft_rt_n": "+4.09"
+    }
+  ]
+}

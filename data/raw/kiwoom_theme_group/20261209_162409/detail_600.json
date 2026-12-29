@@ -1,0 +1,59 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T16:24:46+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "600",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "600",
+    "thema_nm": "LPG(액화석유가스)",
+    "stk_num": "2",
+    "flu_sig": "5",
+    "flu_rt": "-0.41",
+    "rising_stk_num": "1",
+    "fall_stk_num": "1",
+    "dt_prft_rt": "+6.32",
+    "main_stk": "SK가스, E1"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 2,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 2,
+  "rows": [
+    {
+      "stk_cd": "018670",
+      "stk_nm": "SK가스",
+      "cur_prc": "+217500",
+      "flu_sig": "2",
+      "pred_pre": "+2000",
+      "flu_rt": "+0.93",
+      "acc_trde_qty": "9498",
+      "sel_bid": "+219000",
+      "sel_req": "2",
+      "buy_bid": "+216500",
+      "buy_req": "142",
+      "dt_prft_rt_n": "+0.93"
+    },
+    {
+      "stk_cd": "017940",
+      "stk_nm": "E1",
+      "cur_prc": "-78700",
+      "flu_sig": "5",
+      "pred_pre": "-1400",
+      "flu_rt": "-1.75",
+      "acc_trde_qty": "9308",
+      "sel_bid": "-79000",
+      "sel_req": "1",
+      "buy_bid": "-78700",
+      "buy_req": "1",
+      "dt_prft_rt_n": "+0.64"
+    }
+  ]
+}

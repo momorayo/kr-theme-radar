@@ -1,0 +1,157 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T16:24:37+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "572",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "572",
+    "thema_nm": "LED",
+    "stk_num": "9",
+    "flu_sig": "5",
+    "flu_rt": "-0.97",
+    "rising_stk_num": "2",
+    "fall_stk_num": "5",
+    "dt_prft_rt": "+10.97",
+    "main_stk": "금호전기, 우리이앤엘하루틴"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 9,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 9,
+  "rows": [
+    {
+      "stk_cd": "001210",
+      "stk_nm": "금호전기",
+      "cur_prc": "+6810",
+      "flu_sig": "2",
+      "pred_pre": "+70",
+      "flu_rt": "+1.04",
+      "acc_trde_qty": "390726",
+      "sel_bid": "+6810",
+      "sel_req": "834",
+      "buy_bid": "+6780",
+      "buy_req": "95",
+      "dt_prft_rt_n": "+0.89"
+    },
+    {
+      "stk_cd": "153490",
+      "stk_nm": "우리이앤엘하루틴",
+      "cur_prc": "+3070",
+      "flu_sig": "2",
+      "pred_pre": "+10",
+      "flu_rt": "+0.33",
+      "acc_trde_qty": "567",
+      "sel_bid": "+3065",
+      "sel_req": "6",
+      "buy_bid": "-3030",
+      "buy_req": "1",
+      "dt_prft_rt_n": "-0.65"
+    },
+    {
+      "stk_cd": "038060",
+      "stk_nm": "루멘스바이오스",
+      "cur_prc": "599",
+      "flu_sig": "3",
+      "pred_pre": "0",
+      "flu_rt": "0.00",
+      "acc_trde_qty": "0",
+      "sel_bid": "0",
+      "sel_req": "0",
+      "buy_bid": "0",
+      "buy_req": "0",
+      "dt_prft_rt_n": "0.00"
+    },
+    {
+      "stk_cd": "020760",
+      "stk_nm": "일진디스플",
+      "cur_prc": "902",
+      "flu_sig": "3",
+      "pred_pre": "0",
+      "flu_rt": "0.00",
+      "acc_trde_qty": "0",
+      "sel_bid": "0",
+      "sel_req": "0",
+      "buy_bid": "0",
+      "buy_req": "0",
+      "dt_prft_rt_n": "0.00"
+    },
+    {
+      "stk_cd": "046890",
+      "stk_nm": "서울반도체",
+      "cur_prc": "-8360",
+      "flu_sig": "5",
+      "pred_pre": "-50",
+      "flu_rt": "-0.59",
+      "acc_trde_qty": "180983",
+      "sel_bid": "-8390",
+      "sel_req": "28",
+      "buy_bid": "-8360",
+      "buy_req": "4",
+      "dt_prft_rt_n": "+1.95"
+    },
+    {
+      "stk_cd": "004710",
+      "stk_nm": "한솔테크닉스",
+      "cur_prc": "-5930",
+      "flu_sig": "5",
+      "pred_pre": "-90",
+      "flu_rt": "-1.50",
+      "acc_trde_qty": "216309",
+      "sel_bid": "-5910",
+      "sel_req": "20",
+      "buy_bid": "-5870",
+      "buy_req": "49",
+      "dt_prft_rt_n": "-0.84"
+    },
+    {
+      "stk_cd": "082850",
+      "stk_nm": "우리바이오",
+      "cur_prc": "-3250",
+      "flu_sig": "5",
+      "pred_pre": "-55",
+      "flu_rt": "-1.66",
+      "acc_trde_qty": "21567",
+      "sel_bid": "-3250",
+      "sel_req": "93",
+      "buy_bid": "-3230",
+      "buy_req": "5",
+      "dt_prft_rt_n": "-2.69"
+    },
+    {
+      "stk_cd": "011070",
+      "stk_nm": "LG이노텍",
+      "cur_prc": "-308000",
+      "flu_sig": "5",
+      "pred_pre": "-7000",
+      "flu_rt": "-2.22",
+      "acc_trde_qty": "103590",
+      "sel_bid": "-308000",
+      "sel_req": "70",
+      "buy_bid": "-307500",
+      "buy_req": "191",
+      "dt_prft_rt_n": "-1.91"
+    },
+    {
+      "stk_cd": "082800",
+      "stk_nm": "비보존 제약",
+      "cur_prc": "-2975",
+      "flu_sig": "5",
+      "pred_pre": "-125",
+      "flu_rt": "-4.03",
+      "acc_trde_qty": "99167",
+      "sel_bid": "-2990",
+      "sel_req": "3",
+      "buy_bid": "-2965",
+      "buy_req": "146",
+      "dt_prft_rt_n": "-0.67"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "089860",
+        "name": "롯데렌탈",
+        "volume": "2753",
+        "tradingAmount": "160832100",
+        "marketCapitalization": "2116837320400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001740",
+        "name": "SK네트웍스",
+        "volume": "371562",
+        "tradingAmount": "2195649075",
+        "marketCapitalization": "1201557395110",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "403550",
+        "name": "쏘카",
+        "volume": "11477",
+        "tradingAmount": "115469335",
+        "marketCapitalization": "374280103960",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "381970",
+        "name": "KG모빌리티플랫폼",
+        "volume": "80591",
+        "tradingAmount": "382319095",
+        "marketCapitalization": "237269321280",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "038390",
+        "name": "레드캡투어",
+        "volume": "13712",
+        "tradingAmount": "136534890",
+        "marketCapitalization": "165536137800",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

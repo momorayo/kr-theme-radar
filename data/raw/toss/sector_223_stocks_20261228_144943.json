@@ -1,0 +1,38 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "004990",
+        "name": "롯데지주",
+        "volume": "118666",
+        "tradingAmount": "3184638850",
+        "marketCapitalization": "2721592326700",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "282330",
+        "name": "BGF리테일",
+        "volume": "18069",
+        "tradingAmount": "2535549250",
+        "marketCapitalization": "2402954586500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "139480",
+        "name": "이마트",
+        "volume": "72367",
+        "tradingAmount": "5248599950",
+        "marketCapitalization": "1948048414200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "007070",
+        "name": "GS리테일",
+        "volume": "23904",
+        "tradingAmount": "505866750",
+        "marketCapitalization": "1772477198000",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

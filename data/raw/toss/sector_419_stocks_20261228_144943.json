@@ -1,0 +1,86 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "006110",
+        "name": "삼아알미늄",
+        "volume": "100296",
+        "tradingAmount": "5696486450",
+        "marketCapitalization": "849938171000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "417200",
+        "name": "LS머트리얼즈",
+        "volume": "282171",
+        "tradingAmount": "2989859285",
+        "marketCapitalization": "707646813140",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "354320",
+        "name": "알멕",
+        "volume": "311884",
+        "tradingAmount": "17509871450",
+        "marketCapitalization": "325960431000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001780",
+        "name": "알루코",
+        "volume": "198328",
+        "tradingAmount": "252813232",
+        "marketCapitalization": "125007700412",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "018470",
+        "name": "조일알미늄",
+        "volume": "30098",
+        "tradingAmount": "144574282",
+        "marketCapitalization": "121946346360",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "017510",
+        "name": "세명전기",
+        "volume": "60246",
+        "tradingAmount": "375594480",
+        "marketCapitalization": "95592420000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "128660",
+        "name": "피제이메탈",
+        "volume": "45933",
+        "tradingAmount": "106123479",
+        "marketCapitalization": "57915866615",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "186230",
+        "name": "그린플러스",
+        "volume": "8957",
+        "tradingAmount": "34336107",
+        "marketCapitalization": "42315728500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "009620",
+        "name": "삼보산업",
+        "volume": "3025",
+        "tradingAmount": "13827475",
+        "marketCapitalization": "20031201400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "054410",
+        "name": "케이피티유",
+        "volume": "6424",
+        "tradingAmount": "16068225",
+        "marketCapitalization": "14631064420",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

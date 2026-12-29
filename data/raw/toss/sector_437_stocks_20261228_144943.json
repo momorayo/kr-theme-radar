@@ -1,0 +1,54 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "097950",
+        "name": "CJ제일제당",
+        "volume": "17326",
+        "tradingAmount": "3206574250",
+        "marketCapitalization": "2936137494900",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "145990",
+        "name": "삼양사",
+        "volume": "1244",
+        "tradingAmount": "57466250",
+        "marketCapitalization": "481908765000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "005610",
+        "name": "삼립",
+        "volume": "1098",
+        "tradingAmount": "43595000",
+        "marketCapitalization": "341277305950",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001130",
+        "name": "대한제분",
+        "volume": "7595",
+        "tradingAmount": "81880220",
+        "marketCapitalization": "182858000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "008040",
+        "name": "사조동아원",
+        "volume": "5978",
+        "tradingAmount": "38123290",
+        "marketCapitalization": "89203387200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "002680",
+        "name": "한탑",
+        "volume": "4050",
+        "tradingAmount": "12227595",
+        "marketCapitalization": "24353934200",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

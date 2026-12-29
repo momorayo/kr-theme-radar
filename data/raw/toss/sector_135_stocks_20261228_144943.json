@@ -1,0 +1,254 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "357780",
+        "name": "솔브레인",
+        "volume": "13589",
+        "tradingAmount": "3079716500",
+        "marketCapitalization": "1800738029000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "036830",
+        "name": "솔브레인홀딩스",
+        "volume": "17782",
+        "tradingAmount": "685597050",
+        "marketCapitalization": "805806453300",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "002840",
+        "name": "미원상사",
+        "volume": "1537",
+        "tradingAmount": "221460050",
+        "marketCapitalization": "646200000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "102710",
+        "name": "이엔에프테크놀로지",
+        "volume": "38653",
+        "tradingAmount": "1570569675",
+        "marketCapitalization": "595088369400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "213420",
+        "name": "덕산네오룩스",
+        "volume": "50936",
+        "tradingAmount": "929886330",
+        "marketCapitalization": "459873435080",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "336370",
+        "name": "솔루스첨단소재",
+        "volume": "129725",
+        "tradingAmount": "726956345",
+        "marketCapitalization": "414625900476",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "170920",
+        "name": "엘티씨",
+        "volume": "597578",
+        "tradingAmount": "24040216225",
+        "marketCapitalization": "406718851000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "104830",
+        "name": "원익머트리얼즈",
+        "volume": "35707",
+        "tradingAmount": "1111359650",
+        "marketCapitalization": "397152000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "108320",
+        "name": "LX세미콘",
+        "volume": "26316",
+        "tradingAmount": "628739450",
+        "marketCapitalization": "393596060000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "089010",
+        "name": "켐트로닉스",
+        "volume": "25438",
+        "tradingAmount": "491324960",
+        "marketCapitalization": "328860229470",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "278280",
+        "name": "천보",
+        "volume": "22108",
+        "tradingAmount": "554763800",
+        "marketCapitalization": "300811763750",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "272290",
+        "name": "이녹스첨단소재",
+        "volume": "197642",
+        "tradingAmount": "2947505890",
+        "marketCapitalization": "285903879060",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "0015G0",
+        "name": "그린광학",
+        "volume": "3989836",
+        "tradingAmount": "64838045925",
+        "marketCapitalization": "169920895320",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "317330",
+        "name": "덕산테코피아",
+        "volume": "21516",
+        "tradingAmount": "171551660",
+        "marketCapitalization": "165860330400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "123860",
+        "name": "아나패스",
+        "volume": "7617",
+        "tradingAmount": "76975265",
+        "marketCapitalization": "123173896400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "371950",
+        "name": "풍원정밀",
+        "volume": "48116",
+        "tradingAmount": "200405425",
+        "marketCapitalization": "115366654540",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "148150",
+        "name": "세경하이테크",
+        "volume": "32355",
+        "tradingAmount": "96452905",
+        "marketCapitalization": "107872452630",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "052420",
+        "name": "오성첨단소재",
+        "volume": "7355",
+        "tradingAmount": "60045770",
+        "marketCapitalization": "81150934970",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "044990",
+        "name": "에이치엔에스하이텍",
+        "volume": "5616",
+        "tradingAmount": "55829280",
+        "marketCapitalization": "75624582000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "155650",
+        "name": "와이엠씨",
+        "volume": "45700",
+        "tradingAmount": "169136480",
+        "marketCapitalization": "68162378400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "054040",
+        "name": "한국컴퓨터",
+        "volume": "29103",
+        "tradingAmount": "113430125",
+        "marketCapitalization": "62517318100",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "457370",
+        "name": "한켐",
+        "volume": "19999",
+        "tradingAmount": "121908280",
+        "marketCapitalization": "49209517400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "094970",
+        "name": "제이엠티",
+        "volume": "39774",
+        "tradingAmount": "95553285",
+        "marketCapitalization": "40446999600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "059100",
+        "name": "아이컴포넌트",
+        "volume": "13302",
+        "tradingAmount": "65120159",
+        "marketCapitalization": "34682568300",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "239890",
+        "name": "피엔에이치테크",
+        "volume": "6756",
+        "tradingAmount": "20045515",
+        "marketCapitalization": "30105337650",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "365590",
+        "name": "하이딥",
+        "volume": "214398",
+        "tradingAmount": "305677874",
+        "marketCapitalization": "24150344800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "083470",
+        "name": "이엠앤아이",
+        "volume": "38258",
+        "tradingAmount": "35204636",
+        "marketCapitalization": "19526401035",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "475660",
+        "name": "에스켐",
+        "volume": "1760",
+        "tradingAmount": "4027580",
+        "marketCapitalization": "18595463075",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "347770",
+        "name": "핌스",
+        "volume": "3286",
+        "tradingAmount": "12604864",
+        "marketCapitalization": "16722858600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "060230",
+        "name": "제이케이시냅스",
+        "volume": "739469",
+        "tradingAmount": "428994805",
+        "marketCapitalization": "11936569440",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "250930",
+        "name": "예선테크",
+        "volume": "45299",
+        "tradingAmount": "45449865",
+        "marketCapitalization": "6567087560",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

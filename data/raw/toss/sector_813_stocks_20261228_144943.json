@@ -1,0 +1,358 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "207940",
+        "name": "삼성바이오로직스",
+        "volume": "40529",
+        "tradingAmount": "59315005500",
+        "marketCapitalization": "69296477077000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "302440",
+        "name": "SK바이오사이언스",
+        "volume": "43952",
+        "tradingAmount": "1652119300",
+        "marketCapitalization": "2902892461000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "237690",
+        "name": "에스티팜",
+        "volume": "110982",
+        "tradingAmount": "9472816250",
+        "marketCapitalization": "1716059643600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "006120",
+        "name": "SK디스커버리",
+        "volume": "36160",
+        "tradingAmount": "2792262700",
+        "marketCapitalization": "1422546337100",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "475960",
+        "name": "토모큐브",
+        "volume": "262418",
+        "tradingAmount": "11928382450",
+        "marketCapitalization": "574758821100",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "0120G0",
+        "name": "삼양바이오팜",
+        "volume": "51037",
+        "tradingAmount": "3126447500",
+        "marketCapitalization": "457306005000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "187660",
+        "name": "페니트리움바이오",
+        "volume": "378732",
+        "tradingAmount": "2477176835",
+        "marketCapitalization": "414501319440",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "494120",
+        "name": "큐리오시스",
+        "volume": "743233",
+        "tradingAmount": "21790505125",
+        "marketCapitalization": "385309041000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "394800",
+        "name": "쓰리빌리언",
+        "volume": "1512395",
+        "tradingAmount": "18851533435",
+        "marketCapitalization": "350779306060",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "053030",
+        "name": "바이넥스",
+        "volume": "104594",
+        "tradingAmount": "869290720",
+        "marketCapitalization": "266049290320",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "287840",
+        "name": "인투셀",
+        "volume": "25680",
+        "tradingAmount": "382301920",
+        "marketCapitalization": "227132035200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "217730",
+        "name": "강스템바이오텍",
+        "volume": "146428",
+        "tradingAmount": "305082374",
+        "marketCapitalization": "202686691095",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "376270",
+        "name": "HEM파마",
+        "volume": "32065",
+        "tradingAmount": "961658750",
+        "marketCapitalization": "195195391950",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "064550",
+        "name": "바이오니아",
+        "volume": "986071",
+        "tradingAmount": "8089714125",
+        "marketCapitalization": "188673227210",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "314130",
+        "name": "지놈앤컴퍼니",
+        "volume": "121155",
+        "tradingAmount": "354361642",
+        "marketCapitalization": "157749420255",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "048870",
+        "name": "시너지이노베이션",
+        "volume": "87257",
+        "tradingAmount": "103213580",
+        "marketCapitalization": "104142430266",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "223250",
+        "name": "드림씨아이에스",
+        "volume": "2169779",
+        "tradingAmount": "10772262930",
+        "marketCapitalization": "103690871460",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "389030",
+        "name": "지니너스",
+        "volume": "2216532",
+        "tradingAmount": "6205660890",
+        "marketCapitalization": "90011339235",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "456070",
+        "name": "이엔셀",
+        "volume": "128684",
+        "tradingAmount": "924881560",
+        "marketCapitalization": "82611082330",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "092040",
+        "name": "아미코젠",
+        "volume": "212512",
+        "tradingAmount": "244344974",
+        "marketCapitalization": "80123208858",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "334970",
+        "name": "프레스티지바이오로직스",
+        "volume": "21356",
+        "tradingAmount": "21621253",
+        "marketCapitalization": "79774205562",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "066700",
+        "name": "테라젠이텍스",
+        "volume": "261738",
+        "tradingAmount": "574142706",
+        "marketCapitalization": "77585221800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "191420",
+        "name": "테고사이언스",
+        "volume": "3421",
+        "tradingAmount": "28117980",
+        "marketCapitalization": "65600467060",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "382150",
+        "name": "온코크로스",
+        "volume": "92160",
+        "tradingAmount": "482885720",
+        "marketCapitalization": "65362233540",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "222110",
+        "name": "팬젠",
+        "volume": "1261",
+        "tradingAmount": "5964955",
+        "marketCapitalization": "64869643200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "217330",
+        "name": "싸이토젠",
+        "volume": "41826",
+        "tradingAmount": "110322840",
+        "marketCapitalization": "63143663310",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "002760",
+        "name": "보락",
+        "volume": "25461",
+        "tradingAmount": "24824700",
+        "marketCapitalization": "58642100000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "278650",
+        "name": "HLB바이오스텝",
+        "volume": "37844",
+        "tradingAmount": "114373835",
+        "marketCapitalization": "52820159880",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "086040",
+        "name": "바이오톡스텍",
+        "volume": "2086301",
+        "tradingAmount": "8370831177",
+        "marketCapitalization": "51305764105",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "461030",
+        "name": "아이엠비디엑스",
+        "volume": "643086",
+        "tradingAmount": "2193423268",
+        "marketCapitalization": "45583764060",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "311690",
+        "name": "CJ 바이오사이언스",
+        "volume": "32493",
+        "tradingAmount": "101670452",
+        "marketCapitalization": "39261713310",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "002630",
+        "name": "오리엔트바이오",
+        "volume": "2005720",
+        "tradingAmount": "2983216059",
+        "marketCapitalization": "38213373039",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "038070",
+        "name": "서린바이오",
+        "volume": "78430",
+        "tradingAmount": "325204638",
+        "marketCapitalization": "37760744560",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "359090",
+        "name": "씨엔알리서치",
+        "volume": "152930",
+        "tradingAmount": "522699030",
+        "marketCapitalization": "36489906700",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "196300",
+        "name": "HLB펩",
+        "volume": "2357",
+        "tradingAmount": "7109840",
+        "marketCapitalization": "28671719940",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "215380",
+        "name": "콜마바이오텍",
+        "volume": "12938",
+        "tradingAmount": "21160071",
+        "marketCapitalization": "28240028528",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "464280",
+        "name": "티디에스팜",
+        "volume": "25011",
+        "tradingAmount": "115665022",
+        "marketCapitalization": "27097000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "388610",
+        "name": "지에프씨생명과학",
+        "volume": "662",
+        "tradingAmount": "3291170",
+        "marketCapitalization": "26231415105",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "432980",
+        "name": "엠에프씨",
+        "volume": "17415",
+        "tradingAmount": "46301805",
+        "marketCapitalization": "22939951140",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "187220",
+        "name": "디티앤씨",
+        "volume": "7540",
+        "tradingAmount": "13903687",
+        "marketCapitalization": "21056052591",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "226330",
+        "name": "신테카바이오",
+        "volume": "44944",
+        "tradingAmount": "36554522",
+        "marketCapitalization": "20304343575",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "383930",
+        "name": "디티앤씨알오",
+        "volume": "244211",
+        "tradingAmount": "318943093",
+        "marketCapitalization": "20114292240",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "373110",
+        "name": "엑셀세라퓨틱스",
+        "volume": "132974",
+        "tradingAmount": "83230238",
+        "marketCapitalization": "10290164430",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "199730",
+        "name": "바이오인프라",
+        "volume": "30411",
+        "tradingAmount": "51844295",
+        "marketCapitalization": "8308338836",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

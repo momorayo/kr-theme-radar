@@ -1,0 +1,46 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "060720",
+        "name": "KH바텍",
+        "volume": "8776103",
+        "tradingAmount": "166272192370",
+        "marketCapitalization": "383101011560",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "441270",
+        "name": "파인엠텍",
+        "volume": "155064",
+        "tradingAmount": "837460760",
+        "marketCapitalization": "255052075740",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "106240",
+        "name": "파인테크닉스",
+        "volume": "879104",
+        "tradingAmount": "1587217766",
+        "marketCapitalization": "43887695436",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "096630",
+        "name": "에스코넥",
+        "volume": "31116",
+        "tradingAmount": "61261837",
+        "marketCapitalization": "30974706173",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "131760",
+        "name": "파인텍",
+        "volume": "29751",
+        "tradingAmount": "29716439",
+        "marketCapitalization": "8695002316",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

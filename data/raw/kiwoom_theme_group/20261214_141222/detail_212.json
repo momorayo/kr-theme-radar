@@ -1,0 +1,171 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-14T14:12:40+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "212",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "212",
+    "thema_nm": "방위산업",
+    "stk_num": "10",
+    "flu_sig": "2",
+    "flu_rt": "+1.50",
+    "rising_stk_num": "9",
+    "fall_stk_num": "1",
+    "dt_prft_rt": "+3.34",
+    "main_stk": "대양전기공업, HD한국조선해양"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 10,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 10,
+  "rows": [
+    {
+      "stk_cd": "108380",
+      "stk_nm": "대양전기공업",
+      "cur_prc": "+17710",
+      "flu_sig": "2",
+      "pred_pre": "+900",
+      "flu_rt": "+5.35",
+      "acc_trde_qty": "30013",
+      "sel_bid": "+17740",
+      "sel_req": "11",
+      "buy_bid": "+17720",
+      "buy_req": "10",
+      "dt_prft_rt_n": "-1.39"
+    },
+    {
+      "stk_cd": "009540",
+      "stk_nm": "HD한국조선해양",
+      "cur_prc": "+259500",
+      "flu_sig": "2",
+      "pred_pre": "+7000",
+      "flu_rt": "+2.77",
+      "acc_trde_qty": "111696",
+      "sel_bid": "+259500",
+      "sel_req": "184",
+      "buy_bid": "+259000",
+      "buy_req": "566",
+      "dt_prft_rt_n": "+2.57"
+    },
+    {
+      "stk_cd": "095190",
+      "stk_nm": "신화프리텍",
+      "cur_prc": "+1524",
+      "flu_sig": "2",
+      "pred_pre": "+39",
+      "flu_rt": "+2.63",
+      "acc_trde_qty": "58328",
+      "sel_bid": "+1524",
+      "sel_req": "3250",
+      "buy_bid": "+1522",
+      "buy_req": "73",
+      "dt_prft_rt_n": "-3.05"
+    },
+    {
+      "stk_cd": "097230",
+      "stk_nm": "HJ중공업",
+      "cur_prc": "+11490",
+      "flu_sig": "2",
+      "pred_pre": "+280",
+      "flu_rt": "+2.50",
+      "acc_trde_qty": "50767",
+      "sel_bid": "+11490",
+      "sel_req": "702",
+      "buy_bid": "+11410",
+      "buy_req": "172",
+      "dt_prft_rt_n": "+0.35"
+    },
+    {
+      "stk_cd": "042660",
+      "stk_nm": "한화오션",
+      "cur_prc": "+51300",
+      "flu_sig": "2",
+      "pred_pre": "+900",
+      "flu_rt": "+1.79",
+      "acc_trde_qty": "257487",
+      "sel_bid": "+51300",
+      "sel_req": "2684",
+      "buy_bid": "+51200",
+      "buy_req": "318",
+      "dt_prft_rt_n": "-1.72"
+    },
+    {
+      "stk_cd": "065450",
+      "stk_nm": "빅텍",
+      "cur_prc": "+2815",
+      "flu_sig": "2",
+      "pred_pre": "+35",
+      "flu_rt": "+1.26",
+      "acc_trde_qty": "213639",
+      "sel_bid": "+2815",
+      "sel_req": "2741",
+      "buy_bid": "+2810",
+      "buy_req": "3712",
+      "dt_prft_rt_n": "-1.05"
+    },
+    {
+      "stk_cd": "010820",
+      "stk_nm": "퍼스텍",
+      "cur_prc": "+4410",
+      "flu_sig": "2",
+      "pred_pre": "+30",
+      "flu_rt": "+0.68",
+      "acc_trde_qty": "195684",
+      "sel_bid": "+4415",
+      "sel_req": "1146",
+      "buy_bid": "+4400",
+      "buy_req": "774",
+      "dt_prft_rt_n": "+1.50"
+    },
+    {
+      "stk_cd": "013810",
+      "stk_nm": "스페코",
+      "cur_prc": "+1214",
+      "flu_sig": "2",
+      "pred_pre": "+4",
+      "flu_rt": "+0.33",
+      "acc_trde_qty": "51200",
+      "sel_bid": "+1219",
+      "sel_req": "47",
+      "buy_bid": "+1214",
+      "buy_req": "167",
+      "dt_prft_rt_n": "-2.18"
+    },
+    {
+      "stk_cd": "047810",
+      "stk_nm": "한국항공우주",
+      "cur_prc": "+101600",
+      "flu_sig": "2",
+      "pred_pre": "+100",
+      "flu_rt": "+0.10",
+      "acc_trde_qty": "121896",
+      "sel_bid": "+101600",
+      "sel_req": "231",
+      "buy_bid": "101500",
+      "buy_req": "371",
+      "dt_prft_rt_n": "-4.33"
+    },
+    {
+      "stk_cd": "003570",
+      "stk_nm": "SNT다이내믹스",
+      "cur_prc": "-30650",
+      "flu_sig": "5",
+      "pred_pre": "-650",
+      "flu_rt": "-2.08",
+      "acc_trde_qty": "18160",
+      "sel_bid": "-30700",
+      "sel_req": "60",
+      "buy_bid": "-30650",
+      "buy_req": "13",
+      "dt_prft_rt_n": "-1.76"
+    }
+  ]
+}

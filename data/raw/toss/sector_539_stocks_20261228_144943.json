@@ -1,0 +1,62 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "094280",
+        "name": "효성ITX",
+        "volume": "4120",
+        "tradingAmount": "47020500",
+        "marketCapitalization": "132919300000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "058850",
+        "name": "KTcs",
+        "volume": "122718",
+        "tradingAmount": "311061106",
+        "marketCapitalization": "106409436500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "058860",
+        "name": "KTis",
+        "volume": "67235",
+        "tradingAmount": "183741601",
+        "marketCapitalization": "86206593240",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "377480",
+        "name": "마음AI",
+        "volume": "51371",
+        "tradingAmount": "525297345",
+        "marketCapitalization": "72311496750",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "070590",
+        "name": "인티큐브",
+        "volume": "13202",
+        "tradingAmount": "35201035",
+        "marketCapitalization": "36780730650",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "064480",
+        "name": "브리지텍",
+        "volume": "39255",
+        "tradingAmount": "107574070",
+        "marketCapitalization": "33287712500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "067010",
+        "name": "이씨에스",
+        "volume": "16205",
+        "tradingAmount": "48009504",
+        "marketCapitalization": "28861962500",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

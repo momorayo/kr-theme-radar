@@ -1,0 +1,102 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "078160",
+        "name": "메디포스트",
+        "volume": "44076",
+        "tradingAmount": "422238920",
+        "marketCapitalization": "374011912620",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "054950",
+        "name": "제이브이엠",
+        "volume": "28029",
+        "tradingAmount": "784267300",
+        "marketCapitalization": "325924651000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "032620",
+        "name": "GC메디아이",
+        "volume": "19093393",
+        "tradingAmount": "87843493801",
+        "marketCapitalization": "214008269900",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "144510",
+        "name": "지씨셀",
+        "volume": "27808",
+        "tradingAmount": "333649490",
+        "marketCapitalization": "191342165840",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "223250",
+        "name": "드림씨아이에스",
+        "volume": "2169320",
+        "tradingAmount": "10769845160",
+        "marketCapitalization": "103690871460",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "099750",
+        "name": "이지케어텍",
+        "volume": "48507",
+        "tradingAmount": "340571740",
+        "marketCapitalization": "95204435810",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "032850",
+        "name": "비트컴퓨터",
+        "volume": "936138",
+        "tradingAmount": "4724340511",
+        "marketCapitalization": "82119067420",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "439580",
+        "name": "블루엠텍",
+        "volume": "1257673",
+        "tradingAmount": "2715071686",
+        "marketCapitalization": "67423572120",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "221800",
+        "name": "지구홀딩스",
+        "volume": "20576",
+        "tradingAmount": "60241170",
+        "marketCapitalization": "47161479390",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "263700",
+        "name": "원익에이치앤엑스",
+        "volume": "29332",
+        "tradingAmount": "66271125",
+        "marketCapitalization": "43973163000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "384470",
+        "name": "코어라인소프트",
+        "volume": "59618",
+        "tradingAmount": "137258120",
+        "marketCapitalization": "40379249250",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "215380",
+        "name": "콜마바이오텍",
+        "volume": "12938",
+        "tradingAmount": "21160071",
+        "marketCapitalization": "28240028528",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

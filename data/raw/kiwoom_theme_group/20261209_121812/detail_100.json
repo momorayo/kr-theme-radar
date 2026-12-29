@@ -1,0 +1,87 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:29+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "100",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "100",
+    "thema_nm": "태양광_폴리실리콘",
+    "stk_num": "4",
+    "flu_sig": "5",
+    "flu_rt": "-0.23",
+    "rising_stk_num": "2",
+    "fall_stk_num": "2",
+    "dt_prft_rt": "+14.51",
+    "main_stk": "오성첨단소재, 롯데정밀화학"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 4,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 4,
+  "rows": [
+    {
+      "stk_cd": "052420",
+      "stk_nm": "오성첨단소재",
+      "cur_prc": "+8090",
+      "flu_sig": "2",
+      "pred_pre": "+70",
+      "flu_rt": "+0.87",
+      "acc_trde_qty": "11891",
+      "sel_bid": "+8090",
+      "sel_req": "23",
+      "buy_bid": "+8040",
+      "buy_req": "9",
+      "dt_prft_rt_n": "+2.93"
+    },
+    {
+      "stk_cd": "004000",
+      "stk_nm": "롯데정밀화학",
+      "cur_prc": "+32800",
+      "flu_sig": "2",
+      "pred_pre": "+50",
+      "flu_rt": "+0.15",
+      "acc_trde_qty": "15824",
+      "sel_bid": "+32800",
+      "sel_req": "42",
+      "buy_bid": "32750",
+      "buy_req": "275",
+      "dt_prft_rt_n": "+4.13"
+    },
+    {
+      "stk_cd": "009830",
+      "stk_nm": "한화솔루션",
+      "cur_prc": "-23150",
+      "flu_sig": "5",
+      "pred_pre": "-150",
+      "flu_rt": "-0.64",
+      "acc_trde_qty": "667865",
+      "sel_bid": "-23150",
+      "sel_req": "1652",
+      "buy_bid": "-23100",
+      "buy_req": "1716",
+      "dt_prft_rt_n": "+2.89"
+    },
+    {
+      "stk_cd": "010060",
+      "stk_nm": "OCI홀딩스",
+      "cur_prc": "-182900",
+      "flu_sig": "5",
+      "pred_pre": "-2000",
+      "flu_rt": "-1.08",
+      "acc_trde_qty": "69574",
+      "sel_bid": "-183000",
+      "sel_req": "9",
+      "buy_bid": "-182900",
+      "buy_req": "16",
+      "dt_prft_rt_n": "+1.39"
+    }
+  ]
+}

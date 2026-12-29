@@ -1,0 +1,30 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "009450",
+        "name": "경동나비엔",
+        "volume": "9647",
+        "tradingAmount": "642829250",
+        "marketCapitalization": "967354508800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "037070",
+        "name": "파세코",
+        "volume": "22094",
+        "tradingAmount": "159299090",
+        "marketCapitalization": "143400000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "002700",
+        "name": "신일전자",
+        "volume": "126085",
+        "tradingAmount": "126660288",
+        "marketCapitalization": "65875258605",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

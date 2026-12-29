@@ -1,0 +1,22 @@
+P2 LS metrics + WebSocket smoke-test patch
+
+Copy the files in this archive over the matching paths in the project root.
+This is a minimal changed-files patch; it does not include .env, caches, or data.
+
+Changed:
+- project2/scripts/admin_manager.py: record LS combined quote lookup duration and accurate LS request counters.
+- project2/scripts/analyzer.py: retain LS quote provider and previous close in member records.
+- project2/scripts/member_return_collector.py: expose LS-provided return and previous-close coverage metrics.
+- project2/scripts/server.py: aggregate/display LS direct-return metrics rather than showing misleading zero additional lookups.
+- project2/web/performance.html: remove undefined timing fields from LS previous-close status; show actual LS lookup and request counts.
+- project2/scripts/ls_ws_smoke_test.py and run_ls_ws_smoke_test.bat: read-only test of one or a few KOSPI/KOSDAQ real-time subscriptions.
+
+After applying:
+1. Restart P2 with run_project2.bat.
+2. Run T30 and confirm the status includes LS-provided return count and previous-close coverage.
+3. For WebSocket testing during KRX trading hours, run:
+   run_ls_ws_smoke_test.bat --kospi 005930 --kosdaq 247540
+   Replace sample codes if needed with one valid KOSPI and one valid KOSDAQ symbol.
+
+Do not subscribe all 776 symbols yet. First verify actual tick reception and confirm LS account subscription limits.
+The WebSocket test is separate from the P2 dashboard and does not activate live updates in the app.

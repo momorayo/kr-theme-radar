@@ -1,0 +1,14 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "005930",
+        "name": "삼성전자",
+        "volume": "11776020",
+        "tradingAmount": "2126796769450",
+        "marketCapitalization": "1200758998382300",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

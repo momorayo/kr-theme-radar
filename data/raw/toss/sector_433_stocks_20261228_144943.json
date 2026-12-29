@@ -1,0 +1,78 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "003230",
+        "name": "삼양식품",
+        "volume": "29945",
+        "tradingAmount": "32743004500",
+        "marketCapitalization": "8226050196000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "271560",
+        "name": "오리온",
+        "volume": "67112",
+        "tradingAmount": "7931231550",
+        "marketCapitalization": "4620915317200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "026960",
+        "name": "동서",
+        "volume": "67790",
+        "tradingAmount": "1686485550",
+        "marketCapitalization": "2492500000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "004370",
+        "name": "농심",
+        "volume": "23242",
+        "tradingAmount": "8337412500",
+        "marketCapitalization": "2113718095000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "280360",
+        "name": "롯데웰푸드",
+        "volume": "14117",
+        "tradingAmount": "1966810600",
+        "marketCapitalization": "1298765391400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "267980",
+        "name": "매일유업",
+        "volume": "2294",
+        "tradingAmount": "77806000",
+        "marketCapitalization": "257163692000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "101530",
+        "name": "해태제과식품",
+        "volume": "19795",
+        "tradingAmount": "89074730",
+        "marketCapitalization": "131316867220",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "264900",
+        "name": "크라운제과",
+        "volume": "1574",
+        "tradingAmount": "10807935",
+        "marketCapitalization": "91537392200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "188040",
+        "name": "바이오포트",
+        "volume": "13958",
+        "tradingAmount": "71559290",
+        "marketCapitalization": "24519573920",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

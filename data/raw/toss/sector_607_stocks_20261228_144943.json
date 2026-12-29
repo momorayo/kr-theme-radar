@@ -1,0 +1,22 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "061090",
+        "name": "세나테크놀로지",
+        "volume": "8142",
+        "tradingAmount": "237203625",
+        "marketCapitalization": "164356500000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "000040",
+        "name": "다이나맥",
+        "volume": "8186",
+        "tradingAmount": "9629908",
+        "marketCapitalization": "23865818668",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

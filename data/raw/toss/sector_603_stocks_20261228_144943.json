@@ -1,0 +1,54 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "025900",
+        "name": "동화기업",
+        "volume": "61223",
+        "tradingAmount": "265972385",
+        "marketCapitalization": "220176976175",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "000180",
+        "name": "성창기업지주",
+        "volume": "5945",
+        "tradingAmount": "33163600",
+        "marketCapitalization": "80353843200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "446070",
+        "name": "유니드비티플러스",
+        "volume": "1969",
+        "tradingAmount": "6997558",
+        "marketCapitalization": "38996215125",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "014190",
+        "name": "원익큐브",
+        "volume": "25072",
+        "tradingAmount": "26420827",
+        "marketCapitalization": "37341799905",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "196700",
+        "name": "웹스",
+        "volume": "334254",
+        "tradingAmount": "699789995",
+        "marketCapitalization": "27421150896",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "002820",
+        "name": "SUN&L",
+        "volume": "11752",
+        "tradingAmount": "11324484",
+        "marketCapitalization": "11785750308",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

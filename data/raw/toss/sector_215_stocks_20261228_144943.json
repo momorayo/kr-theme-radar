@@ -1,0 +1,158 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "402340",
+        "name": "SK스퀘어",
+        "volume": "201874",
+        "tradingAmount": "140146931500",
+        "marketCapitalization": "93797962578000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "035420",
+        "name": "NAVER",
+        "volume": "355142",
+        "tradingAmount": "55441846200",
+        "marketCapitalization": "25199595485200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "139480",
+        "name": "이마트",
+        "volume": "72389",
+        "tradingAmount": "5250184450",
+        "marketCapitalization": "1948048414200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "257720",
+        "name": "실리콘투",
+        "volume": "435171",
+        "tradingAmount": "11724499625",
+        "marketCapitalization": "1793510492200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "035760",
+        "name": "CJ ENM",
+        "volume": "82119",
+        "tradingAmount": "3398093800",
+        "marketCapitalization": "940760706600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "079940",
+        "name": "가비아",
+        "volume": "12280",
+        "tradingAmount": "611000075",
+        "marketCapitalization": "658284550200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "042000",
+        "name": "카페24",
+        "volume": "304041",
+        "tradingAmount": "7422117650",
+        "marketCapitalization": "564560246150",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "122900",
+        "name": "아이마켓코리아",
+        "volume": "83102",
+        "tradingAmount": "698576870",
+        "marketCapitalization": "279130814000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "051160",
+        "name": "지어소프트",
+        "volume": "30780",
+        "tradingAmount": "554752050",
+        "marketCapitalization": "228641099520",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "090850",
+        "name": "현대이지웰",
+        "volume": "12914",
+        "tradingAmount": "57041868",
+        "marketCapitalization": "99352331260",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "366030",
+        "name": "나인앤컴퍼니",
+        "volume": "24146",
+        "tradingAmount": "82178950",
+        "marketCapitalization": "80307898250",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "0153R0",
+        "name": "바로팜",
+        "volume": "277541",
+        "tradingAmount": "1647109465",
+        "marketCapitalization": "70722979330",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "053280",
+        "name": "예스24",
+        "volume": "17095",
+        "tradingAmount": "46338644",
+        "marketCapitalization": "67750000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "080010",
+        "name": "이상네트웍스",
+        "volume": "2801",
+        "tradingAmount": "17511830",
+        "marketCapitalization": "59582534490",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "483350",
+        "name": "딜리셔스",
+        "volume": "48469",
+        "tradingAmount": "112680202",
+        "marketCapitalization": "52842136200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "290720",
+        "name": "푸드나무",
+        "volume": "58748",
+        "tradingAmount": "47556624",
+        "marketCapitalization": "31129806768",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "475460",
+        "name": "미트박스",
+        "volume": "4306",
+        "tradingAmount": "7331734",
+        "marketCapitalization": "28492365150",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "367000",
+        "name": "플래티어",
+        "volume": "9745",
+        "tradingAmount": "29611090",
+        "marketCapitalization": "25416267210",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "069920",
+        "name": "엑시온그룹",
+        "volume": "376635",
+        "tradingAmount": "341373127",
+        "marketCapitalization": "22479111176",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

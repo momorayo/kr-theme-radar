@@ -1,0 +1,102 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "051910",
+        "name": "LG화학",
+        "volume": "115061",
+        "tradingAmount": "31072453750",
+        "marketCapitalization": "19392539593200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "096770",
+        "name": "SK이노베이션",
+        "volume": "137913",
+        "tradingAmount": "12722252050",
+        "marketCapitalization": "15702176199400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "003670",
+        "name": "포스코퓨처엠",
+        "volume": "239799",
+        "tradingAmount": "41030654200",
+        "marketCapitalization": "14996332692000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "010950",
+        "name": "S-Oil",
+        "volume": "94333",
+        "tradingAmount": "9035952400",
+        "marketCapitalization": "10968447850500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "010060",
+        "name": "OCI홀딩스",
+        "volume": "272984",
+        "tradingAmount": "53828623900",
+        "marketCapitalization": "3417958033600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "003240",
+        "name": "태광산업",
+        "volume": "1248",
+        "tradingAmount": "1238603000",
+        "marketCapitalization": "1128987600000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "093370",
+        "name": "후성",
+        "volume": "662279",
+        "tradingAmount": "5698352655",
+        "marketCapitalization": "922576015940",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "006650",
+        "name": "대한유화",
+        "volume": "15943",
+        "tradingAmount": "1462839650",
+        "marketCapitalization": "594750000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "298000",
+        "name": "효성화학",
+        "volume": "3882",
+        "tradingAmount": "126980800",
+        "marketCapitalization": "124371400800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "445180",
+        "name": "퓨릿",
+        "volume": "12694",
+        "tradingAmount": "90515380",
+        "marketCapitalization": "123777369840",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "900250",
+        "name": "크리스탈신소재",
+        "volume": "100190",
+        "tradingAmount": "103317199",
+        "marketCapitalization": "36423856017",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "900310",
+        "name": "컬러레이",
+        "volume": "2464",
+        "tradingAmount": "4743374",
+        "marketCapitalization": "23785078095",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

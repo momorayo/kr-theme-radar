@@ -1,0 +1,46 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "035760",
+        "name": "CJ ENM",
+        "volume": "82283",
+        "tradingAmount": "3404785800",
+        "marketCapitalization": "940760706600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "067160",
+        "name": "SOOP",
+        "volume": "20814",
+        "tradingAmount": "749127550",
+        "marketCapitalization": "402222692400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "310200",
+        "name": "애니플러스",
+        "volume": "554116",
+        "tradingAmount": "1296476713",
+        "marketCapitalization": "123625921320",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "039340",
+        "name": "한국경제TV",
+        "volume": "22",
+        "tradingAmount": "104550",
+        "marketCapitalization": "104610000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "089230",
+        "name": "THE E&M",
+        "volume": "196700",
+        "tradingAmount": "444628975",
+        "marketCapitalization": "90048046500",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

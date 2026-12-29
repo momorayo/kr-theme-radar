@@ -1,0 +1,1734 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "005380",
+        "name": "현대차",
+        "volume": "771408",
+        "tradingAmount": "240315652500",
+        "marketCapitalization": "76100895212100",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "000270",
+        "name": "기아",
+        "volume": "398198",
+        "tradingAmount": "43605526750",
+        "marketCapitalization": "43687214476200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "012330",
+        "name": "현대모비스",
+        "volume": "258558",
+        "tradingAmount": "116937923250",
+        "marketCapitalization": "41452199977500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "066570",
+        "name": "LG전자",
+        "volume": "552151",
+        "tradingAmount": "94978108150",
+        "marketCapitalization": "29897264219400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "086280",
+        "name": "현대글로비스",
+        "volume": "143107",
+        "tradingAmount": "32100915750",
+        "marketCapitalization": "17587500000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "047050",
+        "name": "포스코인터내셔널",
+        "volume": "318920",
+        "tradingAmount": "17107233250",
+        "marketCapitalization": "9376684600400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "161390",
+        "name": "한국타이어앤테크놀로지",
+        "volume": "106977",
+        "tradingAmount": "6962617250",
+        "marketCapitalization": "8064266991900",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "018880",
+        "name": "한온시스템",
+        "volume": "4249944",
+        "tradingAmount": "16615990000",
+        "marketCapitalization": "3961330180120",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "002380",
+        "name": "KCC",
+        "volume": "26186",
+        "tradingAmount": "12068071750",
+        "marketCapitalization": "3888231888500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "007340",
+        "name": "DN오토모티브",
+        "volume": "99620",
+        "tradingAmount": "4765584400",
+        "marketCapitalization": "2913841077000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "437730",
+        "name": "삼현",
+        "volume": "545561",
+        "tradingAmount": "43623349700",
+        "marketCapitalization": "2549004932200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "005850",
+        "name": "에스엘",
+        "volume": "69798",
+        "tradingAmount": "3631219950",
+        "marketCapitalization": "2452481856000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "204320",
+        "name": "HL만도",
+        "volume": "432362",
+        "tradingAmount": "20092759575",
+        "marketCapitalization": "2162375376000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "011210",
+        "name": "현대위아",
+        "volume": "54733",
+        "tradingAmount": "2968441650",
+        "marketCapitalization": "1506607598200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "073240",
+        "name": "금호타이어",
+        "volume": "217579",
+        "tradingAmount": "1140045840",
+        "marketCapitalization": "1499498698140",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "120110",
+        "name": "코오롱인더",
+        "volume": "58288",
+        "tradingAmount": "2154097225",
+        "marketCapitalization": "1186913766000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "065350",
+        "name": "신성델타테크",
+        "volume": "110212",
+        "tradingAmount": "3966437825",
+        "marketCapitalization": "985299535800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001820",
+        "name": "삼화콘덴서",
+        "volume": "111769",
+        "tradingAmount": "10090243200",
+        "marketCapitalization": "961537500000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "298050",
+        "name": "HS효성첨단소재",
+        "volume": "8164",
+        "tradingAmount": "1563378400",
+        "marketCapitalization": "862837984800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "003570",
+        "name": "SNT다이내믹스",
+        "volume": "14974",
+        "tradingAmount": "472975125",
+        "marketCapitalization": "792396152400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "004490",
+        "name": "세방전지",
+        "volume": "10747",
+        "tradingAmount": "513220675",
+        "marketCapitalization": "669438000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "064960",
+        "name": "SNT모티브",
+        "volume": "13912",
+        "tradingAmount": "369959025",
+        "marketCapitalization": "638758489600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "025540",
+        "name": "한국단자",
+        "volume": "16189",
+        "tradingAmount": "969680150",
+        "marketCapitalization": "610946000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "002350",
+        "name": "넥센타이어",
+        "volume": "30817",
+        "tradingAmount": "168566295",
+        "marketCapitalization": "563698359810",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "125490",
+        "name": "한라캐스트",
+        "volume": "5420745",
+        "tradingAmount": "83853829705",
+        "marketCapitalization": "542059927200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "448900",
+        "name": "한국피아이엠",
+        "volume": "224443",
+        "tradingAmount": "19455527000",
+        "marketCapitalization": "525440530500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "015750",
+        "name": "성우하이텍",
+        "volume": "145013",
+        "tradingAmount": "812886650",
+        "marketCapitalization": "456000000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "003620",
+        "name": "KG모빌리티",
+        "volume": "412235",
+        "tradingAmount": "891493209",
+        "marketCapitalization": "452151736701",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "192650",
+        "name": "드림텍",
+        "volume": "166502",
+        "tradingAmount": "1032196680",
+        "marketCapitalization": "417063627570",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "009900",
+        "name": "명신산업",
+        "volume": "121594",
+        "tradingAmount": "902379665",
+        "marketCapitalization": "393525997500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "403550",
+        "name": "쏘카",
+        "volume": "11477",
+        "tradingAmount": "115469335",
+        "marketCapitalization": "374280103960",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "060980",
+        "name": "HL홀딩스",
+        "volume": "38007",
+        "tradingAmount": "1475418300",
+        "marketCapitalization": "358701697350",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "271940",
+        "name": "일진하이솔루스",
+        "volume": "11986",
+        "tradingAmount": "115961170",
+        "marketCapitalization": "358411185300",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "344820",
+        "name": "KCC글라스",
+        "volume": "6358",
+        "tradingAmount": "133239125",
+        "marketCapitalization": "339373380000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "089010",
+        "name": "켐트로닉스",
+        "volume": "25420",
+        "tradingAmount": "490981160",
+        "marketCapitalization": "328860229470",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "354320",
+        "name": "알멕",
+        "volume": "311037",
+        "tradingAmount": "17461520350",
+        "marketCapitalization": "325960431000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "101930",
+        "name": "인화정공",
+        "volume": "28301",
+        "tradingAmount": "202152300",
+        "marketCapitalization": "322604377260",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "069510",
+        "name": "에스텍",
+        "volume": "55350",
+        "tradingAmount": "1445527000",
+        "marketCapitalization": "298934000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "200880",
+        "name": "서연이화",
+        "volume": "81595",
+        "tradingAmount": "874360955",
+        "marketCapitalization": "295691100780",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "107640",
+        "name": "한중엔시에스",
+        "volume": "69205",
+        "tradingAmount": "2194356550",
+        "marketCapitalization": "293191316750",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "049070",
+        "name": "인탑스",
+        "volume": "70591",
+        "tradingAmount": "1274111850",
+        "marketCapitalization": "279898094000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "092200",
+        "name": "디아이씨",
+        "volume": "2612968",
+        "tradingAmount": "20223562305",
+        "marketCapitalization": "279608811110",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "000430",
+        "name": "대원강업",
+        "volume": "95836",
+        "tradingAmount": "421313293",
+        "marketCapitalization": "277450000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "010580",
+        "name": "에스엠벡셀",
+        "volume": "84767",
+        "tradingAmount": "205403415",
+        "marketCapitalization": "275348106000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "010690",
+        "name": "화신",
+        "volume": "217670",
+        "tradingAmount": "1598890050",
+        "marketCapitalization": "262003245140",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "005710",
+        "name": "대원산업",
+        "volume": "46826",
+        "tradingAmount": "618939135",
+        "marketCapitalization": "255880152000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "052710",
+        "name": "아모텍",
+        "volume": "1992552",
+        "tradingAmount": "26667625000",
+        "marketCapitalization": "250696336000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "381970",
+        "name": "KG모빌리티플랫폼",
+        "volume": "80590",
+        "tradingAmount": "382314405",
+        "marketCapitalization": "237269321280",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "043370",
+        "name": "피에이치에이",
+        "volume": "1929",
+        "tradingAmount": "21476760",
+        "marketCapitalization": "235410000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "108670",
+        "name": "LX하우시스",
+        "volume": "46122",
+        "tradingAmount": "1093246500",
+        "marketCapitalization": "231492240700",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "009680",
+        "name": "모토닉",
+        "volume": "24689",
+        "tradingAmount": "258027005",
+        "marketCapitalization": "230588127340",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "003070",
+        "name": "코오롱글로벌",
+        "volume": "4768",
+        "tradingAmount": "39704960",
+        "marketCapitalization": "223664187260",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "212560",
+        "name": "네오오토",
+        "volume": "1395513",
+        "tradingAmount": "25250437415",
+        "marketCapitalization": "222524742000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "012210",
+        "name": "삼미금속",
+        "volume": "1805830",
+        "tradingAmount": "17013686495",
+        "marketCapitalization": "217376389970",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "100250",
+        "name": "진양홀딩스",
+        "volume": "185206",
+        "tradingAmount": "602886050",
+        "marketCapitalization": "209911500000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "000480",
+        "name": "CR홀딩스",
+        "volume": "11194",
+        "tradingAmount": "46595447",
+        "marketCapitalization": "195298890850",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "000680",
+        "name": "LS네트웍스",
+        "volume": "59446",
+        "tradingAmount": "145956740",
+        "marketCapitalization": "193855419360",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "0011T0",
+        "name": "채비",
+        "volume": "44693",
+        "tradingAmount": "177920641",
+        "marketCapitalization": "192258575145",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "024840",
+        "name": "KBI메탈",
+        "volume": "540658",
+        "tradingAmount": "2292373299",
+        "marketCapitalization": "187107747320",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "012860",
+        "name": "모베이스전자",
+        "volume": "1327539",
+        "tradingAmount": "3449062810",
+        "marketCapitalization": "185646813495",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "033530",
+        "name": "SJG세종",
+        "volume": "37768",
+        "tradingAmount": "253578590",
+        "marketCapitalization": "183144064230",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "004100",
+        "name": "태양금속",
+        "volume": "2052653",
+        "tradingAmount": "9781396526",
+        "marketCapitalization": "177065000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "126600",
+        "name": "BGF에코머티리얼즈",
+        "volume": "44348",
+        "tradingAmount": "130115464",
+        "marketCapitalization": "172733560560",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "464080",
+        "name": "에스오에스랩",
+        "volume": "281174",
+        "tradingAmount": "2809629525",
+        "marketCapitalization": "171489176880",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "475040",
+        "name": "스트라드비젼",
+        "volume": "373985",
+        "tradingAmount": "1149594973",
+        "marketCapitalization": "167118278200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "123410",
+        "name": "코리아에프티",
+        "volume": "45660",
+        "tradingAmount": "269240615",
+        "marketCapitalization": "165375920160",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "061090",
+        "name": "세나테크놀로지",
+        "volume": "8142",
+        "tradingAmount": "237203625",
+        "marketCapitalization": "164356500000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "085910",
+        "name": "네오티스",
+        "volume": "197412",
+        "tradingAmount": "2087924900",
+        "marketCapitalization": "153674272520",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "126640",
+        "name": "화신정공",
+        "volume": "2270357",
+        "tradingAmount": "8954997233",
+        "marketCapitalization": "149338176600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "118990",
+        "name": "모트렉스",
+        "volume": "53937",
+        "tradingAmount": "327617540",
+        "marketCapitalization": "148696468260",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "396300",
+        "name": "HT로보틱스",
+        "volume": "480044",
+        "tradingAmount": "2692676440",
+        "marketCapitalization": "145940620000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "008350",
+        "name": "남선알미늄",
+        "volume": "215946",
+        "tradingAmount": "229843119",
+        "marketCapitalization": "141182646630",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "125020",
+        "name": "티씨머티리얼즈",
+        "volume": "147479",
+        "tradingAmount": "547931745",
+        "marketCapitalization": "138327022050",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "065680",
+        "name": "우주일렉트로",
+        "volume": "1819",
+        "tradingAmount": "27073710",
+        "marketCapitalization": "134974232030",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "101360",
+        "name": "에코앤드림",
+        "volume": "27951",
+        "tradingAmount": "212133800",
+        "marketCapitalization": "132684410440",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "060150",
+        "name": "인선이엔티",
+        "volume": "22873",
+        "tradingAmount": "64947028",
+        "marketCapitalization": "130311930320",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "282880",
+        "name": "코윈로보틱스",
+        "volume": "107308",
+        "tradingAmount": "1180710490",
+        "marketCapitalization": "127933257080",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "142210",
+        "name": "유니트론텍",
+        "volume": "97403",
+        "tradingAmount": "567623190",
+        "marketCapitalization": "123678361880",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "039560",
+        "name": "다산네트웍스",
+        "volume": "99115",
+        "tradingAmount": "286029485",
+        "marketCapitalization": "123673319700",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "016740",
+        "name": "두올",
+        "volume": "41111",
+        "tradingAmount": "173736155",
+        "marketCapitalization": "121721231880",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "417010",
+        "name": "나노팀",
+        "volume": "63485",
+        "tradingAmount": "366731235",
+        "marketCapitalization": "118520629960",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "021820",
+        "name": "세원정공",
+        "volume": "6611",
+        "tradingAmount": "73091350",
+        "marketCapitalization": "114600000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "012200",
+        "name": "계양전기",
+        "volume": "237205",
+        "tradingAmount": "714511026",
+        "marketCapitalization": "113305165560",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "067990",
+        "name": "도이치모터스",
+        "volume": "134494",
+        "tradingAmount": "530306771",
+        "marketCapitalization": "111760768190",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "089470",
+        "name": "HDC현대EP",
+        "volume": "33503",
+        "tradingAmount": "114735350",
+        "marketCapitalization": "110533500000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "105330",
+        "name": "케이엔더블유",
+        "volume": "23269",
+        "tradingAmount": "159654965",
+        "marketCapitalization": "108612345600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "010100",
+        "name": "한국무브넥스",
+        "volume": "33800",
+        "tradingAmount": "116456075",
+        "marketCapitalization": "106728722100",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "388790",
+        "name": "라이콤",
+        "volume": "112878",
+        "tradingAmount": "388532080",
+        "marketCapitalization": "105006568800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "104040",
+        "name": "디에스엠",
+        "volume": "50551",
+        "tradingAmount": "192974790",
+        "marketCapitalization": "102293750475",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "108230",
+        "name": "톱텍",
+        "volume": "25395",
+        "tradingAmount": "66539187",
+        "marketCapitalization": "100761599250",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "066590",
+        "name": "스모트로닉",
+        "volume": "225258",
+        "tradingAmount": "569404975",
+        "marketCapitalization": "96308063130",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "458650",
+        "name": "성우",
+        "volume": "4808",
+        "tradingAmount": "30226750",
+        "marketCapitalization": "94787721000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "041440",
+        "name": "현대에버다임",
+        "volume": "41402",
+        "tradingAmount": "216809365",
+        "marketCapitalization": "94561073600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "123040",
+        "name": "엠에스오토텍",
+        "volume": "90766",
+        "tradingAmount": "136767046",
+        "marketCapitalization": "93253537211",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "053700",
+        "name": "삼보모터스",
+        "volume": "111203",
+        "tradingAmount": "379511921",
+        "marketCapitalization": "93237991930",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "336680",
+        "name": "탑런토탈솔루션",
+        "volume": "11778",
+        "tradingAmount": "25669115",
+        "marketCapitalization": "87881777710",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "214330",
+        "name": "금호에이치티",
+        "volume": "24745",
+        "tradingAmount": "208194850",
+        "marketCapitalization": "87419926440",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "004890",
+        "name": "동일산업",
+        "volume": "35",
+        "tradingAmount": "1288400",
+        "marketCapitalization": "86458914750",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "900260",
+        "name": "로스웰",
+        "volume": "13203",
+        "tradingAmount": "24443378",
+        "marketCapitalization": "86397758162",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "006660",
+        "name": "삼성공조",
+        "volume": "30625",
+        "tradingAmount": "325405320",
+        "marketCapitalization": "86301454680",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "010660",
+        "name": "화천기계",
+        "volume": "85184",
+        "tradingAmount": "336841650",
+        "marketCapitalization": "86020000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "122350",
+        "name": "삼기",
+        "volume": "1305305",
+        "tradingAmount": "2933140566",
+        "marketCapitalization": "83579953040",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "023000",
+        "name": "삼원강재",
+        "volume": "19209",
+        "tradingAmount": "38879541",
+        "marketCapitalization": "82659108480",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "019180",
+        "name": "티에이치엔",
+        "volume": "62552",
+        "tradingAmount": "279379325",
+        "marketCapitalization": "82530000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "013310",
+        "name": "아진산업",
+        "volume": "49603",
+        "tradingAmount": "102650415",
+        "marketCapitalization": "81493822200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "023800",
+        "name": "인지컨트롤스",
+        "volume": "57416",
+        "tradingAmount": "283517652",
+        "marketCapitalization": "79045985000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "004840",
+        "name": "DRB동일",
+        "volume": "10020",
+        "tradingAmount": "40777870",
+        "marketCapitalization": "79016692400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "017370",
+        "name": "우신시스템",
+        "volume": "24563",
+        "tradingAmount": "97926235",
+        "marketCapitalization": "75453902480",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "013870",
+        "name": "지엠비코리아",
+        "volume": "11559",
+        "tradingAmount": "43792217",
+        "marketCapitalization": "73046832400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "170030",
+        "name": "현대공업",
+        "volume": "13770",
+        "tradingAmount": "63456615",
+        "marketCapitalization": "70640700000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "357580",
+        "name": "아모센스",
+        "volume": "84317",
+        "tradingAmount": "486991970",
+        "marketCapitalization": "70149083900",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "041930",
+        "name": "SY동아",
+        "volume": "26739",
+        "tradingAmount": "124227668",
+        "marketCapitalization": "70072000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "067570",
+        "name": "엔브이에이치코리아",
+        "volume": "36188",
+        "tradingAmount": "58526590",
+        "marketCapitalization": "68737100000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "011320",
+        "name": "유니크",
+        "volume": "33919",
+        "tradingAmount": "118384565",
+        "marketCapitalization": "68395260300",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "024830",
+        "name": "세원물산",
+        "volume": "886",
+        "tradingAmount": "7201140",
+        "marketCapitalization": "67885500000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "038110",
+        "name": "에코플라스틱",
+        "volume": "39639",
+        "tradingAmount": "63621675",
+        "marketCapitalization": "66612040660",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "265560",
+        "name": "영화테크",
+        "volume": "8845",
+        "tradingAmount": "54791500",
+        "marketCapitalization": "66492919600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "092300",
+        "name": "현우산업",
+        "volume": "197041",
+        "tradingAmount": "658822607",
+        "marketCapitalization": "65386331395",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "019540",
+        "name": "일지테크",
+        "volume": "22898",
+        "tradingAmount": "108149055",
+        "marketCapitalization": "65270205000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "048430",
+        "name": "유라테크",
+        "volume": "61624",
+        "tradingAmount": "342781275",
+        "marketCapitalization": "64396800000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "084730",
+        "name": "팅크웨어",
+        "volume": "22231",
+        "tradingAmount": "132110420",
+        "marketCapitalization": "63879188000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "241690",
+        "name": "유니테크노",
+        "volume": "31268",
+        "tradingAmount": "82438281",
+        "marketCapitalization": "63623835600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "064240",
+        "name": "홈캐스트",
+        "volume": "21001",
+        "tradingAmount": "38200825",
+        "marketCapitalization": "62623123055",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "018500",
+        "name": "동원모빌리티",
+        "volume": "37888",
+        "tradingAmount": "50069011",
+        "marketCapitalization": "62137305957",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "023810",
+        "name": "인팩",
+        "volume": "18002",
+        "tradingAmount": "106203300",
+        "marketCapitalization": "60900000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "067170",
+        "name": "오텍",
+        "volume": "131207",
+        "tradingAmount": "263443467",
+        "marketCapitalization": "60646343517",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "024900",
+        "name": "디와이덕양",
+        "volume": "63189",
+        "tradingAmount": "112070991",
+        "marketCapitalization": "59268263600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "024740",
+        "name": "한일단조",
+        "volume": "37248",
+        "tradingAmount": "66142380",
+        "marketCapitalization": "58523850171",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "424960",
+        "name": "스마트레이더시스템",
+        "volume": "286814",
+        "tradingAmount": "1012575987",
+        "marketCapitalization": "56214225100",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "089850",
+        "name": "유비벨록스",
+        "volume": "58287",
+        "tradingAmount": "221621253",
+        "marketCapitalization": "55680152220",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "008830",
+        "name": "대동기어",
+        "volume": "1902091",
+        "tradingAmount": "5831785224",
+        "marketCapitalization": "54188912700",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "075180",
+        "name": "새론오토모티브",
+        "volume": "9691",
+        "tradingAmount": "26708030",
+        "marketCapitalization": "54048000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "0004V0",
+        "name": "엔비알모션",
+        "volume": "94563",
+        "tradingAmount": "441526285",
+        "marketCapitalization": "52134168240",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "053270",
+        "name": "구영테크",
+        "volume": "12544",
+        "tradingAmount": "23333835",
+        "marketCapitalization": "50983353300",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "352910",
+        "name": "오비고",
+        "volume": "943",
+        "tradingAmount": "3826260",
+        "marketCapitalization": "50551208000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "263600",
+        "name": "덕우전자",
+        "volume": "5203",
+        "tradingAmount": "16490950",
+        "marketCapitalization": "50339779600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "123700",
+        "name": "SJM",
+        "volume": "23104",
+        "tradingAmount": "74340805",
+        "marketCapitalization": "50091722580",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "046310",
+        "name": "백금T&A",
+        "volume": "98809",
+        "tradingAmount": "302936944",
+        "marketCapitalization": "49009643385",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "010770",
+        "name": "평화홀딩스",
+        "volume": "18614",
+        "tradingAmount": "62083515",
+        "marketCapitalization": "48922183770",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "215360",
+        "name": "우리산업",
+        "volume": "3036",
+        "tradingAmount": "16138150",
+        "marketCapitalization": "48583107160",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "009320",
+        "name": "아진전자부품",
+        "volume": "677177",
+        "tradingAmount": "694881343",
+        "marketCapitalization": "47968676210",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "024910",
+        "name": "경창산업",
+        "volume": "67293",
+        "tradingAmount": "86897732",
+        "marketCapitalization": "47639276650",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "0218L0",
+        "name": "네오뷰",
+        "volume": "10387",
+        "tradingAmount": "90845090",
+        "marketCapitalization": "47327289750",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "002870",
+        "name": "신풍",
+        "volume": "555423",
+        "tradingAmount": "723336413",
+        "marketCapitalization": "45935731800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "040610",
+        "name": "SG&G",
+        "volume": "11039",
+        "tradingAmount": "29189120",
+        "marketCapitalization": "45676842640",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "007530",
+        "name": "와이엠",
+        "volume": "36076",
+        "tradingAmount": "69676996",
+        "marketCapitalization": "44018868918",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "370090",
+        "name": "퓨런티어",
+        "volume": "27083",
+        "tradingAmount": "137896405",
+        "marketCapitalization": "43639833000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001620",
+        "name": "케이비아이동국실업",
+        "volume": "3418",
+        "tradingAmount": "6552475",
+        "marketCapitalization": "42758782126",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "054300",
+        "name": "팬스타엔터프라이즈",
+        "volume": "0",
+        "tradingAmount": "0",
+        "marketCapitalization": "42201763175",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "378850",
+        "name": "화승알앤에이",
+        "volume": "12524",
+        "tradingAmount": "26304815",
+        "marketCapitalization": "40266480760",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "002920",
+        "name": "유성기업",
+        "volume": "26246",
+        "tradingAmount": "40682203",
+        "marketCapitalization": "39829412500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "066900",
+        "name": "디에이피",
+        "volume": "6699",
+        "tradingAmount": "11561387",
+        "marketCapitalization": "39620924226",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "092780",
+        "name": "DYP",
+        "volume": "6662",
+        "tradingAmount": "19711770",
+        "marketCapitalization": "39176168500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "041650",
+        "name": "상신브레이크",
+        "volume": "11624",
+        "tradingAmount": "20047629",
+        "marketCapitalization": "37210022850",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "234100",
+        "name": "폴라리스세원",
+        "volume": "10612",
+        "tradingAmount": "26282420",
+        "marketCapitalization": "36504090000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "019770",
+        "name": "서연탑메탈",
+        "volume": "2498",
+        "tradingAmount": "7756255",
+        "marketCapitalization": "36348000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "090080",
+        "name": "평화산업",
+        "volume": "61203",
+        "tradingAmount": "39407456",
+        "marketCapitalization": "36290393199",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "011230",
+        "name": "삼화전자",
+        "volume": "1636908",
+        "tradingAmount": "3536887280",
+        "marketCapitalization": "36031675800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "072470",
+        "name": "우리산업홀딩스",
+        "volume": "4854",
+        "tradingAmount": "9017850",
+        "marketCapitalization": "35961497264",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "463480",
+        "name": "모티브링크",
+        "volume": "5982",
+        "tradingAmount": "16939985",
+        "marketCapitalization": "35932038200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "198080",
+        "name": "캐프",
+        "volume": "40732",
+        "tradingAmount": "67607190",
+        "marketCapitalization": "35339238585",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "024120",
+        "name": "KB오토시스",
+        "volume": "8324",
+        "tradingAmount": "24983810",
+        "marketCapitalization": "34615000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "012280",
+        "name": "영화금속",
+        "volume": "27152",
+        "tradingAmount": "90866282",
+        "marketCapitalization": "33473786905",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "071850",
+        "name": "캐스텍코리아",
+        "volume": "5768",
+        "tradingAmount": "6919252",
+        "marketCapitalization": "33043701544",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "101240",
+        "name": "씨큐브",
+        "volume": "5493",
+        "tradingAmount": "16147284",
+        "marketCapitalization": "32935450800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "038950",
+        "name": "파인디지털",
+        "volume": "8",
+        "tradingAmount": "25275",
+        "marketCapitalization": "32674448000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "021650",
+        "name": "한국큐빅",
+        "volume": "677",
+        "tradingAmount": "1287910",
+        "marketCapitalization": "30853512381",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "078590",
+        "name": "휴림에이텍",
+        "volume": "143780",
+        "tradingAmount": "449421735",
+        "marketCapitalization": "30414467895",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "065500",
+        "name": "오리엔트정공",
+        "volume": "152397",
+        "tradingAmount": "264053025",
+        "marketCapitalization": "30399346656",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "900070",
+        "name": "글로벌에스엠",
+        "volume": "58597",
+        "tradingAmount": "66130829",
+        "marketCapitalization": "30069750096",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "047400",
+        "name": "유니온머티리얼",
+        "volume": "395002",
+        "tradingAmount": "1826884250",
+        "marketCapitalization": "29904000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "033250",
+        "name": "체시스",
+        "volume": "58587",
+        "tradingAmount": "280560400",
+        "marketCapitalization": "29632000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "002880",
+        "name": "디와이에이",
+        "volume": "59963",
+        "tradingAmount": "185568585",
+        "marketCapitalization": "28906328910",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "223310",
+        "name": "한국첨단솔루션",
+        "volume": "534857",
+        "tradingAmount": "1446843396",
+        "marketCapitalization": "28776945930",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "310870",
+        "name": "디와이씨",
+        "volume": "85728",
+        "tradingAmount": "112445900",
+        "marketCapitalization": "28748398860",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "012160",
+        "name": "영흥",
+        "volume": "96792",
+        "tradingAmount": "184415865",
+        "marketCapitalization": "28179748212",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "031510",
+        "name": "오스템",
+        "volume": "27935",
+        "tradingAmount": "31160382",
+        "marketCapitalization": "28075710000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "290120",
+        "name": "DH오토리드",
+        "volume": "24888",
+        "tradingAmount": "44768815",
+        "marketCapitalization": "27614933865",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "122690",
+        "name": "서진오토모티브",
+        "volume": "5981",
+        "tradingAmount": "7013116",
+        "marketCapitalization": "27302653378",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "128540",
+        "name": "에코캡",
+        "volume": "58268",
+        "tradingAmount": "56340641",
+        "marketCapitalization": "26210031720",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "091340",
+        "name": "S&K글로벌",
+        "volume": "15807",
+        "tradingAmount": "34877900",
+        "marketCapitalization": "26157816435",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "115160",
+        "name": "휴맥스",
+        "volume": "7684",
+        "tradingAmount": "35380045",
+        "marketCapitalization": "26106422680",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "025440",
+        "name": "DH오토웨어",
+        "volume": "1143",
+        "tradingAmount": "2973800",
+        "marketCapitalization": "25463796840",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "130500",
+        "name": "GH신소재",
+        "volume": "8209",
+        "tradingAmount": "14021858",
+        "marketCapitalization": "25133849856",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "037330",
+        "name": "인지디스플레",
+        "volume": "1459",
+        "tradingAmount": "4159485",
+        "marketCapitalization": "25014575400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "208860",
+        "name": "다산디엠씨",
+        "volume": "112",
+        "tradingAmount": "793840",
+        "marketCapitalization": "24851378040",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "146060",
+        "name": "율촌",
+        "volume": "11642",
+        "tradingAmount": "11607976",
+        "marketCapitalization": "24495906900",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "093380",
+        "name": "풍강",
+        "volume": "5924",
+        "tradingAmount": "14535148",
+        "marketCapitalization": "24352506545",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "000040",
+        "name": "다이나맥",
+        "volume": "8186",
+        "tradingAmount": "9629908",
+        "marketCapitalization": "23865818668",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "090150",
+        "name": "아이윈",
+        "volume": "7825",
+        "tradingAmount": "43227120",
+        "marketCapitalization": "23575788270",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "053060",
+        "name": "세동",
+        "volume": "13676",
+        "tradingAmount": "17746137",
+        "marketCapitalization": "22972302119",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "274400",
+        "name": "이노시뮬레이션",
+        "volume": "11599",
+        "tradingAmount": "27657260",
+        "marketCapitalization": "22943394825",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "013720",
+        "name": "청보",
+        "volume": "2010",
+        "tradingAmount": "3697191",
+        "marketCapitalization": "22847049384",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "130740",
+        "name": "티피씨글로벌",
+        "volume": "16008",
+        "tradingAmount": "31309050",
+        "marketCapitalization": "22508251284",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "317120",
+        "name": "라닉스",
+        "volume": "207789",
+        "tradingAmount": "257438974",
+        "marketCapitalization": "22205623857",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "105550",
+        "name": "엣지파운드리",
+        "volume": "7638",
+        "tradingAmount": "10453216",
+        "marketCapitalization": "21581422980",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "038880",
+        "name": "아이에이",
+        "volume": "2573",
+        "tradingAmount": "7267635",
+        "marketCapitalization": "21566394010",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "308170",
+        "name": "씨티알모빌리티",
+        "volume": "29682",
+        "tradingAmount": "70278475",
+        "marketCapitalization": "21525000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "187220",
+        "name": "디티앤씨",
+        "volume": "7540",
+        "tradingAmount": "13903687",
+        "marketCapitalization": "21056052591",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001380",
+        "name": "SG글로벌",
+        "volume": "54344",
+        "tradingAmount": "48574238",
+        "marketCapitalization": "20233863900",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "154040",
+        "name": "다산솔루에타",
+        "volume": "290",
+        "tradingAmount": "2589840",
+        "marketCapitalization": "19907976810",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "065060",
+        "name": "지엔코",
+        "volume": "13485",
+        "tradingAmount": "33574005",
+        "marketCapitalization": "19873665315",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "198940",
+        "name": "한주라이트메탈",
+        "volume": "13062",
+        "tradingAmount": "12972087",
+        "marketCapitalization": "19509215707",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "088290",
+        "name": "이원컴포텍",
+        "volume": "1090",
+        "tradingAmount": "2615240",
+        "marketCapitalization": "19421735320",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "279600",
+        "name": "미디어젠",
+        "volume": "6165",
+        "tradingAmount": "24782740",
+        "marketCapitalization": "18903091335",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "377330",
+        "name": "이지트로닉스",
+        "volume": "2998",
+        "tradingAmount": "6519110",
+        "marketCapitalization": "18599794890",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "038060",
+        "name": "루멘스바이오스",
+        "volume": "17524",
+        "tradingAmount": "62319460",
+        "marketCapitalization": "18576979155",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "113810",
+        "name": "디젠스",
+        "volume": "2966",
+        "tradingAmount": "8214765",
+        "marketCapitalization": "18467476300",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "004270",
+        "name": "남성",
+        "volume": "3749",
+        "tradingAmount": "14271865",
+        "marketCapitalization": "17282885120",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "080470",
+        "name": "성창오토텍",
+        "volume": "3157",
+        "tradingAmount": "7295465",
+        "marketCapitalization": "17118500000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "353590",
+        "name": "오토앤",
+        "volume": "12902",
+        "tradingAmount": "16179813",
+        "marketCapitalization": "16931374550",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001420",
+        "name": "태원물산",
+        "volume": "13014",
+        "tradingAmount": "29129460",
+        "marketCapitalization": "16796000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "092600",
+        "name": "앤씨앤",
+        "volume": "22625",
+        "tradingAmount": "40743776",
+        "marketCapitalization": "16230065400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "020400",
+        "name": "대동금속",
+        "volume": "116521",
+        "tradingAmount": "205596558",
+        "marketCapitalization": "15624622104",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "045520",
+        "name": "크린앤사이언스",
+        "volume": "3593",
+        "tradingAmount": "6337049",
+        "marketCapitalization": "11485500000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "026910",
+        "name": "광진실업",
+        "volume": "161702",
+        "tradingAmount": "133739345",
+        "marketCapitalization": "7579924880",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

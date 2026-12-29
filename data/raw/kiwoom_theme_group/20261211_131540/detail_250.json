@@ -1,0 +1,73 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-11T13:16:27+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "250",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "250",
+    "thema_nm": "가구",
+    "stk_num": "3",
+    "flu_sig": "5",
+    "flu_rt": "-3.17",
+    "rising_stk_num": "0",
+    "fall_stk_num": "3",
+    "dt_prft_rt": "-4.33",
+    "main_stk": "현대리바트, 퍼시스"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 3,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 3,
+  "rows": [
+    {
+      "stk_cd": "079430",
+      "stk_nm": "현대리바트",
+      "cur_prc": "-4885",
+      "flu_sig": "5",
+      "pred_pre": "-95",
+      "flu_rt": "-1.91",
+      "acc_trde_qty": "11620",
+      "sel_bid": "-4890",
+      "sel_req": "472",
+      "buy_bid": "-4885",
+      "buy_req": "130",
+      "dt_prft_rt_n": "-1.51"
+    },
+    {
+      "stk_cd": "016800",
+      "stk_nm": "퍼시스",
+      "cur_prc": "-22900",
+      "flu_sig": "5",
+      "pred_pre": "-700",
+      "flu_rt": "-2.97",
+      "acc_trde_qty": "336",
+      "sel_bid": "-22950",
+      "sel_req": "20",
+      "buy_bid": "-22850",
+      "buy_req": "2",
+      "dt_prft_rt_n": "-3.17"
+    },
+    {
+      "stk_cd": "009240",
+      "stk_nm": "한샘",
+      "cur_prc": "-29000",
+      "flu_sig": "5",
+      "pred_pre": "-1300",
+      "flu_rt": "-4.29",
+      "acc_trde_qty": "44132",
+      "sel_bid": "-29000",
+      "sel_req": "17",
+      "buy_bid": "-28900",
+      "buy_req": "48",
+      "dt_prft_rt_n": "-5.38"
+    }
+  ]
+}

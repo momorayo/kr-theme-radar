@@ -1,0 +1,30 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "010780",
+        "name": "아이에스동서",
+        "volume": "16385",
+        "tradingAmount": "214121890",
+        "marketCapitalization": "394149097680",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "060150",
+        "name": "인선이엔티",
+        "volume": "23212",
+        "tradingAmount": "65904703",
+        "marketCapitalization": "130311930320",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "067900",
+        "name": "와이엔텍",
+        "volume": "21084",
+        "tradingAmount": "132063960",
+        "marketCapitalization": "111563909670",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

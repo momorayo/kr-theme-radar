@@ -1,0 +1,62 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "344820",
+        "name": "KCC글라스",
+        "volume": "6362",
+        "tradingAmount": "133322725",
+        "marketCapitalization": "339373380000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "108670",
+        "name": "LX하우시스",
+        "volume": "46128",
+        "tradingAmount": "1093388400",
+        "marketCapitalization": "231492240700",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "008350",
+        "name": "남선알미늄",
+        "volume": "217007",
+        "tradingAmount": "230965688",
+        "marketCapitalization": "141182646630",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "039020",
+        "name": "이건홀딩스",
+        "volume": "130815",
+        "tradingAmount": "360723395",
+        "marketCapitalization": "61882102660",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "051980",
+        "name": "중앙첨단소재",
+        "volume": "35252",
+        "tradingAmount": "119103314",
+        "marketCapitalization": "38215544800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "052300",
+        "name": "오션인더블유",
+        "volume": "18615",
+        "tradingAmount": "20421635",
+        "marketCapitalization": "18079714464",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "006050",
+        "name": "국영지앤엠",
+        "volume": "5434",
+        "tradingAmount": "13984965",
+        "marketCapitalization": "8985524300",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

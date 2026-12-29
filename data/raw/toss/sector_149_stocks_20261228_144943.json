@@ -1,0 +1,38 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "010130",
+        "name": "고려아연",
+        "volume": "22114",
+        "tradingAmount": "21790541500",
+        "marketCapitalization": "20476382589000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "000670",
+        "name": "영풍",
+        "volume": "8712",
+        "tradingAmount": "269183225",
+        "marketCapitalization": "567969570550",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "079170",
+        "name": "한창산업",
+        "volume": "362",
+        "tradingAmount": "1761026",
+        "marketCapitalization": "25844000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "007770",
+        "name": "한일화학",
+        "volume": "591",
+        "tradingAmount": "4220470",
+        "marketCapitalization": "25728300000",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

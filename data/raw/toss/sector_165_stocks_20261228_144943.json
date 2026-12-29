@@ -1,0 +1,70 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "215000",
+        "name": "골프존",
+        "volume": "15187",
+        "tradingAmount": "546398725",
+        "marketCapitalization": "227170023000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "019010",
+        "name": "베뉴지",
+        "volume": "153177",
+        "tradingAmount": "523606720",
+        "marketCapitalization": "160506000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "072870",
+        "name": "메가스터디",
+        "volume": "33005",
+        "tradingAmount": "422964450",
+        "marketCapitalization": "153541951920",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "122450",
+        "name": "KX",
+        "volume": "19711",
+        "tradingAmount": "47481210",
+        "marketCapitalization": "108912196620",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "111710",
+        "name": "남화산업",
+        "volume": "9969",
+        "tradingAmount": "27964405",
+        "marketCapitalization": "58881680000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "038950",
+        "name": "파인디지털",
+        "volume": "8",
+        "tradingAmount": "25275",
+        "marketCapitalization": "32674448000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "023150",
+        "name": "MH에탄올",
+        "volume": "20897",
+        "tradingAmount": "42415434",
+        "marketCapitalization": "24805732000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "365900",
+        "name": "브이씨",
+        "volume": "34364",
+        "tradingAmount": "77058116",
+        "marketCapitalization": "17069550500",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "064350",
+        "name": "현대로템",
+        "volume": "174306",
+        "tradingAmount": "12556692000",
+        "marketCapitalization": "7967387389000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "032820",
+        "name": "우리기술",
+        "volume": "1086680",
+        "tradingAmount": "8925542270",
+        "marketCapitalization": "1436170722740",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "002320",
+        "name": "한진",
+        "volume": "22961",
+        "tradingAmount": "460577535",
+        "marketCapitalization": "319081143600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "045390",
+        "name": "대아티아이",
+        "volume": "234246",
+        "tradingAmount": "563728867",
+        "marketCapitalization": "171602672995",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "024800",
+        "name": "유성티엔에스",
+        "volume": "37449",
+        "tradingAmount": "127645580",
+        "marketCapitalization": "120823019100",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "094940",
+        "name": "푸른로보틱스",
+        "volume": "20438",
+        "tradingAmount": "118004200",
+        "marketCapitalization": "47994355640",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

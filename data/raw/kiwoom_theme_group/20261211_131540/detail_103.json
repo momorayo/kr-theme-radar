@@ -1,0 +1,73 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-11T13:15:57+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "103",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "103",
+    "thema_nm": "태양광_발전/설치/운영",
+    "stk_num": "3",
+    "flu_sig": "5",
+    "flu_rt": "-2.82",
+    "rising_stk_num": "0",
+    "fall_stk_num": "3",
+    "dt_prft_rt": "+6.34",
+    "main_stk": "에스에너지, SDN"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 3,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 3,
+  "rows": [
+    {
+      "stk_cd": "095910",
+      "stk_nm": "에스에너지",
+      "cur_prc": "-4585",
+      "flu_sig": "5",
+      "pred_pre": "-45",
+      "flu_rt": "-0.97",
+      "acc_trde_qty": "7265",
+      "sel_bid": "-4585",
+      "sel_req": "32",
+      "buy_bid": "-4570",
+      "buy_req": "16",
+      "dt_prft_rt_n": "+0.99"
+    },
+    {
+      "stk_cd": "099220",
+      "stk_nm": "SDN",
+      "cur_prc": "-4205",
+      "flu_sig": "5",
+      "pred_pre": "-120",
+      "flu_rt": "-2.77",
+      "acc_trde_qty": "2660",
+      "sel_bid": "-4210",
+      "sel_req": "1",
+      "buy_bid": "-4200",
+      "buy_req": "9",
+      "dt_prft_rt_n": "-2.77"
+    },
+    {
+      "stk_cd": "009830",
+      "stk_nm": "한화솔루션",
+      "cur_prc": "-22200",
+      "flu_sig": "5",
+      "pred_pre": "-1100",
+      "flu_rt": "-4.72",
+      "acc_trde_qty": "990514",
+      "sel_bid": "-22200",
+      "sel_req": "3300",
+      "buy_bid": "-22150",
+      "buy_req": "1565",
+      "dt_prft_rt_n": "-3.27"
+    }
+  ]
+}

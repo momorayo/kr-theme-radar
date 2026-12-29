@@ -1,0 +1,30 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "005380",
+        "name": "현대차",
+        "volume": "778548",
+        "tradingAmount": "242539591500",
+        "marketCapitalization": "76100895212100",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "000270",
+        "name": "기아",
+        "volume": "399408",
+        "tradingAmount": "43736824750",
+        "marketCapitalization": "43687214476200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "003620",
+        "name": "KG모빌리티",
+        "volume": "412468",
+        "tradingAmount": "891992999",
+        "marketCapitalization": "452151736701",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

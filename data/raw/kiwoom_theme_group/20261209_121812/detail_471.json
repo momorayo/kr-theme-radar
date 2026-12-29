@@ -1,0 +1,143 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:47+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "471",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "471",
+    "thema_nm": "게임_모바일",
+    "stk_num": "8",
+    "flu_sig": "2",
+    "flu_rt": "+1.28",
+    "rising_stk_num": "6",
+    "fall_stk_num": "2",
+    "dt_prft_rt": "+6.47",
+    "main_stk": "위메이드, 컴투스"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 8,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 8,
+  "rows": [
+    {
+      "stk_cd": "112040",
+      "stk_nm": "위메이드",
+      "cur_prc": "+15550",
+      "flu_sig": "2",
+      "pred_pre": "+460",
+      "flu_rt": "+3.05",
+      "acc_trde_qty": "69705",
+      "sel_bid": "+15550",
+      "sel_req": "155",
+      "buy_bid": "+15540",
+      "buy_req": "11",
+      "dt_prft_rt_n": "+7.61"
+    },
+    {
+      "stk_cd": "078340",
+      "stk_nm": "컴투스",
+      "cur_prc": "+29650",
+      "flu_sig": "2",
+      "pred_pre": "+800",
+      "flu_rt": "+2.77",
+      "acc_trde_qty": "37631",
+      "sel_bid": "+29650",
+      "sel_req": "171",
+      "buy_bid": "+29600",
+      "buy_req": "10",
+      "dt_prft_rt_n": "+4.96"
+    },
+    {
+      "stk_cd": "067160",
+      "stk_nm": "SOOP",
+      "cur_prc": "+36600",
+      "flu_sig": "2",
+      "pred_pre": "+650",
+      "flu_rt": "+1.81",
+      "acc_trde_qty": "25331",
+      "sel_bid": "+36700",
+      "sel_req": "200",
+      "buy_bid": "+36600",
+      "buy_req": "68",
+      "dt_prft_rt_n": "+8.77"
+    },
+    {
+      "stk_cd": "095660",
+      "stk_nm": "네오위즈",
+      "cur_prc": "+16160",
+      "flu_sig": "2",
+      "pred_pre": "+210",
+      "flu_rt": "+1.32",
+      "acc_trde_qty": "26902",
+      "sel_bid": "+16160",
+      "sel_req": "72",
+      "buy_bid": "+16150",
+      "buy_req": "98",
+      "dt_prft_rt_n": "+3.79"
+    },
+    {
+      "stk_cd": "063080",
+      "stk_nm": "컴투스홀딩스",
+      "cur_prc": "+9720",
+      "flu_sig": "2",
+      "pred_pre": "+110",
+      "flu_rt": "+1.14",
+      "acc_trde_qty": "9024",
+      "sel_bid": "+9730",
+      "sel_req": "1988",
+      "buy_bid": "+9720",
+      "buy_req": "4",
+      "dt_prft_rt_n": "-0.21"
+    },
+    {
+      "stk_cd": "035420",
+      "stk_nm": "NAVER",
+      "cur_prc": "+164700",
+      "flu_sig": "2",
+      "pred_pre": "+1800",
+      "flu_rt": "+1.10",
+      "acc_trde_qty": "243714",
+      "sel_bid": "+164800",
+      "sel_req": "495",
+      "buy_bid": "+164700",
+      "buy_req": "7",
+      "dt_prft_rt_n": "+1.79"
+    },
+    {
+      "stk_cd": "035720",
+      "stk_nm": "카카오",
+      "cur_prc": "-31200",
+      "flu_sig": "5",
+      "pred_pre": "-50",
+      "flu_rt": "-0.16",
+      "acc_trde_qty": "423208",
+      "sel_bid": "31250",
+      "sel_req": "6302",
+      "buy_bid": "-31200",
+      "buy_req": "3265",
+      "dt_prft_rt_n": "+0.48"
+    },
+    {
+      "stk_cd": "067000",
+      "stk_nm": "조이시티",
+      "cur_prc": "-1087",
+      "flu_sig": "5",
+      "pred_pre": "-10",
+      "flu_rt": "-0.91",
+      "acc_trde_qty": "64031",
+      "sel_bid": "-1088",
+      "sel_req": "5723",
+      "buy_bid": "-1086",
+      "buy_req": "180",
+      "dt_prft_rt_n": "+7.09"
+    }
+  ]
+}

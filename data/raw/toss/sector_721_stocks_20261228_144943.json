@@ -1,0 +1,38 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "175330",
+        "name": "JB금융지주",
+        "volume": "147581",
+        "tradingAmount": "3529098100",
+        "marketCapitalization": "4523154232000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "138930",
+        "name": "BNK금융지주",
+        "volume": "449974",
+        "tradingAmount": "6178184225",
+        "marketCapitalization": "4277346128940",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "139130",
+        "name": "iM금융지주",
+        "volume": "148594",
+        "tradingAmount": "2407243805",
+        "marketCapitalization": "2561534847300",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "006220",
+        "name": "제주은행",
+        "volume": "24726",
+        "tradingAmount": "215191080",
+        "marketCapitalization": "331493344890",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

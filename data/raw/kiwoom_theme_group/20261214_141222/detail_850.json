@@ -1,0 +1,129 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-14T14:12:56+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "850",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "850",
+    "thema_nm": "폐기물처리",
+    "stk_num": "7",
+    "flu_sig": "2",
+    "flu_rt": "+0.92",
+    "rising_stk_num": "3",
+    "fall_stk_num": "2",
+    "dt_prft_rt": "-0.04",
+    "main_stk": "혜인, 인선이엔티"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 7,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 7,
+  "rows": [
+    {
+      "stk_cd": "003010",
+      "stk_nm": "혜인",
+      "cur_prc": "+6750",
+      "flu_sig": "2",
+      "pred_pre": "+320",
+      "flu_rt": "+4.98",
+      "acc_trde_qty": "383604",
+      "sel_bid": "+6750",
+      "sel_req": "81",
+      "buy_bid": "+6730",
+      "buy_req": "1044",
+      "dt_prft_rt_n": "+3.53"
+    },
+    {
+      "stk_cd": "060150",
+      "stk_nm": "인선이엔티",
+      "cur_prc": "+2895",
+      "flu_sig": "2",
+      "pred_pre": "+60",
+      "flu_rt": "+2.12",
+      "acc_trde_qty": "42466",
+      "sel_bid": "+2895",
+      "sel_req": "772",
+      "buy_bid": "+2885",
+      "buy_req": "136",
+      "dt_prft_rt_n": "-1.19"
+    },
+    {
+      "stk_cd": "011370",
+      "stk_nm": "서한",
+      "cur_prc": "+3950",
+      "flu_sig": "2",
+      "pred_pre": "+5",
+      "flu_rt": "+0.13",
+      "acc_trde_qty": "11736",
+      "sel_bid": "3945",
+      "sel_req": "2",
+      "buy_bid": "-3935",
+      "buy_req": "1011",
+      "dt_prft_rt_n": "-0.75"
+    },
+    {
+      "stk_cd": "054940",
+      "stk_nm": "엑사이엔씨",
+      "cur_prc": "2825",
+      "flu_sig": "3",
+      "pred_pre": "0",
+      "flu_rt": "0.00",
+      "acc_trde_qty": "11215",
+      "sel_bid": "2825",
+      "sel_req": "215",
+      "buy_bid": "-2820",
+      "buy_req": "31",
+      "dt_prft_rt_n": "-0.88"
+    },
+    {
+      "stk_cd": "009440",
+      "stk_nm": "KC그린홀딩스",
+      "cur_prc": "756",
+      "flu_sig": "3",
+      "pred_pre": "0",
+      "flu_rt": "0.00",
+      "acc_trde_qty": "0",
+      "sel_bid": "0",
+      "sel_req": "0",
+      "buy_bid": "0",
+      "buy_req": "0",
+      "dt_prft_rt_n": "0.00"
+    },
+    {
+      "stk_cd": "035890",
+      "stk_nm": "서희건설",
+      "cur_prc": "-1813",
+      "flu_sig": "5",
+      "pred_pre": "-2",
+      "flu_rt": "-0.11",
+      "acc_trde_qty": "47846",
+      "sel_bid": "+1818",
+      "sel_req": "961",
+      "buy_bid": "-1813",
+      "buy_req": "1789",
+      "dt_prft_rt_n": "-2.53"
+    },
+    {
+      "stk_cd": "067900",
+      "stk_nm": "와이엔텍",
+      "cur_prc": "-6090",
+      "flu_sig": "5",
+      "pred_pre": "-40",
+      "flu_rt": "-0.65",
+      "acc_trde_qty": "13300",
+      "sel_bid": "-6090",
+      "sel_req": "28",
+      "buy_bid": "-6080",
+      "buy_req": "17",
+      "dt_prft_rt_n": "-1.30"
+    }
+  ]
+}

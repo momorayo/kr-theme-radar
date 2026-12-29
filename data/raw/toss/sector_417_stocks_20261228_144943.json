@@ -1,0 +1,86 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "010120",
+        "name": "LS ELECTRIC",
+        "volume": "279342",
+        "tradingAmount": "43284922500",
+        "marketCapitalization": "23370000000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "006260",
+        "name": "LS",
+        "volume": "176891",
+        "tradingAmount": "40646213500",
+        "marketCapitalization": "7410000000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "103140",
+        "name": "풍산",
+        "volume": "22612",
+        "tradingAmount": "1238837600",
+        "marketCapitalization": "1541335290000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "295310",
+        "name": "에이치브이엠",
+        "volume": "118204",
+        "tradingAmount": "9066676550",
+        "marketCapitalization": "995109422700",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "024840",
+        "name": "KBI메탈",
+        "volume": "540729",
+        "tradingAmount": "2292668659",
+        "marketCapitalization": "187107747320",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "008970",
+        "name": "KBI동양철관",
+        "volume": "1790570",
+        "tradingAmount": "2304636399",
+        "marketCapitalization": "131450021010",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "025820",
+        "name": "이구산업",
+        "volume": "65445",
+        "tradingAmount": "225275550",
+        "marketCapitalization": "114701906270",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "012800",
+        "name": "대창",
+        "volume": "107538",
+        "tradingAmount": "100416416",
+        "marketCapitalization": "88861986525",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "021050",
+        "name": "서원",
+        "volume": "69155",
+        "tradingAmount": "66126117",
+        "marketCapitalization": "47379640820",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "060480",
+        "name": "국일신동",
+        "volume": "7615",
+        "tradingAmount": "7198937",
+        "marketCapitalization": "10912560000",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

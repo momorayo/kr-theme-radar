@@ -1,0 +1,115 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T16:24:35+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "240",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "240",
+    "thema_nm": "자동차_차량경량화 수혜",
+    "stk_num": "6",
+    "flu_sig": "2",
+    "flu_rt": "+2.21",
+    "rising_stk_num": "5",
+    "fall_stk_num": "1",
+    "dt_prft_rt": "+11.45",
+    "main_stk": "HDC현대EP, 화신"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 6,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 6,
+  "rows": [
+    {
+      "stk_cd": "089470",
+      "stk_nm": "HDC현대EP",
+      "cur_prc": "+3445",
+      "flu_sig": "2",
+      "pred_pre": "+160",
+      "flu_rt": "+4.87",
+      "acc_trde_qty": "44017",
+      "sel_bid": "+3415",
+      "sel_req": "86",
+      "buy_bid": "+3305",
+      "buy_req": "112",
+      "dt_prft_rt_n": "+7.32"
+    },
+    {
+      "stk_cd": "010690",
+      "stk_nm": "화신",
+      "cur_prc": "+6620",
+      "flu_sig": "2",
+      "pred_pre": "+230",
+      "flu_rt": "+3.60",
+      "acc_trde_qty": "182262",
+      "sel_bid": "+6650",
+      "sel_req": "36",
+      "buy_bid": "+6610",
+      "buy_req": "437",
+      "dt_prft_rt_n": "+4.42"
+    },
+    {
+      "stk_cd": "126600",
+      "stk_nm": "BGF에코머티리얼즈",
+      "cur_prc": "+2830",
+      "flu_sig": "2",
+      "pred_pre": "+95",
+      "flu_rt": "+3.47",
+      "acc_trde_qty": "62308",
+      "sel_bid": "+2830",
+      "sel_req": "51",
+      "buy_bid": "+2825",
+      "buy_req": "30",
+      "dt_prft_rt_n": "+4.24"
+    },
+    {
+      "stk_cd": "015750",
+      "stk_nm": "성우하이텍",
+      "cur_prc": "+5420",
+      "flu_sig": "2",
+      "pred_pre": "+70",
+      "flu_rt": "+1.31",
+      "acc_trde_qty": "240134",
+      "sel_bid": "+5420",
+      "sel_req": "85",
+      "buy_bid": "+5400",
+      "buy_req": "52",
+      "dt_prft_rt_n": "+4.84"
+    },
+    {
+      "stk_cd": "018500",
+      "stk_nm": "동원모빌리티",
+      "cur_prc": "+1329",
+      "flu_sig": "2",
+      "pred_pre": "+3",
+      "flu_rt": "+0.23",
+      "acc_trde_qty": "29439",
+      "sel_bid": "+1328",
+      "sel_req": "47",
+      "buy_bid": "-1312",
+      "buy_req": "30",
+      "dt_prft_rt_n": "0.00"
+    },
+    {
+      "stk_cd": "038110",
+      "stk_nm": "에코플라스틱",
+      "cur_prc": "-1676",
+      "flu_sig": "5",
+      "pred_pre": "-4",
+      "flu_rt": "-0.24",
+      "acc_trde_qty": "41772",
+      "sel_bid": "-1674",
+      "sel_req": "55",
+      "buy_bid": "-1670",
+      "buy_req": "1",
+      "dt_prft_rt_n": "+3.01"
+    }
+  ]
+}

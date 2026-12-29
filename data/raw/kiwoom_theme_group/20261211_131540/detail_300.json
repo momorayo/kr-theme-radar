@@ -1,0 +1,129 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-11T13:16:07+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "300",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "300",
+    "thema_nm": "주류",
+    "stk_num": "7",
+    "flu_sig": "5",
+    "flu_rt": "-0.87",
+    "rising_stk_num": "1",
+    "fall_stk_num": "6",
+    "dt_prft_rt": "+3.24",
+    "main_stk": "롯데칠성, 진로발효"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 7,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 7,
+  "rows": [
+    {
+      "stk_cd": "005300",
+      "stk_nm": "롯데칠성",
+      "cur_prc": "+107400",
+      "flu_sig": "2",
+      "pred_pre": "+900",
+      "flu_rt": "+0.85",
+      "acc_trde_qty": "3354",
+      "sel_bid": "+107500",
+      "sel_req": "91",
+      "buy_bid": "+107300",
+      "buy_req": "8",
+      "dt_prft_rt_n": "-0.09"
+    },
+    {
+      "stk_cd": "043650",
+      "stk_nm": "국순당",
+      "cur_prc": "3505",
+      "flu_sig": "3",
+      "pred_pre": "0",
+      "flu_rt": "0.00",
+      "acc_trde_qty": "2377",
+      "sel_bid": "3505",
+      "sel_req": "1467",
+      "buy_bid": "-3485",
+      "buy_req": "697",
+      "dt_prft_rt_n": "-0.28"
+    },
+    {
+      "stk_cd": "018120",
+      "stk_nm": "진로발효",
+      "cur_prc": "-16170",
+      "flu_sig": "5",
+      "pred_pre": "-10",
+      "flu_rt": "-0.06",
+      "acc_trde_qty": "1601",
+      "sel_bid": "+16190",
+      "sel_req": "109",
+      "buy_bid": "-16170",
+      "buy_req": "9",
+      "dt_prft_rt_n": "-0.25"
+    },
+    {
+      "stk_cd": "023900",
+      "stk_nm": "풍국주정",
+      "cur_prc": "-6670",
+      "flu_sig": "5",
+      "pred_pre": "-60",
+      "flu_rt": "-0.89",
+      "acc_trde_qty": "2576",
+      "sel_bid": "-6680",
+      "sel_req": "98",
+      "buy_bid": "-6660",
+      "buy_req": "5",
+      "dt_prft_rt_n": "-0.89"
+    },
+    {
+      "stk_cd": "000080",
+      "stk_nm": "하이트진로",
+      "cur_prc": "-16660",
+      "flu_sig": "5",
+      "pred_pre": "-230",
+      "flu_rt": "-1.36",
+      "acc_trde_qty": "19430",
+      "sel_bid": "-16660",
+      "sel_req": "169",
+      "buy_bid": "-16650",
+      "buy_req": "31",
+      "dt_prft_rt_n": "-1.54"
+    },
+    {
+      "stk_cd": "033920",
+      "stk_nm": "무학",
+      "cur_prc": "-7220",
+      "flu_sig": "5",
+      "pred_pre": "-110",
+      "flu_rt": "-1.50",
+      "acc_trde_qty": "9014",
+      "sel_bid": "-7230",
+      "sel_req": "107",
+      "buy_bid": "-7220",
+      "buy_req": "142",
+      "dt_prft_rt_n": "-1.50"
+    },
+    {
+      "stk_cd": "017890",
+      "stk_nm": "한국알콜",
+      "cur_prc": "-14790",
+      "flu_sig": "5",
+      "pred_pre": "-360",
+      "flu_rt": "-2.38",
+      "acc_trde_qty": "19569",
+      "sel_bid": "-14820",
+      "sel_req": "98",
+      "buy_bid": "-14790",
+      "buy_req": "63",
+      "dt_prft_rt_n": "-3.65"
+    }
+  ]
+}

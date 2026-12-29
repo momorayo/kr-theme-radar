@@ -1,0 +1,262 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "259960",
+        "name": "크래프톤",
+        "volume": "73119",
+        "tradingAmount": "14656110200",
+        "marketCapitalization": "8969177594000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "036570",
+        "name": "NC",
+        "volume": "27963",
+        "tradingAmount": "5202580800",
+        "marketCapitalization": "3955482439200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "251270",
+        "name": "넷마블",
+        "volume": "47671",
+        "tradingAmount": "1534224250",
+        "marketCapitalization": "2586648729000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "181710",
+        "name": "NHN",
+        "volume": "117212",
+        "tradingAmount": "9015941400",
+        "marketCapitalization": "2489330305000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "263750",
+        "name": "펄어비스",
+        "volume": "126070",
+        "tradingAmount": "3683670950",
+        "marketCapitalization": "1828757781000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "462870",
+        "name": "시프트업",
+        "volume": "22460",
+        "tradingAmount": "656183150",
+        "marketCapitalization": "1685471526500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "192080",
+        "name": "더블유게임즈",
+        "volume": "42749",
+        "tradingAmount": "2661802450",
+        "marketCapitalization": "1314872362800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "293490",
+        "name": "카카오게임즈",
+        "volume": "339924",
+        "tradingAmount": "4224076955",
+        "marketCapitalization": "1263863937600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "112040",
+        "name": "위메이드",
+        "volume": "83162",
+        "tradingAmount": "1404713525",
+        "marketCapitalization": "564902757120",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "225570",
+        "name": "넥슨게임즈",
+        "volume": "57297",
+        "tradingAmount": "453425375",
+        "marketCapitalization": "520953976340",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "101730",
+        "name": "위메이드맥스",
+        "volume": "229700",
+        "tradingAmount": "1146274822",
+        "marketCapitalization": "420003440640",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "069080",
+        "name": "웹젠",
+        "volume": "25387",
+        "tradingAmount": "309878110",
+        "marketCapitalization": "380269541000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "095660",
+        "name": "네오위즈",
+        "volume": "20971",
+        "tradingAmount": "342403585",
+        "marketCapitalization": "351808823340",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "078340",
+        "name": "컴투스",
+        "volume": "25097",
+        "tradingAmount": "701618625",
+        "marketCapitalization": "343393289200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "204610",
+        "name": "티쓰리",
+        "volume": "72798",
+        "tradingAmount": "224173338",
+        "marketCapitalization": "169637084400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "950190",
+        "name": "고스트스튜디오",
+        "volume": "611",
+        "tradingAmount": "5551510",
+        "marketCapitalization": "119887113390",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "194480",
+        "name": "데브시스터즈",
+        "volume": "17488",
+        "tradingAmount": "169373650",
+        "marketCapitalization": "118284138000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "205500",
+        "name": "원",
+        "volume": "91870",
+        "tradingAmount": "119582616",
+        "marketCapitalization": "113660960805",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "048910",
+        "name": "대원미디어",
+        "volume": "133627",
+        "tradingAmount": "1036134385",
+        "marketCapitalization": "100883146920",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "201490",
+        "name": "미투온",
+        "volume": "178137",
+        "tradingAmount": "408081847",
+        "marketCapitalization": "97631236980",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "217270",
+        "name": "넵튠",
+        "volume": "6648",
+        "tradingAmount": "13289948",
+        "marketCapitalization": "91217405286",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "058630",
+        "name": "엠게임",
+        "volume": "31732",
+        "tradingAmount": "152118955",
+        "marketCapitalization": "89826766590",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "067000",
+        "name": "조이시티",
+        "volume": "78917",
+        "tradingAmount": "81066901",
+        "marketCapitalization": "71091804582",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "052790",
+        "name": "액토즈소프트",
+        "volume": "37737",
+        "tradingAmount": "204743050",
+        "marketCapitalization": "58992553800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "063080",
+        "name": "컴투스홀딩스",
+        "volume": "7260",
+        "tradingAmount": "63183660",
+        "marketCapitalization": "58169593440",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "123420",
+        "name": "위메이드플레이",
+        "volume": "6080",
+        "tradingAmount": "32922630",
+        "marketCapitalization": "56581663040",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "208640",
+        "name": "썸에이지",
+        "volume": "101318",
+        "tradingAmount": "273620059",
+        "marketCapitalization": "40101192000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "348030",
+        "name": "모비릭스",
+        "volume": "5959",
+        "tradingAmount": "23795893",
+        "marketCapitalization": "38223124000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "207760",
+        "name": "미스터블루",
+        "volume": "8046",
+        "tradingAmount": "13634739",
+        "marketCapitalization": "28014501816",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "047080",
+        "name": "한빛소프트",
+        "volume": "25554",
+        "tradingAmount": "27266993",
+        "marketCapitalization": "26857795684",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "023770",
+        "name": "플레이위드",
+        "volume": "3023",
+        "tradingAmount": "5092830",
+        "marketCapitalization": "15370078410",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "206400",
+        "name": "아인스팩씨엔에스",
+        "volume": "10542",
+        "tradingAmount": "7699170",
+        "marketCapitalization": "14591451462",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

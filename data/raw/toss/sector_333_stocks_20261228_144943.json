@@ -1,0 +1,102 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "034020",
+        "name": "두산에너빌리티",
+        "volume": "1300768",
+        "tradingAmount": "69952228400",
+        "marketCapitalization": "35230863030000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "015760",
+        "name": "한국전력",
+        "volume": "689640",
+        "tradingAmount": "18974666950",
+        "marketCapitalization": "17557717505950",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "052690",
+        "name": "한전기술",
+        "volume": "92299",
+        "tradingAmount": "7441111050",
+        "marketCapitalization": "3149328000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "051600",
+        "name": "한전KPS",
+        "volume": "94822",
+        "tradingAmount": "3585206525",
+        "marketCapitalization": "1694250000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "032820",
+        "name": "우리기술",
+        "volume": "1086706",
+        "tradingAmount": "8925752350",
+        "marketCapitalization": "1436170722740",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "126720",
+        "name": "수산인더스트리",
+        "volume": "8193",
+        "tradingAmount": "164006425",
+        "marketCapitalization": "287862900000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "036190",
+        "name": "금화피에스시",
+        "volume": "7513",
+        "tradingAmount": "256219875",
+        "marketCapitalization": "210600000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "105840",
+        "name": "우진",
+        "volume": "88530",
+        "tradingAmount": "876484330",
+        "marketCapitalization": "201324678590",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "046120",
+        "name": "오르비텍",
+        "volume": "283704",
+        "tradingAmount": "1265776975",
+        "marketCapitalization": "155565714635",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "250060",
+        "name": "모비스",
+        "volume": "127018",
+        "tradingAmount": "387189456",
+        "marketCapitalization": "98283364270",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "457550",
+        "name": "우진엔텍",
+        "volume": "21760",
+        "tradingAmount": "172331460",
+        "marketCapitalization": "75297180640",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "096350",
+        "name": "대창솔루션",
+        "volume": "48850",
+        "tradingAmount": "77378621",
+        "marketCapitalization": "58709635866",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

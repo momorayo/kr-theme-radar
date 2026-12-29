@@ -1,0 +1,30 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "035250",
+        "name": "강원랜드",
+        "volume": "182959",
+        "tradingAmount": "2459926085",
+        "marketCapitalization": "2903172585000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "034230",
+        "name": "파라다이스",
+        "volume": "236965",
+        "tradingAmount": "2099295590",
+        "marketCapitalization": "833664438000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "114090",
+        "name": "GKL",
+        "volume": "165246",
+        "tradingAmount": "1101535295",
+        "marketCapitalization": "419999999300",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

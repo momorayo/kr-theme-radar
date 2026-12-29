@@ -1,0 +1,115 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:18+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "121",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "121",
+    "thema_nm": "풍력_단조/기자재",
+    "stk_num": "6",
+    "flu_sig": "2",
+    "flu_rt": "+2.78",
+    "rising_stk_num": "5",
+    "fall_stk_num": "1",
+    "dt_prft_rt": "+19.05",
+    "main_stk": "우림피티에스, THE E&M"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 6,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 6,
+  "rows": [
+    {
+      "stk_cd": "101170",
+      "stk_nm": "우림피티에스",
+      "cur_prc": "+9930",
+      "flu_sig": "2",
+      "pred_pre": "+1080",
+      "flu_rt": "+12.20",
+      "acc_trde_qty": "596737",
+      "sel_bid": "+9950",
+      "sel_req": "160",
+      "buy_bid": "+9910",
+      "buy_req": "2",
+      "dt_prft_rt_n": "+12.84"
+    },
+    {
+      "stk_cd": "089230",
+      "stk_nm": "THE E&M",
+      "cur_prc": "+2660",
+      "flu_sig": "2",
+      "pred_pre": "+95",
+      "flu_rt": "+3.70",
+      "acc_trde_qty": "261780",
+      "sel_bid": "+2665",
+      "sel_req": "3918",
+      "buy_bid": "+2655",
+      "buy_req": "926",
+      "dt_prft_rt_n": "+7.04"
+    },
+    {
+      "stk_cd": "018000",
+      "stk_nm": "유니슨",
+      "cur_prc": "+4190",
+      "flu_sig": "2",
+      "pred_pre": "+65",
+      "flu_rt": "+1.58",
+      "acc_trde_qty": "53953",
+      "sel_bid": "+4190",
+      "sel_req": "69",
+      "buy_bid": "+4185",
+      "buy_req": "136",
+      "dt_prft_rt_n": "+2.57"
+    },
+    {
+      "stk_cd": "054540",
+      "stk_nm": "삼영엠텍",
+      "cur_prc": "+5230",
+      "flu_sig": "2",
+      "pred_pre": "+40",
+      "flu_rt": "+0.77",
+      "acc_trde_qty": "19758",
+      "sel_bid": "+5230",
+      "sel_req": "31",
+      "buy_bid": "+5210",
+      "buy_req": "169",
+      "dt_prft_rt_n": "+3.16"
+    },
+    {
+      "stk_cd": "044490",
+      "stk_nm": "태웅",
+      "cur_prc": "+19290",
+      "flu_sig": "2",
+      "pred_pre": "+30",
+      "flu_rt": "+0.16",
+      "acc_trde_qty": "30944",
+      "sel_bid": "+19320",
+      "sel_req": "6",
+      "buy_bid": "+19290",
+      "buy_req": "37",
+      "dt_prft_rt_n": "+2.12"
+    },
+    {
+      "stk_cd": "100130",
+      "stk_nm": "동국S&C",
+      "cur_prc": "-1311",
+      "flu_sig": "5",
+      "pred_pre": "-25",
+      "flu_rt": "-1.87",
+      "acc_trde_qty": "26930",
+      "sel_bid": "-1313",
+      "sel_req": "177",
+      "buy_bid": "-1310",
+      "buy_req": "1660",
+      "dt_prft_rt_n": "0.00"
+    }
+  ]
+}

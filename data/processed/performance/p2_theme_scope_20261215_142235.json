@@ -1,0 +1,35 @@
+{
+  "scope": "T50",
+  "ranking_request_seconds": 0.8041,
+  "ranking_request": {
+    "path": "/api/v1/sectors/rankings",
+    "attempts": 1,
+    "retry_count": 0,
+    "rate_limiter_wait_seconds": 0.0,
+    "http_elapsed_seconds": 0.348,
+    "client_total_seconds": 0.8041,
+    "status_code": 200
+  },
+  "member_fetch_wall_seconds": 0.4626,
+  "member_http_elapsed_seconds": 0.0628,
+  "member_rate_limiter_wait_seconds": 0.0,
+  "member_normalize_seconds": 0.0001,
+  "cache_read_seconds": 0.0849,
+  "cache_write_seconds": 0.0012,
+  "member_api_calls": 1,
+  "member_cache_hits": 49,
+  "member_cache_misses": 1,
+  "member_retry_count": 0,
+  "member_requests": [
+    {
+      "path": "/api/v1/sectors/17/stocks",
+      "attempts": 1,
+      "retry_count": 0,
+      "rate_limiter_wait_seconds": 0.0,
+      "http_elapsed_seconds": 0.0628,
+      "client_total_seconds": 0.4626,
+      "status_code": 200
+    }
+  ],
+  "total_seconds": 1.3556
+}

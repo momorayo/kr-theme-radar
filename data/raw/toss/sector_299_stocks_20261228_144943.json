@@ -1,0 +1,46 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "215200",
+        "name": "메가스터디교육",
+        "volume": "17466",
+        "tradingAmount": "744068625",
+        "marketCapitalization": "444667766400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "067280",
+        "name": "멀티캠퍼스",
+        "volume": "11016",
+        "tradingAmount": "335184800",
+        "marketCapitalization": "180766759500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "339950",
+        "name": "아이비김영",
+        "volume": "48348",
+        "tradingAmount": "110231125",
+        "marketCapitalization": "103602039775",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "032850",
+        "name": "비트컴퓨터",
+        "volume": "937261",
+        "tradingAmount": "4729868201",
+        "marketCapitalization": "82119067420",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "133750",
+        "name": "메가엠디",
+        "volume": "4792",
+        "tradingAmount": "7143614",
+        "marketCapitalization": "35695792425",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

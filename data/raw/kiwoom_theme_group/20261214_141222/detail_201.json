@@ -1,0 +1,87 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-14T14:12:36+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "201",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "201",
+    "thema_nm": "건설_국내주택",
+    "stk_num": "4",
+    "flu_sig": "5",
+    "flu_rt": "-0.61",
+    "rising_stk_num": "2",
+    "fall_stk_num": "2",
+    "dt_prft_rt": "+4.73",
+    "main_stk": "대우건설, HL D&I"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 4,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 4,
+  "rows": [
+    {
+      "stk_cd": "047040",
+      "stk_nm": "대우건설",
+      "cur_prc": "+11520",
+      "flu_sig": "2",
+      "pred_pre": "+150",
+      "flu_rt": "+1.32",
+      "acc_trde_qty": "1541839",
+      "sel_bid": "+11520",
+      "sel_req": "663",
+      "buy_bid": "+11510",
+      "buy_req": "2845",
+      "dt_prft_rt_n": "-5.50"
+    },
+    {
+      "stk_cd": "014790",
+      "stk_nm": "HL D&I",
+      "cur_prc": "+2475",
+      "flu_sig": "2",
+      "pred_pre": "+20",
+      "flu_rt": "+0.81",
+      "acc_trde_qty": "97632",
+      "sel_bid": "+2475",
+      "sel_req": "899",
+      "buy_bid": "+2465",
+      "buy_req": "549",
+      "dt_prft_rt_n": "-1.98"
+    },
+    {
+      "stk_cd": "012630",
+      "stk_nm": "HDC",
+      "cur_prc": "-22150",
+      "flu_sig": "5",
+      "pred_pre": "-200",
+      "flu_rt": "-0.89",
+      "acc_trde_qty": "55258",
+      "sel_bid": "-22200",
+      "sel_req": "54",
+      "buy_bid": "-22150",
+      "buy_req": "563",
+      "dt_prft_rt_n": "-4.94"
+    },
+    {
+      "stk_cd": "013580",
+      "stk_nm": "계룡건설",
+      "cur_prc": "-27800",
+      "flu_sig": "5",
+      "pred_pre": "-1000",
+      "flu_rt": "-3.47",
+      "acc_trde_qty": "59366",
+      "sel_bid": "-27900",
+      "sel_req": "40",
+      "buy_bid": "-27800",
+      "buy_req": "522",
+      "dt_prft_rt_n": "-6.71"
+    }
+  ]
+}

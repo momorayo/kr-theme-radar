@@ -1,0 +1,54 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "336260",
+        "name": "두산퓨얼셀",
+        "volume": "182765",
+        "tradingAmount": "5197356900",
+        "marketCapitalization": "1943617318000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "271940",
+        "name": "일진하이솔루스",
+        "volume": "12152",
+        "tradingAmount": "117557450",
+        "marketCapitalization": "358411185300",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "382900",
+        "name": "범한퓨얼셀",
+        "volume": "76679",
+        "tradingAmount": "1312654460",
+        "marketCapitalization": "145432600000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "126880",
+        "name": "제이엔케이글로벌",
+        "volume": "46011",
+        "tradingAmount": "145311960",
+        "marketCapitalization": "74485515445",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "085310",
+        "name": "엔케이",
+        "volume": "26945",
+        "tradingAmount": "264551980",
+        "marketCapitalization": "72697125200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "136150",
+        "name": "원일티엔아이",
+        "volume": "4315",
+        "tradingAmount": "30205710",
+        "marketCapitalization": "58751020300",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

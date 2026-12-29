@@ -1,0 +1,70 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "112610",
+        "name": "씨에스윈드",
+        "volume": "116022",
+        "tradingAmount": "5030196500",
+        "marketCapitalization": "1811261758850",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "475150",
+        "name": "SK이터닉스",
+        "volume": "299001",
+        "tradingAmount": "9944726275",
+        "marketCapitalization": "1107177630000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "044490",
+        "name": "태웅",
+        "volume": "43591",
+        "tradingAmount": "902338150",
+        "marketCapitalization": "409150941450",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "018000",
+        "name": "유니슨",
+        "volume": "93298",
+        "tradingAmount": "427951034",
+        "marketCapitalization": "262720867500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "210980",
+        "name": "SK디앤디",
+        "volume": "89586",
+        "tradingAmount": "186653240",
+        "marketCapitalization": "133873165575",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "297090",
+        "name": "씨에스베어링",
+        "volume": "22646",
+        "tradingAmount": "92324710",
+        "marketCapitalization": "110852550000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "100130",
+        "name": "동국S&C",
+        "volume": "57021",
+        "tradingAmount": "70615806",
+        "marketCapitalization": "72057323000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "060900",
+        "name": "에이전트AI",
+        "volume": "131594",
+        "tradingAmount": "263602222",
+        "marketCapitalization": "13283885580",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

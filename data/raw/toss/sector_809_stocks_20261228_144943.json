@@ -1,0 +1,54 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "087010",
+        "name": "펩트론",
+        "volume": "160080",
+        "tradingAmount": "15976934200",
+        "marketCapitalization": "2420340930000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "347850",
+        "name": "디앤디파마텍",
+        "volume": "578505",
+        "tradingAmount": "21093760125",
+        "marketCapitalization": "1706903811900",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "456160",
+        "name": "지투지바이오",
+        "volume": "226395",
+        "tradingAmount": "11333598750",
+        "marketCapitalization": "822363711750",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "082270",
+        "name": "젬백스",
+        "volume": "172824",
+        "tradingAmount": "1429271650",
+        "marketCapitalization": "392497465810",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "086890",
+        "name": "이수앱지스",
+        "volume": "295685",
+        "tradingAmount": "990789733",
+        "marketCapitalization": "126004520580",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "378800",
+        "name": "샤페론",
+        "volume": "7698",
+        "tradingAmount": "18800730",
+        "marketCapitalization": "23260244090",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

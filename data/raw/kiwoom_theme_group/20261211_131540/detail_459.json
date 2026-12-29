@@ -1,0 +1,87 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-11T13:15:45+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "459",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "459",
+    "thema_nm": "소프트웨어_자동차용",
+    "stk_num": "4",
+    "flu_sig": "2",
+    "flu_rt": "+0.22",
+    "rising_stk_num": "2",
+    "fall_stk_num": "2",
+    "dt_prft_rt": "+11.87",
+    "main_stk": "팅크웨어, 유비벨록스"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 4,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 4,
+  "rows": [
+    {
+      "stk_cd": "084730",
+      "stk_nm": "팅크웨어",
+      "cur_prc": "+5370",
+      "flu_sig": "2",
+      "pred_pre": "+210",
+      "flu_rt": "+4.07",
+      "acc_trde_qty": "24087",
+      "sel_bid": "+5370",
+      "sel_req": "27",
+      "buy_bid": "+5340",
+      "buy_req": "217",
+      "dt_prft_rt_n": "+6.76"
+    },
+    {
+      "stk_cd": "089850",
+      "stk_nm": "유비벨록스",
+      "cur_prc": "+4295",
+      "flu_sig": "2",
+      "pred_pre": "+110",
+      "flu_rt": "+2.63",
+      "acc_trde_qty": "54185",
+      "sel_bid": "+4320",
+      "sel_req": "3",
+      "buy_bid": "+4295",
+      "buy_req": "42",
+      "dt_prft_rt_n": "-0.69"
+    },
+    {
+      "stk_cd": "038950",
+      "stk_nm": "파인디지털",
+      "cur_prc": "-3100",
+      "flu_sig": "5",
+      "pred_pre": "-80",
+      "flu_rt": "-2.52",
+      "acc_trde_qty": "485",
+      "sel_bid": "-3125",
+      "sel_req": "10",
+      "buy_bid": "-3100",
+      "buy_req": "1",
+      "dt_prft_rt_n": "+5.08"
+    },
+    {
+      "stk_cd": "086960",
+      "stk_nm": "MDS테크",
+      "cur_prc": "-2330",
+      "flu_sig": "5",
+      "pred_pre": "-80",
+      "flu_rt": "-3.32",
+      "acc_trde_qty": "218549",
+      "sel_bid": "-2335",
+      "sel_req": "759",
+      "buy_bid": "-2330",
+      "buy_req": "2003",
+      "dt_prft_rt_n": "-2.92"
+    }
+  ]
+}

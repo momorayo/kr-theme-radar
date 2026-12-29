@@ -1,0 +1,115 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-14T14:12:33+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "121",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "121",
+    "thema_nm": "풍력_단조/기자재",
+    "stk_num": "6",
+    "flu_sig": "2",
+    "flu_rt": "+2.31",
+    "rising_stk_num": "5",
+    "fall_stk_num": "1",
+    "dt_prft_rt": "+5.74",
+    "main_stk": "유니슨, 우림피티에스"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 6,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 6,
+  "rows": [
+    {
+      "stk_cd": "018000",
+      "stk_nm": "유니슨",
+      "cur_prc": "+4535",
+      "flu_sig": "2",
+      "pred_pre": "+275",
+      "flu_rt": "+6.46",
+      "acc_trde_qty": "155664",
+      "sel_bid": "+4555",
+      "sel_req": "76",
+      "buy_bid": "+4535",
+      "buy_req": "1",
+      "dt_prft_rt_n": "+7.34"
+    },
+    {
+      "stk_cd": "101170",
+      "stk_nm": "우림피티에스",
+      "cur_prc": "+10300",
+      "flu_sig": "2",
+      "pred_pre": "+400",
+      "flu_rt": "+4.04",
+      "acc_trde_qty": "205107",
+      "sel_bid": "+10300",
+      "sel_req": "10",
+      "buy_bid": "+10250",
+      "buy_req": "581",
+      "dt_prft_rt_n": "+1.08"
+    },
+    {
+      "stk_cd": "044490",
+      "stk_nm": "태웅",
+      "cur_prc": "+19140",
+      "flu_sig": "2",
+      "pred_pre": "+690",
+      "flu_rt": "+3.74",
+      "acc_trde_qty": "33255",
+      "sel_bid": "+19140",
+      "sel_req": "51",
+      "buy_bid": "+19130",
+      "buy_req": "22",
+      "dt_prft_rt_n": "-1.44"
+    },
+    {
+      "stk_cd": "089230",
+      "stk_nm": "THE E&M",
+      "cur_prc": "+2450",
+      "flu_sig": "2",
+      "pred_pre": "+20",
+      "flu_rt": "+0.82",
+      "acc_trde_qty": "189378",
+      "sel_bid": "+2455",
+      "sel_req": "340",
+      "buy_bid": "+2450",
+      "buy_req": "703",
+      "dt_prft_rt_n": "-5.77"
+    },
+    {
+      "stk_cd": "100130",
+      "stk_nm": "동국S&C",
+      "cur_prc": "+1254",
+      "flu_sig": "2",
+      "pred_pre": "+6",
+      "flu_rt": "+0.48",
+      "acc_trde_qty": "158033",
+      "sel_bid": "+1257",
+      "sel_req": "44",
+      "buy_bid": "+1254",
+      "buy_req": "886",
+      "dt_prft_rt_n": "-3.83"
+    },
+    {
+      "stk_cd": "054540",
+      "stk_nm": "삼영엠텍",
+      "cur_prc": "-5310",
+      "flu_sig": "5",
+      "pred_pre": "-60",
+      "flu_rt": "-1.12",
+      "acc_trde_qty": "29616",
+      "sel_bid": "-5310",
+      "sel_req": "244",
+      "buy_bid": "-5280",
+      "buy_req": "1073",
+      "dt_prft_rt_n": "+0.76"
+    }
+  ]
+}

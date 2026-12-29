@@ -1,0 +1,171 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T16:24:34+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "560",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "560",
+    "thema_nm": "LCD_장비",
+    "stk_num": "10",
+    "flu_sig": "2",
+    "flu_rt": "+0.19",
+    "rising_stk_num": "4",
+    "fall_stk_num": "5",
+    "dt_prft_rt": "+12.02",
+    "main_stk": "원익홀딩스, 아바코"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 10,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 10,
+  "rows": [
+    {
+      "stk_cd": "030530",
+      "stk_nm": "원익홀딩스",
+      "cur_prc": "+31900",
+      "flu_sig": "2",
+      "pred_pre": "+1450",
+      "flu_rt": "+4.76",
+      "acc_trde_qty": "3644176",
+      "sel_bid": "+31950",
+      "sel_req": "3331",
+      "buy_bid": "+31900",
+      "buy_req": "1183",
+      "dt_prft_rt_n": "+9.43"
+    },
+    {
+      "stk_cd": "083930",
+      "stk_nm": "아바코",
+      "cur_prc": "+10660",
+      "flu_sig": "2",
+      "pred_pre": "+290",
+      "flu_rt": "+2.80",
+      "acc_trde_qty": "8933",
+      "sel_bid": "+10660",
+      "sel_req": "51",
+      "buy_bid": "+10460",
+      "buy_req": "6",
+      "dt_prft_rt_n": "+4.82"
+    },
+    {
+      "stk_cd": "079950",
+      "stk_nm": "인베니아",
+      "cur_prc": "+1252",
+      "flu_sig": "2",
+      "pred_pre": "+12",
+      "flu_rt": "+0.97",
+      "acc_trde_qty": "13406",
+      "sel_bid": "+1252",
+      "sel_req": "222",
+      "buy_bid": "-1219",
+      "buy_req": "56",
+      "dt_prft_rt_n": "+0.48"
+    },
+    {
+      "stk_cd": "108230",
+      "stk_nm": "톱텍",
+      "cur_prc": "+2585",
+      "flu_sig": "2",
+      "pred_pre": "+15",
+      "flu_rt": "+0.58",
+      "acc_trde_qty": "103693",
+      "sel_bid": "+2585",
+      "sel_req": "79",
+      "buy_bid": "-2560",
+      "buy_req": "2210",
+      "dt_prft_rt_n": "+4.23"
+    },
+    {
+      "stk_cd": "009310",
+      "stk_nm": "참엔지니어링",
+      "cur_prc": "5330",
+      "flu_sig": "3",
+      "pred_pre": "0",
+      "flu_rt": "0.00",
+      "acc_trde_qty": "0",
+      "sel_bid": "0",
+      "sel_req": "0",
+      "buy_bid": "0",
+      "buy_req": "0",
+      "dt_prft_rt_n": "0.00"
+    },
+    {
+      "stk_cd": "054620",
+      "stk_nm": "APS",
+      "cur_prc": "-3755",
+      "flu_sig": "5",
+      "pred_pre": "-5",
+      "flu_rt": "-0.13",
+      "acc_trde_qty": "6513",
+      "sel_bid": "-3755",
+      "sel_req": "38",
+      "buy_bid": "-3730",
+      "buy_req": "1",
+      "dt_prft_rt_n": "+0.40"
+    },
+    {
+      "stk_cd": "029460",
+      "stk_nm": "케이씨",
+      "cur_prc": "-55000",
+      "flu_sig": "5",
+      "pred_pre": "-500",
+      "flu_rt": "-0.90",
+      "acc_trde_qty": "43342",
+      "sel_bid": "-55000",
+      "sel_req": "4",
+      "buy_bid": "-54900",
+      "buy_req": "1",
+      "dt_prft_rt_n": "-0.90"
+    },
+    {
+      "stk_cd": "056190",
+      "stk_nm": "SFA",
+      "cur_prc": "-28300",
+      "flu_sig": "5",
+      "pred_pre": "-500",
+      "flu_rt": "-1.74",
+      "acc_trde_qty": "64539",
+      "sel_bid": "-28350",
+      "sel_req": "32",
+      "buy_bid": "-28300",
+      "buy_req": "21",
+      "dt_prft_rt_n": "+3.28"
+    },
+    {
+      "stk_cd": "065130",
+      "stk_nm": "탑엔지니어링",
+      "cur_prc": "-2470",
+      "flu_sig": "5",
+      "pred_pre": "-50",
+      "flu_rt": "-1.98",
+      "acc_trde_qty": "36749",
+      "sel_bid": "-2500",
+      "sel_req": "509",
+      "buy_bid": "-2470",
+      "buy_req": "5",
+      "dt_prft_rt_n": "-1.20"
+    },
+    {
+      "stk_cd": "036930",
+      "stk_nm": "주성엔지니어링",
+      "cur_prc": "-150800",
+      "flu_sig": "5",
+      "pred_pre": "-4100",
+      "flu_rt": "-2.65",
+      "acc_trde_qty": "654402",
+      "sel_bid": "-150900",
+      "sel_req": "57",
+      "buy_bid": "-150800",
+      "buy_req": "216",
+      "dt_prft_rt_n": "+2.72"
+    }
+  ]
+}

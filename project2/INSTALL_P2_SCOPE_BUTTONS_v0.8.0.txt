@@ -1,0 +1,35 @@
+> **구버전 기록 문서 — 현재 운영 기준으로 사용하지 마세요.**
+> 2026-12-15 Toss 전환 이후 P2의 테마 랭킹/구성 종목/현재가 공급자는 Toss Invest API입니다. 이 문서는 과거 Kiwoom P2 구현 이력 보존용입니다. 최신 기준은 `README_TOSS_P2.md`와 `README_P2_INDEPENDENT_QUOTES.md`를 확인하세요.
+
+P2 분석 범위 버튼 패치 v0.8.0
+
+적용 파일
+- project2/scripts/analyzer.py
+- project2/scripts/server.py
+- project2/scripts/theme_scope_collector.py (신규)
+- project2/web/performance.html
+- project2/tests/test_independent_quotes.py
+- project2/tests/test_theme_scope.py (신규)
+- project2/README_P2_SCOPE_BUTTONS_v0.8.0.md
+
+적용 방법
+1. kr-theme-radar 프로젝트를 종료합니다.
+2. 원본 프로젝트 폴더를 별도 백업합니다.
+3. 압축 안의 project2 폴더를 프로젝트 루트에 덮어씁니다.
+4. 루트에 기존 키움 인증 파일 30279526_appkey.txt 및 30279526_secretkey.txt가 있는지 확인합니다. 이 패치 ZIP에는 인증정보가 포함되지 않습니다.
+5. run_project2.bat 실행 후 http://127.0.0.1:8766 에 접속합니다.
+6. T10/T30/T50/ALL 중 하나를 누릅니다.
+
+동작
+- 버튼을 누를 때마다 ka90001 최신 테마 순위를 다시 조회합니다.
+- ka90001 응답 순서를 테마 순위로 사용합니다.
+- 선택 범위의 각 테마 구성 종목은 ka90002로 새로 조회합니다.
+- 중복 종목은 ka10001 시세를 한 번만 조회합니다.
+- 새 실행을 시작하면 이전 결과 목록과 요약 수치를 비우고, 완료 후 현재 실행 결과만 표시합니다.
+- T10/T30/T50/ALL은 각각 상위 10/30/50/전체 테마를 대상으로 합니다.
+
+검증
+- Python 구문 검사 통과
+- P2 단위 테스트 7개 통과
+- 브라우저 JavaScript 구문 검사 통과
+- 키움 실전 API 호출은 인증정보 미포함 환경이므로 실제 검증하지 않았습니다.

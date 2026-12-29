@@ -1,0 +1,94 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "090710",
+        "name": "휴림로봇",
+        "volume": "2231432",
+        "tradingAmount": "15152851790",
+        "marketCapitalization": "797635121150",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "066670",
+        "name": "디티씨",
+        "volume": "12714",
+        "tradingAmount": "41017322",
+        "marketCapitalization": "59720678010",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "294140",
+        "name": "레몬",
+        "volume": "8303",
+        "tradingAmount": "16281859",
+        "marketCapitalization": "49705061910",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "372910",
+        "name": "한컴라이프케어",
+        "volume": "42701",
+        "tradingAmount": "64774213",
+        "marketCapitalization": "42646259646",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "002070",
+        "name": "비비안",
+        "volume": "3185",
+        "tradingAmount": "8891570",
+        "marketCapitalization": "35221580800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "352700",
+        "name": "씨앤투스",
+        "volume": "6613",
+        "tradingAmount": "8618906",
+        "marketCapitalization": "34790614276",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "318410",
+        "name": "비비씨",
+        "volume": "8479",
+        "tradingAmount": "44558650",
+        "marketCapitalization": "29220578180",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "223310",
+        "name": "한국첨단솔루션",
+        "volume": "535711",
+        "tradingAmount": "1449183351",
+        "marketCapitalization": "28776945930",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "083640",
+        "name": "인콘",
+        "volume": "10315",
+        "tradingAmount": "38906150",
+        "marketCapitalization": "17310588360",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "044480",
+        "name": "빌리언스",
+        "volume": "4136",
+        "tradingAmount": "7867857",
+        "marketCapitalization": "13001107765",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "045520",
+        "name": "크린앤사이언스",
+        "volume": "3593",
+        "tradingAmount": "6337049",
+        "marketCapitalization": "11485500000",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

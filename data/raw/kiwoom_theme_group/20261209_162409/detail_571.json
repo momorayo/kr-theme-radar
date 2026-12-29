@@ -1,0 +1,87 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T16:24:25+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "571",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "571",
+    "thema_nm": "AMOLED_소재",
+    "stk_num": "4",
+    "flu_sig": "5",
+    "flu_rt": "-1.87",
+    "rising_stk_num": "0",
+    "fall_stk_num": "3",
+    "dt_prft_rt": "+15.26",
+    "main_stk": "에코글로우, 덕산하이메탈"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 4,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 4,
+  "rows": [
+    {
+      "stk_cd": "159910",
+      "stk_nm": "에코글로우",
+      "cur_prc": "3150",
+      "flu_sig": "3",
+      "pred_pre": "0",
+      "flu_rt": "0.00",
+      "acc_trde_qty": "0",
+      "sel_bid": "0",
+      "sel_req": "0",
+      "buy_bid": "0",
+      "buy_req": "0",
+      "dt_prft_rt_n": "-2.78"
+    },
+    {
+      "stk_cd": "077360",
+      "stk_nm": "덕산하이메탈",
+      "cur_prc": "-7960",
+      "flu_sig": "5",
+      "pred_pre": "-40",
+      "flu_rt": "-0.50",
+      "acc_trde_qty": "191575",
+      "sel_bid": "-7960",
+      "sel_req": "6",
+      "buy_bid": "-7950",
+      "buy_req": "5",
+      "dt_prft_rt_n": "+0.13"
+    },
+    {
+      "stk_cd": "104830",
+      "stk_nm": "원익머트리얼즈",
+      "cur_prc": "-33250",
+      "flu_sig": "5",
+      "pred_pre": "-850",
+      "flu_rt": "-2.49",
+      "acc_trde_qty": "25345",
+      "sel_bid": "-33250",
+      "sel_req": "1",
+      "buy_bid": "-33200",
+      "buy_req": "1",
+      "dt_prft_rt_n": "+0.30"
+    },
+    {
+      "stk_cd": "121600",
+      "stk_nm": "나노신소재",
+      "cur_prc": "-70200",
+      "flu_sig": "5",
+      "pred_pre": "-3300",
+      "flu_rt": "-4.49",
+      "acc_trde_qty": "87757",
+      "sel_bid": "-70200",
+      "sel_req": "45",
+      "buy_bid": "-70000",
+      "buy_req": "67",
+      "dt_prft_rt_n": "-1.27"
+    }
+  ]
+}

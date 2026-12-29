@@ -1,0 +1,78 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "010120",
+        "name": "LS ELECTRIC",
+        "volume": "279573",
+        "tradingAmount": "43320324300",
+        "marketCapitalization": "23370000000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "005490",
+        "name": "POSCO홀딩스",
+        "volume": "138940",
+        "tradingAmount": "38814169750",
+        "marketCapitalization": "22108386033000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "004560",
+        "name": "현대비앤지스틸",
+        "volume": "2745462",
+        "tradingAmount": "39500347120",
+        "marketCapitalization": "183509129870",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "004970",
+        "name": "신라교역",
+        "volume": "5560",
+        "tradingAmount": "47387230",
+        "marketCapitalization": "136480000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "032560",
+        "name": "황금에스티",
+        "volume": "22493",
+        "tradingAmount": "130943155",
+        "marketCapitalization": "98430000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "037760",
+        "name": "쎄니트",
+        "volume": "39218",
+        "tradingAmount": "93129585",
+        "marketCapitalization": "80691516585",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "081150",
+        "name": "티플랙스",
+        "volume": "5188903",
+        "tradingAmount": "13594996083",
+        "marketCapitalization": "56181350630",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "263770",
+        "name": "유에스티",
+        "volume": "6130",
+        "tradingAmount": "9824428",
+        "marketCapitalization": "38346878296",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "009730",
+        "name": "이렘",
+        "volume": "291834",
+        "tradingAmount": "220488869",
+        "marketCapitalization": "9955470888",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "089010",
+        "name": "켐트로닉스",
+        "volume": "25439",
+        "tradingAmount": "491344060",
+        "marketCapitalization": "328860229470",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "004710",
+        "name": "한솔테크닉스",
+        "volume": "168045",
+        "tradingAmount": "1012774110",
+        "marketCapitalization": "326748064720",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "036620",
+        "name": "감성코퍼레이션",
+        "volume": "100950",
+        "tradingAmount": "293744220",
+        "marketCapitalization": "260111396600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "079960",
+        "name": "동양이엔피",
+        "volume": "12077",
+        "tradingAmount": "167385540",
+        "marketCapitalization": "105194595940",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "061040",
+        "name": "알에프텍",
+        "volume": "3892",
+        "tradingAmount": "26316760",
+        "marketCapitalization": "96577510640",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "357580",
+        "name": "아모센스",
+        "volume": "84318",
+        "tradingAmount": "486997600",
+        "marketCapitalization": "70149083900",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "459100",
+        "name": "위츠",
+        "volume": "8681",
+        "tradingAmount": "34369370",
+        "marketCapitalization": "53191095000",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

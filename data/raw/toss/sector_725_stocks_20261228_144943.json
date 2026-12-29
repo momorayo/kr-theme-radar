@@ -1,0 +1,70 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "105560",
+        "name": "KB금융",
+        "volume": "331942",
+        "tradingAmount": "47924135750",
+        "marketCapitalization": "50897689829000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "000810",
+        "name": "삼성화재",
+        "volume": "32006",
+        "tradingAmount": "19250961000",
+        "marketCapitalization": "27916574127000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "138040",
+        "name": "메리츠금융지주",
+        "volume": "84469",
+        "tradingAmount": "11338364500",
+        "marketCapitalization": "22324126218200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "005830",
+        "name": "DB손해보험",
+        "volume": "74989",
+        "tradingAmount": "13262953750",
+        "marketCapitalization": "11462561075000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001450",
+        "name": "현대해상",
+        "volume": "239247",
+        "tradingAmount": "10987434650",
+        "marketCapitalization": "3866008137500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "000370",
+        "name": "한화손해보험",
+        "volume": "750879",
+        "tradingAmount": "6012921160",
+        "marketCapitalization": "901224423800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "000400",
+        "name": "롯데손해보험",
+        "volume": "346252",
+        "tradingAmount": "915044437",
+        "marketCapitalization": "825494611200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "000540",
+        "name": "흥국화재",
+        "volume": "22002",
+        "tradingAmount": "70247471",
+        "marketCapitalization": "209005784325",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

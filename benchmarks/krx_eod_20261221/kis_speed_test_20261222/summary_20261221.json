@@ -1,0 +1,67 @@
+{
+  "target_date": "20261221",
+  "target_symbol_count": 50,
+  "universe_sha256": "3cf3a6eb7b50f36cdea2ca336d5c25a78bd4860d6b0e9fef726c7f8eed68aeb7",
+  "master_stats": {
+    "master_rows": 7924,
+    "unique_nonempty_raw_codes": 2440,
+    "unique_six_digit_numeric_codes": 2413,
+    "excluded_non_six_digit_or_blank_unique_codes": 28
+  },
+  "benchmark_started_at": null,
+  "benchmark_finished_at": "2026-12-22T12:29:25.871+09:00",
+  "kis_summary": {
+    "target_symbol_count": 50,
+    "request_count": 0,
+    "retry_count": 0,
+    "valid_close_count": 0,
+    "close_capture_pct": 0.0,
+    "valid_ohlc_count": 0,
+    "open_availability_count": 0,
+    "high_availability_count": 0,
+    "low_availability_count": 0,
+    "volume_availability_count": 0,
+    "trade_value_availability_count": 0,
+    "zero_volume_bar_count_halt_unverified": 0,
+    "status_counts": {
+      "NOT_ATTEMPTED_AUTH_FAILED": 50
+    },
+    "elapsed_seconds_total": 0.0,
+    "valid_close_symbols_per_second": null,
+    "all_records_accounted_for": true,
+    "exchange_scope": "KIS daily chart; no explicit exchange selector in request; compared against Kiwoom KRX regular-session chart"
+  },
+  "kiwoom_summary": {
+    "target_symbol_count": 50,
+    "request_count": 0,
+    "retry_count": 0,
+    "valid_close_count": 0,
+    "close_capture_pct": 0.0,
+    "valid_ohlc_count": 0,
+    "open_availability_count": 0,
+    "high_availability_count": 0,
+    "low_availability_count": 0,
+    "volume_availability_count": 0,
+    "trade_value_availability_count": 0,
+    "zero_volume_bar_count_halt_unverified": 0,
+    "status_counts": {
+      "NOT_ATTEMPTED": 50
+    },
+    "elapsed_seconds_total": 0.0,
+    "valid_close_symbols_per_second": null,
+    "all_records_accounted_for": true,
+    "exchange_scope": null
+  },
+  "kis_valid_close_count": 0,
+  "kiwoom_valid_close_count": 0,
+  "both_valid_close_count": 0,
+  "close_exact_match_count": 0,
+  "close_exact_match_pct_of_comparable": null,
+  "close_exact_match_pct_of_universe": 0.0,
+  "both_valid_volume_count": 0,
+  "volume_exact_match_count": 0,
+  "volume_exact_match_pct_of_comparable": null,
+  "kis_95pct_close_target_met": false,
+  "kiwoom_95pct_close_target_met": false,
+  "close_comparison_reference": "Kiwoom ka11081 is explicitly regular-session; KIS daily chart has no explicit exchange selector in the request."
+}

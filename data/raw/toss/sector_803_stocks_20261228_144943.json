@@ -1,0 +1,78 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "340570",
+        "name": "티앤엘",
+        "volume": "42246",
+        "tradingAmount": "1302019600",
+        "marketCapitalization": "501387744000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "455900",
+        "name": "엔젤로보틱스",
+        "volume": "29563",
+        "tradingAmount": "628228750",
+        "marketCapitalization": "319964605750",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "042520",
+        "name": "한스바이오메드",
+        "volume": "38802",
+        "tradingAmount": "443015430",
+        "marketCapitalization": "163292652150",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "052260",
+        "name": "현대바이오랜드",
+        "volume": "31732",
+        "tradingAmount": "118876512",
+        "marketCapitalization": "113700000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "056090",
+        "name": "시지메드텍",
+        "volume": "20956",
+        "tradingAmount": "101393685",
+        "marketCapitalization": "101916667545",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "156100",
+        "name": "엘앤케이바이오",
+        "volume": "456943",
+        "tradingAmount": "1736602141",
+        "marketCapitalization": "89851635060",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "460940",
+        "name": "피앤에스로보틱스",
+        "volume": "188996",
+        "tradingAmount": "1112343995",
+        "marketCapitalization": "79251599200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "104540",
+        "name": "코렌텍",
+        "volume": "7457",
+        "tradingAmount": "33152130",
+        "marketCapitalization": "59461863350",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "005820",
+        "name": "원림",
+        "volume": "4254",
+        "tradingAmount": "59089010",
+        "marketCapitalization": "32171580000",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

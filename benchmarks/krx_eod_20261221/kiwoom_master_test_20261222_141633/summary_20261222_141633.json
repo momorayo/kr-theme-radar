@@ -1,0 +1,26 @@
+{
+  "run_id": "20261222_141633",
+  "started_at": "2026-12-22T14:16:33.707179+09:00",
+  "finished_at": "2026-12-22T14:17:09.136390+09:00",
+  "universe_file": "F:\\정리 폴더\\개발\\kr-theme-radar\\benchmarks\\krx_eod_20261221\\universe_20261221.csv",
+  "target_symbol_count": 2413,
+  "request_count": 2413,
+  "valid_price_count": 2413,
+  "valid_price_pct": 100.0,
+  "elapsed_seconds": 0.513248,
+  "throughput_symbols_per_second": 4701.43,
+  "call_elapsed_ms_max": 0.464,
+  "call_elapsed_ms_avg": 0.012,
+  "python_bits": 32,
+  "platform": "Windows-10-10.0.19045-SP0",
+  "ocx_progid": "KHOPENAPI.KHOpenAPICtrl.1",
+  "method": "GetMasterLastPrice",
+  "method_semantics": "Kiwoom Open API+ developer guide describes this as previous-day price (전일가).",
+  "important_limitations": [
+    "This is a local-master lookup, not a historical daily-bar query.",
+    "The returned previous-day price must be checked against the intended target trading date.",
+    "This method does not provide OHLCV fields.",
+    "Results are not proof of KRX-only scope until compared with the project's KRX reference data."
+  ],
+  "output_csv": "F:\\정리 폴더\\개발\\kr-theme-radar\\benchmarks\\krx_eod_20261221\\kiwoom_master_test_20261222_141633\\kiwoom_master_last_price_20261222_141633.csv"
+}

@@ -1,0 +1,110 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "207940",
+        "name": "삼성바이오로직스",
+        "volume": "40706",
+        "tradingAmount": "59573345500",
+        "marketCapitalization": "69296477077000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "302440",
+        "name": "SK바이오사이언스",
+        "volume": "43981",
+        "tradingAmount": "1653199550",
+        "marketCapitalization": "2902892461000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "237690",
+        "name": "에스티팜",
+        "volume": "111002",
+        "tradingAmount": "9474512650",
+        "marketCapitalization": "1716059643600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "0120G0",
+        "name": "삼양바이오팜",
+        "volume": "51068",
+        "tradingAmount": "3128313700",
+        "marketCapitalization": "457306005000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "053030",
+        "name": "바이넥스",
+        "volume": "104604",
+        "tradingAmount": "869373920",
+        "marketCapitalization": "266049290320",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "314130",
+        "name": "지놈앤컴퍼니",
+        "volume": "121155",
+        "tradingAmount": "354361642",
+        "marketCapitalization": "157749420255",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "456070",
+        "name": "이엔셀",
+        "volume": "128729",
+        "tradingAmount": "925204920",
+        "marketCapitalization": "82611082330",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "334970",
+        "name": "프레스티지바이오로직스",
+        "volume": "21372",
+        "tradingAmount": "21637316",
+        "marketCapitalization": "79774205562",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "191420",
+        "name": "테고사이언스",
+        "volume": "3421",
+        "tradingAmount": "28117980",
+        "marketCapitalization": "65600467060",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "222110",
+        "name": "팬젠",
+        "volume": "1261",
+        "tradingAmount": "5964955",
+        "marketCapitalization": "64869643200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "196300",
+        "name": "HLB펩",
+        "volume": "2357",
+        "tradingAmount": "7109840",
+        "marketCapitalization": "28671719940",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "464280",
+        "name": "티디에스팜",
+        "volume": "25011",
+        "tradingAmount": "115665022",
+        "marketCapitalization": "27097000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "432980",
+        "name": "엠에프씨",
+        "volume": "17415",
+        "tradingAmount": "46301805",
+        "marketCapitalization": "22939951140",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

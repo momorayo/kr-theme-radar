@@ -1,0 +1,87 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:45+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "130",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "130",
+    "thema_nm": "바이오_디젤/에탄올",
+    "stk_num": "4",
+    "flu_sig": "5",
+    "flu_rt": "-2.87",
+    "rising_stk_num": "0",
+    "fall_stk_num": "3",
+    "dt_prft_rt": "+8.22",
+    "main_stk": "애경케미칼, 제이씨케미칼"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 4,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 4,
+  "rows": [
+    {
+      "stk_cd": "161000",
+      "stk_nm": "애경케미칼",
+      "cur_prc": "9580",
+      "flu_sig": "3",
+      "pred_pre": "0",
+      "flu_rt": "0.00",
+      "acc_trde_qty": "42200",
+      "sel_bid": "9580",
+      "sel_req": "1",
+      "buy_bid": "-9570",
+      "buy_req": "21",
+      "dt_prft_rt_n": "+4.36"
+    },
+    {
+      "stk_cd": "137950",
+      "stk_nm": "제이씨케미칼",
+      "cur_prc": "-2890",
+      "flu_sig": "5",
+      "pred_pre": "-40",
+      "flu_rt": "-1.37",
+      "acc_trde_qty": "81338",
+      "sel_bid": "-2905",
+      "sel_req": "347",
+      "buy_bid": "-2890",
+      "buy_req": "115",
+      "dt_prft_rt_n": "-0.52"
+    },
+    {
+      "stk_cd": "006120",
+      "stk_nm": "SK디스커버리",
+      "cur_prc": "-55500",
+      "flu_sig": "5",
+      "pred_pre": "-1000",
+      "flu_rt": "-1.77",
+      "acc_trde_qty": "35498",
+      "sel_bid": "-55500",
+      "sel_req": "12",
+      "buy_bid": "-55300",
+      "buy_req": "390",
+      "dt_prft_rt_n": "-10.34"
+    },
+    {
+      "stk_cd": "023150",
+      "stk_nm": "MH에탄올",
+      "cur_prc": "-2070",
+      "flu_sig": "5",
+      "pred_pre": "-180",
+      "flu_rt": "-8.00",
+      "acc_trde_qty": "42205",
+      "sel_bid": "-2070",
+      "sel_req": "1",
+      "buy_bid": "-2065",
+      "buy_req": "39",
+      "dt_prft_rt_n": "-9.61"
+    }
+  ]
+}

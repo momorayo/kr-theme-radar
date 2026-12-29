@@ -1,0 +1,505 @@
+{
+  "scope": "T10",
+  "ranking_request": {
+    "path": "/api/v1/sectors/rankings",
+    "rate_group": "SECTOR_DATA_UNSPECIFIED",
+    "attempts": 1,
+    "request_attempt_count": 1,
+    "retry_count": 0,
+    "retries": [],
+    "attempt_details": [
+      {
+        "attempt": 1,
+        "limiter_reported_wait_seconds": 0.0,
+        "limiter_call_seconds": 0.1442436000215821,
+        "token_call_seconds": 0.0031014999840408564,
+        "http_seconds": 0.4460486000170931,
+        "status_code": 200,
+        "retry_after_seconds": null,
+        "response_json_for_status_seconds": 0.00018229999113827944,
+        "record_response_seconds": 0.16273819998605177,
+        "sqlite_write_transactions": 1
+      }
+    ],
+    "final_http_status": 200,
+    "last_attempt": {
+      "attempt": 1,
+      "limiter_reported_wait_seconds": 0.0,
+      "limiter_call_seconds": 0.1442436000215821,
+      "token_call_seconds": 0.0031014999840408564,
+      "http_seconds": 0.4460486000170931,
+      "status_code": 200,
+      "retry_after_seconds": null,
+      "response_json_for_status_seconds": 0.00018229999113827944,
+      "record_response_seconds": 0.16273819998605177,
+      "sqlite_write_transactions": 1
+    },
+    "final_response_json_seconds": 0.00033680000342428684,
+    "rate_limiter_wait_seconds": 0.0,
+    "http_elapsed_seconds": 0.4460486000170931,
+    "client_total_seconds": 0.7566860999795608,
+    "total_seconds": 0.7566860999795608
+  },
+  "ranking_request_seconds": 0.7566860999795608,
+  "member_fetch_wall_seconds": 3.414193400007207,
+  "member_http_elapsed_seconds": 0.8070780999260023,
+  "member_rate_limiter_wait_seconds": 0.0,
+  "member_normalize_seconds": 0.0006485999329015613,
+  "cache_read_seconds": 0.1644848000141792,
+  "cache_write_seconds": 0.052983100118581206,
+  "member_api_calls": 10,
+  "member_cache_hits": 0,
+  "member_cache_misses": 10,
+  "member_requests": [
+    {
+      "path": "/api/v1/sectors/279/stocks",
+      "rate_group": "SECTOR_DATA_UNSPECIFIED",
+      "attempts": 1,
+      "request_attempt_count": 1,
+      "retry_count": 0,
+      "retries": [],
+      "attempt_details": [
+        {
+          "attempt": 1,
+          "limiter_reported_wait_seconds": 0.0,
+          "limiter_call_seconds": 0.1130299000069499,
+          "token_call_seconds": 1.7499958630651236e-05,
+          "http_seconds": 0.12059420003788546,
+          "status_code": 200,
+          "retry_after_seconds": null,
+          "response_json_for_status_seconds": 1.7300015315413475e-05,
+          "record_response_seconds": 0.146561199973803,
+          "sqlite_write_transactions": 1
+        }
+      ],
+      "final_http_status": 200,
+      "last_attempt": {
+        "attempt": 1,
+        "limiter_reported_wait_seconds": 0.0,
+        "limiter_call_seconds": 0.1130299000069499,
+        "token_call_seconds": 1.7499958630651236e-05,
+        "http_seconds": 0.12059420003788546,
+        "status_code": 200,
+        "retry_after_seconds": null,
+        "response_json_for_status_seconds": 1.7300015315413475e-05,
+        "record_response_seconds": 0.146561199973803,
+        "sqlite_write_transactions": 1
+      },
+      "final_response_json_seconds": 3.720005042850971e-05,
+      "rate_limiter_wait_seconds": 0.0,
+      "http_elapsed_seconds": 0.12059420003788546,
+      "client_total_seconds": 0.38029240001924336,
+      "total_seconds": 0.38029240001924336
+    },
+    {
+      "path": "/api/v1/sectors/543/stocks",
+      "rate_group": "SECTOR_DATA_UNSPECIFIED",
+      "attempts": 1,
+      "request_attempt_count": 1,
+      "retry_count": 0,
+      "retries": [],
+      "attempt_details": [
+        {
+          "attempt": 1,
+          "limiter_reported_wait_seconds": 0.0,
+          "limiter_call_seconds": 0.12213169998722151,
+          "token_call_seconds": 1.3899989426136017e-05,
+          "http_seconds": 0.07503369997721165,
+          "status_code": 200,
+          "retry_after_seconds": null,
+          "response_json_for_status_seconds": 3.1599949579685926e-05,
+          "record_response_seconds": 0.13699960004305467,
+          "sqlite_write_transactions": 1
+        }
+      ],
+      "final_http_status": 200,
+      "last_attempt": {
+        "attempt": 1,
+        "limiter_reported_wait_seconds": 0.0,
+        "limiter_call_seconds": 0.12213169998722151,
+        "token_call_seconds": 1.3899989426136017e-05,
+        "http_seconds": 0.07503369997721165,
+        "status_code": 200,
+        "retry_after_seconds": null,
+        "response_json_for_status_seconds": 3.1599949579685926e-05,
+        "record_response_seconds": 0.13699960004305467,
+        "sqlite_write_transactions": 1
+      },
+      "final_response_json_seconds": 4.9400026910007e-05,
+      "rate_limiter_wait_seconds": 0.0,
+      "http_elapsed_seconds": 0.07503369997721165,
+      "client_total_seconds": 0.33428840001579374,
+      "total_seconds": 0.33428840001579374
+    },
+    {
+      "path": "/api/v1/sectors/467/stocks",
+      "rate_group": "SECTOR_DATA_UNSPECIFIED",
+      "attempts": 1,
+      "request_attempt_count": 1,
+      "retry_count": 0,
+      "retries": [],
+      "attempt_details": [
+        {
+          "attempt": 1,
+          "limiter_reported_wait_seconds": 0.0,
+          "limiter_call_seconds": 0.10874349996447563,
+          "token_call_seconds": 6.599992047995329e-06,
+          "http_seconds": 0.056688599986955523,
+          "status_code": 200,
+          "retry_after_seconds": null,
+          "response_json_for_status_seconds": 3.890000516548753e-05,
+          "record_response_seconds": 0.13324509997619316,
+          "sqlite_write_transactions": 1
+        }
+      ],
+      "final_http_status": 200,
+      "last_attempt": {
+        "attempt": 1,
+        "limiter_reported_wait_seconds": 0.0,
+        "limiter_call_seconds": 0.10874349996447563,
+        "token_call_seconds": 6.599992047995329e-06,
+        "http_seconds": 0.056688599986955523,
+        "status_code": 200,
+        "retry_after_seconds": null,
+        "response_json_for_status_seconds": 3.890000516548753e-05,
+        "record_response_seconds": 0.13324509997619316,
+        "sqlite_write_transactions": 1
+      },
+      "final_response_json_seconds": 5.479995161294937e-05,
+      "rate_limiter_wait_seconds": 0.0,
+      "http_elapsed_seconds": 0.056688599986955523,
+      "client_total_seconds": 0.2988061999785714,
+      "total_seconds": 0.2988061999785714
+    },
+    {
+      "path": "/api/v1/sectors/363/stocks",
+      "rate_group": "SECTOR_DATA_UNSPECIFIED",
+      "attempts": 1,
+      "request_attempt_count": 1,
+      "retry_count": 0,
+      "retries": [],
+      "attempt_details": [
+        {
+          "attempt": 1,
+          "limiter_reported_wait_seconds": 0.0,
+          "limiter_call_seconds": 0.13082029996439815,
+          "token_call_seconds": 8.800008799880743e-06,
+          "http_seconds": 0.06077209999784827,
+          "status_code": 200,
+          "retry_after_seconds": null,
+          "response_json_for_status_seconds": 5.8299978263676167e-05,
+          "record_response_seconds": 0.14025280001806095,
+          "sqlite_write_transactions": 1
+        }
+      ],
+      "final_http_status": 200,
+      "last_attempt": {
+        "attempt": 1,
+        "limiter_reported_wait_seconds": 0.0,
+        "limiter_call_seconds": 0.13082029996439815,
+        "token_call_seconds": 8.800008799880743e-06,
+        "http_seconds": 0.06077209999784827,
+        "status_code": 200,
+        "retry_after_seconds": null,
+        "response_json_for_status_seconds": 5.8299978263676167e-05,
+        "record_response_seconds": 0.14025280001806095,
+        "sqlite_write_transactions": 1
+      },
+      "final_response_json_seconds": 7.569999434053898e-05,
+      "rate_limiter_wait_seconds": 0.0,
+      "http_elapsed_seconds": 0.06077209999784827,
+      "client_total_seconds": 0.3320192000246607,
+      "total_seconds": 0.3320192000246607
+    },
+    {
+      "path": "/api/v1/sectors/305/stocks",
+      "rate_group": "SECTOR_DATA_UNSPECIFIED",
+      "attempts": 1,
+      "request_attempt_count": 1,
+      "retry_count": 0,
+      "retries": [],
+      "attempt_details": [
+        {
+          "attempt": 1,
+          "limiter_reported_wait_seconds": 0.0,
+          "limiter_call_seconds": 0.12048280000453815,
+          "token_call_seconds": 6.799993570894003e-06,
+          "http_seconds": 0.06003039999632165,
+          "status_code": 200,
+          "retry_after_seconds": null,
+          "response_json_for_status_seconds": 0.00010259996633976698,
+          "record_response_seconds": 0.129536000022199,
+          "sqlite_write_transactions": 1
+        }
+      ],
+      "final_http_status": 200,
+      "last_attempt": {
+        "attempt": 1,
+        "limiter_reported_wait_seconds": 0.0,
+        "limiter_call_seconds": 0.12048280000453815,
+        "token_call_seconds": 6.799993570894003e-06,
+        "http_seconds": 0.06003039999632165,
+        "status_code": 200,
+        "retry_after_seconds": null,
+        "response_json_for_status_seconds": 0.00010259996633976698,
+        "record_response_seconds": 0.129536000022199,
+        "sqlite_write_transactions": 1
+      },
+      "final_response_json_seconds": 0.00012600002810359,
+      "rate_limiter_wait_seconds": 0.0,
+      "http_elapsed_seconds": 0.06003039999632165,
+      "client_total_seconds": 0.31031159998383373,
+      "total_seconds": 0.31031159998383373
+    },
+    {
+      "path": "/api/v1/sectors/173/stocks",
+      "rate_group": "SECTOR_DATA_UNSPECIFIED",
+      "attempts": 1,
+      "request_attempt_count": 1,
+      "retry_count": 0,
+      "retries": [],
+      "attempt_details": [
+        {
+          "attempt": 1,
+          "limiter_reported_wait_seconds": 0.0,
+          "limiter_call_seconds": 0.1190682000014931,
+          "token_call_seconds": 8.600007276982069e-06,
+          "http_seconds": 0.05646569997770712,
+          "status_code": 200,
+          "retry_after_seconds": null,
+          "response_json_for_status_seconds": 0.00014680001186206937,
+          "record_response_seconds": 0.14436659996863455,
+          "sqlite_write_transactions": 1
+        }
+      ],
+      "final_http_status": 200,
+      "last_attempt": {
+        "attempt": 1,
+        "limiter_reported_wait_seconds": 0.0,
+        "limiter_call_seconds": 0.1190682000014931,
+        "token_call_seconds": 8.600007276982069e-06,
+        "http_seconds": 0.05646569997770712,
+        "status_code": 200,
+        "retry_after_seconds": null,
+        "response_json_for_status_seconds": 0.00014680001186206937,
+        "record_response_seconds": 0.14436659996863455,
+        "sqlite_write_transactions": 1
+      },
+      "final_response_json_seconds": 0.00017690000822767615,
+      "rate_limiter_wait_seconds": 0.0,
+      "http_elapsed_seconds": 0.05646569997770712,
+      "client_total_seconds": 0.3202596000046469,
+      "total_seconds": 0.3202596000046469
+    },
+    {
+      "path": "/api/v1/sectors/79/stocks",
+      "rate_group": "SECTOR_DATA_UNSPECIFIED",
+      "attempts": 1,
+      "request_attempt_count": 1,
+      "retry_count": 0,
+      "retries": [],
+      "attempt_details": [
+        {
+          "attempt": 1,
+          "limiter_reported_wait_seconds": 0.0,
+          "limiter_call_seconds": 0.10563060001004487,
+          "token_call_seconds": 6.999995093792677e-06,
+          "http_seconds": 0.07260939996922389,
+          "status_code": 200,
+          "retry_after_seconds": null,
+          "response_json_for_status_seconds": 0.00014680001186206937,
+          "record_response_seconds": 0.10581529996125028,
+          "sqlite_write_transactions": 1
+        }
+      ],
+      "final_http_status": 200,
+      "last_attempt": {
+        "attempt": 1,
+        "limiter_reported_wait_seconds": 0.0,
+        "limiter_call_seconds": 0.10563060001004487,
+        "token_call_seconds": 6.999995093792677e-06,
+        "http_seconds": 0.07260939996922389,
+        "status_code": 200,
+        "retry_after_seconds": null,
+        "response_json_for_status_seconds": 0.00014680001186206937,
+        "record_response_seconds": 0.10581529996125028,
+        "sqlite_write_transactions": 1
+      },
+      "final_response_json_seconds": 0.00016529997810721397,
+      "rate_limiter_wait_seconds": 0.0,
+      "http_elapsed_seconds": 0.07260939996922389,
+      "client_total_seconds": 0.28440360003151,
+      "total_seconds": 0.28440360003151
+    },
+    {
+      "path": "/api/v1/sectors/553/stocks",
+      "rate_group": "SECTOR_DATA_UNSPECIFIED",
+      "attempts": 1,
+      "request_attempt_count": 1,
+      "retry_count": 0,
+      "retries": [],
+      "attempt_details": [
+        {
+          "attempt": 1,
+          "limiter_reported_wait_seconds": 0.0,
+          "limiter_call_seconds": 0.10957030003191903,
+          "token_call_seconds": 7.79994297772646e-06,
+          "http_seconds": 0.07516530004795641,
+          "status_code": 200,
+          "retry_after_seconds": null,
+          "response_json_for_status_seconds": 2.2599997464567423e-05,
+          "record_response_seconds": 0.11424889997579157,
+          "sqlite_write_transactions": 1
+        }
+      ],
+      "final_http_status": 200,
+      "last_attempt": {
+        "attempt": 1,
+        "limiter_reported_wait_seconds": 0.0,
+        "limiter_call_seconds": 0.10957030003191903,
+        "token_call_seconds": 7.79994297772646e-06,
+        "http_seconds": 0.07516530004795641,
+        "status_code": 200,
+        "retry_after_seconds": null,
+        "response_json_for_status_seconds": 2.2599997464567423e-05,
+        "record_response_seconds": 0.11424889997579157,
+        "sqlite_write_transactions": 1
+      },
+      "final_response_json_seconds": 3.8300000596791506e-05,
+      "rate_limiter_wait_seconds": 0.0,
+      "http_elapsed_seconds": 0.07516530004795641,
+      "client_total_seconds": 0.29908199998317286,
+      "total_seconds": 0.29908199998317286
+    },
+    {
+      "path": "/api/v1/sectors/169/stocks",
+      "rate_group": "SECTOR_DATA_UNSPECIFIED",
+      "attempts": 1,
+      "request_attempt_count": 1,
+      "retry_count": 0,
+      "retries": [],
+      "attempt_details": [
+        {
+          "attempt": 1,
+          "limiter_reported_wait_seconds": 0.0,
+          "limiter_call_seconds": 0.10873800003901124,
+          "token_call_seconds": 7.099995855242014e-06,
+          "http_seconds": 0.09963109996169806,
+          "status_code": 200,
+          "retry_after_seconds": null,
+          "response_json_for_status_seconds": 0.00031679996754974127,
+          "record_response_seconds": 0.14538230001926422,
+          "sqlite_write_transactions": 1
+        }
+      ],
+      "final_http_status": 200,
+      "last_attempt": {
+        "attempt": 1,
+        "limiter_reported_wait_seconds": 0.0,
+        "limiter_call_seconds": 0.10873800003901124,
+        "token_call_seconds": 7.099995855242014e-06,
+        "http_seconds": 0.09963109996169806,
+        "status_code": 200,
+        "retry_after_seconds": null,
+        "response_json_for_status_seconds": 0.00031679996754974127,
+        "record_response_seconds": 0.14538230001926422,
+        "sqlite_write_transactions": 1
+      },
+      "final_response_json_seconds": 0.0003600000054575503,
+      "rate_limiter_wait_seconds": 0.0,
+      "http_elapsed_seconds": 0.09963109996169806,
+      "client_total_seconds": 0.3544642999768257,
+      "total_seconds": 0.3544642999768257
+    },
+    {
+      "path": "/api/v1/sectors/17/stocks",
+      "rate_group": "SECTOR_DATA_UNSPECIFIED",
+      "attempts": 1,
+      "request_attempt_count": 1,
+      "retry_count": 0,
+      "retries": [],
+      "attempt_details": [
+        {
+          "attempt": 1,
+          "limiter_reported_wait_seconds": 0.0,
+          "limiter_call_seconds": 0.1545005000079982,
+          "token_call_seconds": 7.099995855242014e-06,
+          "http_seconds": 0.1300875999731943,
+          "status_code": 200,
+          "retry_after_seconds": null,
+          "response_json_for_status_seconds": 0.00012780004180967808,
+          "record_response_seconds": 0.21476060000713915,
+          "sqlite_write_transactions": 1
+        }
+      ],
+      "final_http_status": 200,
+      "last_attempt": {
+        "attempt": 1,
+        "limiter_reported_wait_seconds": 0.0,
+        "limiter_call_seconds": 0.1545005000079982,
+        "token_call_seconds": 7.099995855242014e-06,
+        "http_seconds": 0.1300875999731943,
+        "status_code": 200,
+        "retry_after_seconds": null,
+        "response_json_for_status_seconds": 0.00012780004180967808,
+        "record_response_seconds": 0.21476060000713915,
+        "sqlite_write_transactions": 1
+      },
+      "final_response_json_seconds": 0.00013689999468624592,
+      "rate_limiter_wait_seconds": 0.0,
+      "http_elapsed_seconds": 0.1300875999731943,
+      "client_total_seconds": 0.4996500000124797,
+      "total_seconds": 0.4996500000124797
+    }
+  ],
+  "token_metrics": [
+    {
+      "source": "shared_token_store",
+      "total_seconds": 0.0030301999649964273,
+      "refresh_fetch": {
+        "oauth_request_attempt_count": 0
+      }
+    },
+    {
+      "source": "instance_cache",
+      "total_seconds": 9.700015652924776e-06
+    },
+    {
+      "source": "instance_cache",
+      "total_seconds": 8.90000956133008e-06
+    },
+    {
+      "source": "instance_cache",
+      "total_seconds": 3.1999661587178707e-06
+    },
+    {
+      "source": "instance_cache",
+      "total_seconds": 3.999972250312567e-06
+    },
+    {
+      "source": "instance_cache",
+      "total_seconds": 3.0999653972685337e-06
+    },
+    {
+      "source": "instance_cache",
+      "total_seconds": 3.1999661587178707e-06
+    },
+    {
+      "source": "instance_cache",
+      "total_seconds": 3.1999661587178707e-06
+    },
+    {
+      "source": "instance_cache",
+      "total_seconds": 3.200024366378784e-06
+    },
+    {
+      "source": "instance_cache",
+      "total_seconds": 2.900022082030773e-06
+    },
+    {
+      "source": "instance_cache",
+      "total_seconds": 3.300025127828121e-06
+    }
+  ],
+  "total_seconds": 4.391371699981391
+}

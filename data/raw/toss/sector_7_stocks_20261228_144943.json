@@ -1,0 +1,174 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "180640",
+        "name": "한진칼",
+        "volume": "101712",
+        "tradingAmount": "16762179600",
+        "marketCapitalization": "11441967884800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "035250",
+        "name": "강원랜드",
+        "volume": "182669",
+        "tradingAmount": "2456051305",
+        "marketCapitalization": "2903172585000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "089860",
+        "name": "롯데렌탈",
+        "volume": "2753",
+        "tradingAmount": "160832100",
+        "marketCapitalization": "2116837320400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "008770",
+        "name": "호텔신라",
+        "volume": "81490",
+        "tradingAmount": "2895170375",
+        "marketCapitalization": "1442744367650",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001740",
+        "name": "SK네트웍스",
+        "volume": "371532",
+        "tradingAmount": "2195472395",
+        "marketCapitalization": "1201557395110",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "034230",
+        "name": "파라다이스",
+        "volume": "236965",
+        "tradingAmount": "2099295590",
+        "marketCapitalization": "833664438000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "032350",
+        "name": "롯데관광개발",
+        "volume": "200074",
+        "tradingAmount": "1564052420",
+        "marketCapitalization": "634614645680",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "006730",
+        "name": "서부T&D",
+        "volume": "247534",
+        "tradingAmount": "2268039230",
+        "marketCapitalization": "606131383890",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "499790",
+        "name": "GS피앤엘",
+        "volume": "56627",
+        "tradingAmount": "1616254950",
+        "marketCapitalization": "581043641300",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "039130",
+        "name": "하나투어",
+        "volume": "27470",
+        "tradingAmount": "786979525",
+        "marketCapitalization": "426023449950",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "114090",
+        "name": "GKL",
+        "volume": "165175",
+        "tradingAmount": "1101065235",
+        "marketCapitalization": "419999999300",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "403550",
+        "name": "쏘카",
+        "volume": "11477",
+        "tradingAmount": "115469335",
+        "marketCapitalization": "374280103960",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "025980",
+        "name": "아난티",
+        "volume": "350318",
+        "tradingAmount": "1129672561",
+        "marketCapitalization": "315255207600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "381970",
+        "name": "KG모빌리티플랫폼",
+        "volume": "80590",
+        "tradingAmount": "382314405",
+        "marketCapitalization": "237269321280",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "080160",
+        "name": "모두투어",
+        "volume": "22637",
+        "tradingAmount": "211683195",
+        "marketCapitalization": "176904000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "038390",
+        "name": "레드캡투어",
+        "volume": "13712",
+        "tradingAmount": "136534890",
+        "marketCapitalization": "165536137800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "070960",
+        "name": "모나용평",
+        "volume": "4006",
+        "tradingAmount": "7268591",
+        "marketCapitalization": "88565332720",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "104620",
+        "name": "노랑풍선",
+        "volume": "138798",
+        "tradingAmount": "502382233",
+        "marketCapitalization": "61526620320",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "094850",
+        "name": "참좋은여행",
+        "volume": "9023",
+        "tradingAmount": "33506470",
+        "marketCapitalization": "52360000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "054300",
+        "name": "팬스타엔터프라이즈",
+        "volume": "0",
+        "tradingAmount": "0",
+        "marketCapitalization": "42201763175",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "039310",
+        "name": "세중",
+        "volume": "8529",
+        "tradingAmount": "9585191",
+        "marketCapitalization": "20096928703",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

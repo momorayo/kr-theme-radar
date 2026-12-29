@@ -1,0 +1,87 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-11T13:16:21+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "203",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "203",
+    "thema_nm": "시멘트",
+    "stk_num": "4",
+    "flu_sig": "5",
+    "flu_rt": "-3.71",
+    "rising_stk_num": "0",
+    "fall_stk_num": "4",
+    "dt_prft_rt": "-0.39",
+    "main_stk": "한일홀딩스, 삼표시멘트"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 4,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 4,
+  "rows": [
+    {
+      "stk_cd": "003300",
+      "stk_nm": "한일홀딩스",
+      "cur_prc": "-17210",
+      "flu_sig": "5",
+      "pred_pre": "-230",
+      "flu_rt": "-1.32",
+      "acc_trde_qty": "5951",
+      "sel_bid": "-17200",
+      "sel_req": "357",
+      "buy_bid": "-17180",
+      "buy_req": "122",
+      "dt_prft_rt_n": "-3.04"
+    },
+    {
+      "stk_cd": "038500",
+      "stk_nm": "삼표시멘트",
+      "cur_prc": "-5760",
+      "flu_sig": "5",
+      "pred_pre": "-180",
+      "flu_rt": "-3.03",
+      "acc_trde_qty": "236721",
+      "sel_bid": "-5760",
+      "sel_req": "50",
+      "buy_bid": "-5750",
+      "buy_req": "776",
+      "dt_prft_rt_n": "-3.68"
+    },
+    {
+      "stk_cd": "004980",
+      "stk_nm": "성신양회",
+      "cur_prc": "-7000",
+      "flu_sig": "5",
+      "pred_pre": "-220",
+      "flu_rt": "-3.05",
+      "acc_trde_qty": "15795",
+      "sel_bid": "-7000",
+      "sel_req": "23",
+      "buy_bid": "-6990",
+      "buy_req": "860",
+      "dt_prft_rt_n": "-4.24"
+    },
+    {
+      "stk_cd": "002030",
+      "stk_nm": "아세아",
+      "cur_prc": "-175800",
+      "flu_sig": "5",
+      "pred_pre": "-14100",
+      "flu_rt": "-7.42",
+      "acc_trde_qty": "5519",
+      "sel_bid": "-176600",
+      "sel_req": "2",
+      "buy_bid": "-175800",
+      "buy_req": "10",
+      "dt_prft_rt_n": "-8.20"
+    }
+  ]
+}

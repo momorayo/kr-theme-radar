@@ -1,0 +1,129 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:15+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "513",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "513",
+    "thema_nm": "휴대폰_케이스/기구물",
+    "stk_num": "7",
+    "flu_sig": "2",
+    "flu_rt": "+2.66",
+    "rising_stk_num": "5",
+    "fall_stk_num": "2",
+    "dt_prft_rt": "+22.44",
+    "main_stk": "KH바텍, 인탑스"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 7,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 7,
+  "rows": [
+    {
+      "stk_cd": "060720",
+      "stk_nm": "KH바텍",
+      "cur_prc": "+17240",
+      "flu_sig": "2",
+      "pred_pre": "+1540",
+      "flu_rt": "+9.81",
+      "acc_trde_qty": "3080542",
+      "sel_bid": "+17240",
+      "sel_req": "432",
+      "buy_bid": "+17230",
+      "buy_req": "91",
+      "dt_prft_rt_n": "+14.02"
+    },
+    {
+      "stk_cd": "049070",
+      "stk_nm": "인탑스",
+      "cur_prc": "+18610",
+      "flu_sig": "2",
+      "pred_pre": "+1160",
+      "flu_rt": "+6.65",
+      "acc_trde_qty": "237078",
+      "sel_bid": "+18620",
+      "sel_req": "13",
+      "buy_bid": "+18610",
+      "buy_req": "24",
+      "dt_prft_rt_n": "+8.39"
+    },
+    {
+      "stk_cd": "101330",
+      "stk_nm": "모베이스",
+      "cur_prc": "+3555",
+      "flu_sig": "2",
+      "pred_pre": "+70",
+      "flu_rt": "+2.01",
+      "acc_trde_qty": "56495",
+      "sel_bid": "+3570",
+      "sel_req": "134",
+      "buy_bid": "+3555",
+      "buy_req": "14",
+      "dt_prft_rt_n": "+6.12"
+    },
+    {
+      "stk_cd": "025540",
+      "stk_nm": "한국단자",
+      "cur_prc": "+49750",
+      "flu_sig": "2",
+      "pred_pre": "+950",
+      "flu_rt": "+1.95",
+      "acc_trde_qty": "9920",
+      "sel_bid": "+49750",
+      "sel_req": "1",
+      "buy_bid": "+49650",
+      "buy_req": "1",
+      "dt_prft_rt_n": "+3.86"
+    },
+    {
+      "stk_cd": "049630",
+      "stk_nm": "재영솔루텍",
+      "cur_prc": "+5910",
+      "flu_sig": "2",
+      "pred_pre": "+10",
+      "flu_rt": "+0.17",
+      "acc_trde_qty": "57373",
+      "sel_bid": "+5920",
+      "sel_req": "36",
+      "buy_bid": "5900",
+      "buy_req": "1203",
+      "dt_prft_rt_n": "+4.79"
+    },
+    {
+      "stk_cd": "065680",
+      "stk_nm": "우주일렉트로",
+      "cur_prc": "-16210",
+      "flu_sig": "5",
+      "pred_pre": "-140",
+      "flu_rt": "-0.86",
+      "acc_trde_qty": "2011",
+      "sel_bid": "-16220",
+      "sel_req": "278",
+      "buy_bid": "-16150",
+      "buy_req": "21",
+      "dt_prft_rt_n": "+4.11"
+    },
+    {
+      "stk_cd": "083470",
+      "stk_nm": "이엠앤아이",
+      "cur_prc": "-990",
+      "flu_sig": "5",
+      "pred_pre": "-10",
+      "flu_rt": "-1.00",
+      "acc_trde_qty": "138059",
+      "sel_bid": "-990",
+      "sel_req": "78",
+      "buy_bid": "-989",
+      "buy_req": "1319",
+      "dt_prft_rt_n": "+8.91"
+    }
+  ]
+}

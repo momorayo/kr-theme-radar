@@ -1,0 +1,87 @@
+{
+  "created_at_local": "2026-12-09T12:51:20+09:00",
+  "raw_json_files": 142,
+  "json_errors": 0,
+  "raw_membership_rows": 897,
+  "unique_theme_stock_pairs": 896,
+  "unique_stock_codes": 639,
+  "direction_code_counts": {
+    "2": 432,
+    "5": 404,
+    "3": 61
+  },
+  "direction_sign_check": [
+    {
+      "field": "cur_prc",
+      "compared_up_down": 836,
+      "mismatch_up_down": 0,
+      "match_rate_pct": 100.0,
+      "note": ""
+    },
+    {
+      "field": "pred_pre",
+      "compared_up_down": 836,
+      "mismatch_up_down": 0,
+      "match_rate_pct": 100.0,
+      "note": ""
+    },
+    {
+      "field": "flu_rt",
+      "compared_up_down": 836,
+      "mismatch_up_down": 0,
+      "match_rate_pct": 100.0,
+      "note": ""
+    },
+    {
+      "field": "sel_bid",
+      "compared_up_down": 836,
+      "mismatch_up_down": 35,
+      "match_rate_pct": 95.81,
+      "note": "호가 필드는 방향 일치율을 의미 해석에 사용하지 않음"
+    },
+    {
+      "field": "buy_bid",
+      "compared_up_down": 836,
+      "mismatch_up_down": 22,
+      "match_rate_pct": 97.37,
+      "note": "호가 필드는 방향 일치율을 의미 해석에 사용하지 않음"
+    }
+  ],
+  "quote_abs_price_check": [
+    {
+      "field": "sel_bid",
+      "rows_with_values": 897,
+      "equal_to_cur_abs": 429,
+      "above_cur_abs": 422,
+      "below_cur_abs": 46,
+      "interpretation": "절댓값 가격 비교만 수행; 매도/매수 호가의 실제 유효성은 별도 시세시점 확인 필요"
+    },
+    {
+      "field": "buy_bid",
+      "rows_with_values": 897,
+      "equal_to_cur_abs": 281,
+      "above_cur_abs": 20,
+      "below_cur_abs": 596,
+      "interpretation": "절댓값 가격 비교만 수행; 매도/매수 호가의 실제 유효성은 별도 시세시점 확인 필요"
+    }
+  ],
+  "krx_crosscheck": {
+    "krx_master_file": "F:\\정리 폴더\\개발\\kr-theme-radar\\data\\raw\\krx_stock_master\\data_5005_20261209.csv",
+    "comparison_status": "COMPLETED",
+    "krx_rows": 2876,
+    "krx_unique_codes": 2773,
+    "theme_unique_stocks": 639,
+    "matched": 637,
+    "not_found": 2,
+    "name_mismatch_count": 356,
+    "code_column": "단축코드",
+    "name_column": "한글 종목명",
+    "market_column": "시장구분"
+  },
+  "important_limitations": [
+    "sel_bid/buy_bid 부호는 flu_sig의 방향과 비교해 의미를 추정하지 않음",
+    "호가값은 현재가와 동일 시점이라는 보장이 없으므로 절댓값 비교는 진단일 뿐",
+    "KRX CSV가 없으면 KRX 종목 마스터 대조는 실행되지 않음",
+    "원본 JSON은 수정하지 않음"
+  ]
+}

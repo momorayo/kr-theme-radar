@@ -1,0 +1,59 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-14T14:12:38+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "111",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "111",
+    "thema_nm": "원자력_설계시공",
+    "stk_num": "2",
+    "flu_sig": "2",
+    "flu_rt": "+3.23",
+    "rising_stk_num": "2",
+    "fall_stk_num": "0",
+    "dt_prft_rt": "+3.83",
+    "main_stk": "우진, 일진파워"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 2,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 2,
+  "rows": [
+    {
+      "stk_cd": "105840",
+      "stk_nm": "우진",
+      "cur_prc": "+9130",
+      "flu_sig": "2",
+      "pred_pre": "+310",
+      "flu_rt": "+3.51",
+      "acc_trde_qty": "91932",
+      "sel_bid": "+9130",
+      "sel_req": "847",
+      "buy_bid": "+9120",
+      "buy_req": "414",
+      "dt_prft_rt_n": "-2.87"
+    },
+    {
+      "stk_cd": "094820",
+      "stk_nm": "일진파워",
+      "cur_prc": "+9810",
+      "flu_sig": "2",
+      "pred_pre": "+270",
+      "flu_rt": "+2.83",
+      "acc_trde_qty": "49165",
+      "sel_bid": "+9820",
+      "sel_req": "113",
+      "buy_bid": "+9810",
+      "buy_req": "40",
+      "dt_prft_rt_n": "-1.21"
+    }
+  ]
+}

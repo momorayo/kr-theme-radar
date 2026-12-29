@@ -1,0 +1,14 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "065510",
+        "name": "휴비츠",
+        "volume": "7019",
+        "tradingAmount": "41428600",
+        "marketCapitalization": "62149860510",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

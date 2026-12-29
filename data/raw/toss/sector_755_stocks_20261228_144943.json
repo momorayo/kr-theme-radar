@@ -1,0 +1,54 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "332570",
+        "name": "PS일렉트로닉스",
+        "volume": "1114351",
+        "tradingAmount": "8399990245",
+        "marketCapitalization": "365227793850",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "122990",
+        "name": "와이솔",
+        "volume": "39413",
+        "tradingAmount": "268586015",
+        "marketCapitalization": "176971745100",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "061040",
+        "name": "알에프텍",
+        "volume": "3892",
+        "tradingAmount": "26316760",
+        "marketCapitalization": "96577510640",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "079190",
+        "name": "케스피온",
+        "volume": "17726",
+        "tradingAmount": "27246762",
+        "marketCapitalization": "33238118844",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "368600",
+        "name": "아이씨에이치",
+        "volume": "25440",
+        "tradingAmount": "94279840",
+        "marketCapitalization": "19530280710",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "060230",
+        "name": "제이케이시냅스",
+        "volume": "739527",
+        "tradingAmount": "429027343",
+        "marketCapitalization": "11936569440",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

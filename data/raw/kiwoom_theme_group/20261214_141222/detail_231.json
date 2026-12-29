@@ -1,0 +1,129 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-14T14:12:43+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "231",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "231",
+    "thema_nm": "운송_해운",
+    "stk_num": "7",
+    "flu_sig": "5",
+    "flu_rt": "-0.97",
+    "rising_stk_num": "3",
+    "fall_stk_num": "4",
+    "dt_prft_rt": "+2.85",
+    "main_stk": "인터지스, 세방"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 7,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 7,
+  "rows": [
+    {
+      "stk_cd": "129260",
+      "stk_nm": "인터지스",
+      "cur_prc": "+1888",
+      "flu_sig": "2",
+      "pred_pre": "+14",
+      "flu_rt": "+0.75",
+      "acc_trde_qty": "3233",
+      "sel_bid": "+1888",
+      "sel_req": "2",
+      "buy_bid": "+1885",
+      "buy_req": "3",
+      "dt_prft_rt_n": "+0.43"
+    },
+    {
+      "stk_cd": "004360",
+      "stk_nm": "세방",
+      "cur_prc": "+12540",
+      "flu_sig": "2",
+      "pred_pre": "+50",
+      "flu_rt": "+0.40",
+      "acc_trde_qty": "20874",
+      "sel_bid": "+12540",
+      "sel_req": "26",
+      "buy_bid": "+12520",
+      "buy_req": "4",
+      "dt_prft_rt_n": "-1.26"
+    },
+    {
+      "stk_cd": "003280",
+      "stk_nm": "흥아해운",
+      "cur_prc": "+1513",
+      "flu_sig": "2",
+      "pred_pre": "+3",
+      "flu_rt": "+0.20",
+      "acc_trde_qty": "321458",
+      "sel_bid": "+1513",
+      "sel_req": "456",
+      "buy_bid": "+1512",
+      "buy_req": "254",
+      "dt_prft_rt_n": "-3.32"
+    },
+    {
+      "stk_cd": "005880",
+      "stk_nm": "대한해운",
+      "cur_prc": "-2020",
+      "flu_sig": "5",
+      "pred_pre": "-25",
+      "flu_rt": "-1.22",
+      "acc_trde_qty": "547319",
+      "sel_bid": "-2025",
+      "sel_req": "56",
+      "buy_bid": "-2020",
+      "buy_req": "17644",
+      "dt_prft_rt_n": "-5.39"
+    },
+    {
+      "stk_cd": "004140",
+      "stk_nm": "동방",
+      "cur_prc": "-1532",
+      "flu_sig": "5",
+      "pred_pre": "-22",
+      "flu_rt": "-1.42",
+      "acc_trde_qty": "46993",
+      "sel_bid": "-1532",
+      "sel_req": "128",
+      "buy_bid": "-1530",
+      "buy_req": "1409",
+      "dt_prft_rt_n": "-2.73"
+    },
+    {
+      "stk_cd": "028670",
+      "stk_nm": "팬오션",
+      "cur_prc": "-5320",
+      "flu_sig": "5",
+      "pred_pre": "-140",
+      "flu_rt": "-2.56",
+      "acc_trde_qty": "1242411",
+      "sel_bid": "-5330",
+      "sel_req": "4294",
+      "buy_bid": "-5320",
+      "buy_req": "4335",
+      "dt_prft_rt_n": "-7.48"
+    },
+    {
+      "stk_cd": "011200",
+      "stk_nm": "HMM",
+      "cur_prc": "-23100",
+      "flu_sig": "5",
+      "pred_pre": "-700",
+      "flu_rt": "-2.94",
+      "acc_trde_qty": "731076",
+      "sel_bid": "-23100",
+      "sel_req": "2253",
+      "buy_bid": "-23050",
+      "buy_req": "318",
+      "dt_prft_rt_n": "-6.48"
+    }
+  ]
+}

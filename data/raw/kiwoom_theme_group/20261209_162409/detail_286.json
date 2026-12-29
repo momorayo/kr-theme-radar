@@ -1,0 +1,73 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T16:24:38+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "286",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "286",
+    "thema_nm": "에니메이션",
+    "stk_num": "3",
+    "flu_sig": "5",
+    "flu_rt": "-0.72",
+    "rising_stk_num": "0",
+    "fall_stk_num": "3",
+    "dt_prft_rt": "+10.02",
+    "main_stk": "오로라, 대원미디어"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 3,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 3,
+  "rows": [
+    {
+      "stk_cd": "039830",
+      "stk_nm": "오로라",
+      "cur_prc": "-16180",
+      "flu_sig": "5",
+      "pred_pre": "-20",
+      "flu_rt": "-0.12",
+      "acc_trde_qty": "50138",
+      "sel_bid": "+16470",
+      "sel_req": "7",
+      "buy_bid": "-16180",
+      "buy_req": "9",
+      "dt_prft_rt_n": "+5.96"
+    },
+    {
+      "stk_cd": "048910",
+      "stk_nm": "대원미디어",
+      "cur_prc": "-7780",
+      "flu_sig": "5",
+      "pred_pre": "-30",
+      "flu_rt": "-0.38",
+      "acc_trde_qty": "19542",
+      "sel_bid": "-7780",
+      "sel_req": "32",
+      "buy_bid": "-7710",
+      "buy_req": "1",
+      "dt_prft_rt_n": "-0.13"
+    },
+    {
+      "stk_cd": "066910",
+      "stk_nm": "손오공",
+      "cur_prc": "-1306",
+      "flu_sig": "5",
+      "pred_pre": "-22",
+      "flu_rt": "-1.66",
+      "acc_trde_qty": "36054",
+      "sel_bid": "+1597",
+      "sel_req": "26",
+      "buy_bid": "-1308",
+      "buy_req": "26",
+      "dt_prft_rt_n": "-5.98"
+    }
+  ]
+}

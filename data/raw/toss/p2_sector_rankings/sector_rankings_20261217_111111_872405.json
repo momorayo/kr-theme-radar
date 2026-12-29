@@ -1,0 +1,861 @@
+{
+  "result": {
+    "rankings": [
+      {
+        "rank": 1,
+        "sectorId": "279",
+        "name": "버스",
+        "changeRate": "0.0814",
+        "tradingAmount": "17100017650",
+        "marketCapitalization": "399934963300",
+        "currency": "KRW"
+      },
+      {
+        "rank": 2,
+        "sectorId": "543",
+        "name": "마스크",
+        "changeRate": "0.0621",
+        "tradingAmount": "82426167478",
+        "marketCapitalization": "1166661257210",
+        "currency": "KRW"
+      },
+      {
+        "rank": 3,
+        "sectorId": "305",
+        "name": "디스플레이장비",
+        "changeRate": "0.0418",
+        "tradingAmount": "356474483572",
+        "marketCapitalization": "30137779816312",
+        "currency": "KRW"
+      },
+      {
+        "rank": 4,
+        "sectorId": "173",
+        "name": "반도체장비",
+        "changeRate": "0.0403",
+        "tradingAmount": "895716022959",
+        "marketCapitalization": "80528223180890",
+        "currency": "KRW"
+      },
+      {
+        "rank": 5,
+        "sectorId": "363",
+        "name": "증권",
+        "changeRate": "0.0369",
+        "tradingAmount": "157150736980",
+        "marketCapitalization": "133560120086245",
+        "currency": "KRW"
+      },
+      {
+        "rank": 6,
+        "sectorId": "467",
+        "name": "보험",
+        "changeRate": "0.0354",
+        "tradingAmount": "263266436931",
+        "marketCapitalization": "206969132867248",
+        "currency": "KRW"
+      },
+      {
+        "rank": 7,
+        "sectorId": "79",
+        "name": "스마트폰부품",
+        "changeRate": "0.034",
+        "tradingAmount": "699769665297",
+        "marketCapitalization": "93997522428946",
+        "currency": "KRW"
+      },
+      {
+        "rank": 8,
+        "sectorId": "553",
+        "name": "종합반도체",
+        "changeRate": "0.032",
+        "tradingAmount": "4833259946813",
+        "marketCapitalization": "1977878245393560",
+        "currency": "KRW"
+      },
+      {
+        "rank": 9,
+        "sectorId": "169",
+        "name": "반도체",
+        "changeRate": "0.0315",
+        "tradingAmount": "7058038559629",
+        "marketCapitalization": "2272737345108075",
+        "currency": "KRW"
+      },
+      {
+        "rank": 10,
+        "sectorId": "475",
+        "name": "클라우드",
+        "changeRate": "0.03",
+        "tradingAmount": "344212269336",
+        "marketCapitalization": "52723431746265",
+        "currency": "KRW"
+      },
+      {
+        "rank": 11,
+        "sectorId": "17",
+        "name": "전자부품",
+        "changeRate": "0.0289",
+        "tradingAmount": "902059843724",
+        "marketCapitalization": "103469879120578",
+        "currency": "KRW"
+      },
+      {
+        "rank": 12,
+        "sectorId": "239",
+        "name": "물류",
+        "changeRate": "0.0273",
+        "tradingAmount": "229952263364",
+        "marketCapitalization": "43613870637694",
+        "currency": "KRW"
+      },
+      {
+        "rank": 13,
+        "sectorId": "63",
+        "name": "디스플레이",
+        "changeRate": "0.0272",
+        "tradingAmount": "509047370226",
+        "marketCapitalization": "59170812195946",
+        "currency": "KRW"
+      },
+      {
+        "rank": 14,
+        "sectorId": "253",
+        "name": "무역",
+        "changeRate": "0.0271",
+        "tradingAmount": "61774006304",
+        "marketCapitalization": "81328963313580",
+        "currency": "KRW"
+      },
+      {
+        "rank": 15,
+        "sectorId": "389",
+        "name": "소프트웨어",
+        "changeRate": "0.0263",
+        "tradingAmount": "292069650860",
+        "marketCapitalization": "110875078022786",
+        "currency": "KRW"
+      },
+      {
+        "rank": 16,
+        "sectorId": "93",
+        "name": "전기설비",
+        "changeRate": "0.0255",
+        "tradingAmount": "361874364994",
+        "marketCapitalization": "100709639180615",
+        "currency": "KRW"
+      },
+      {
+        "rank": 17,
+        "sectorId": "77",
+        "name": "스마트폰",
+        "changeRate": "0.025",
+        "tradingAmount": "3090095580282",
+        "marketCapitalization": "1236070075800716",
+        "currency": "KRW"
+      },
+      {
+        "rank": 18,
+        "sectorId": "343",
+        "name": "음원",
+        "changeRate": "0.0249",
+        "tradingAmount": "224973908005",
+        "marketCapitalization": "106952615982830",
+        "currency": "KRW"
+      },
+      {
+        "rank": 19,
+        "sectorId": "209",
+        "name": "컴퓨터와 주변기기",
+        "changeRate": "0.0248",
+        "tradingAmount": "2493251019023",
+        "marketCapitalization": "1169786709939923",
+        "currency": "KRW"
+      },
+      {
+        "rank": 20,
+        "sectorId": "113",
+        "name": "생활가전",
+        "changeRate": "0.0245",
+        "tradingAmount": "2498156307885",
+        "marketCapitalization": "1178336936675879",
+        "currency": "KRW"
+      },
+      {
+        "rank": 21,
+        "sectorId": "111",
+        "name": "가전제품",
+        "changeRate": "0.0245",
+        "tradingAmount": "2500745399321",
+        "marketCapitalization": "1180875833155682",
+        "currency": "KRW"
+      },
+      {
+        "rank": 22,
+        "sectorId": "171",
+        "name": "반도체부품소재",
+        "changeRate": "0.0239",
+        "tradingAmount": "1200690523846",
+        "marketCapitalization": "167741019375645",
+        "currency": "KRW"
+      },
+      {
+        "rank": 23,
+        "sectorId": "101",
+        "name": "유통",
+        "changeRate": "0.0227",
+        "tradingAmount": "408799890337",
+        "marketCapitalization": "225501323711050",
+        "currency": "KRW"
+      },
+      {
+        "rank": 24,
+        "sectorId": "215",
+        "name": "온라인쇼핑",
+        "changeRate": "0.0224",
+        "tradingAmount": "300380152898",
+        "marketCapitalization": "123873861207880",
+        "currency": "KRW"
+      },
+      {
+        "rank": 25,
+        "sectorId": "89",
+        "name": "IT솔루션구축",
+        "changeRate": "0.0222",
+        "tradingAmount": "428768502577",
+        "marketCapitalization": "66861603407405",
+        "currency": "KRW"
+      },
+      {
+        "rank": 26,
+        "sectorId": "185",
+        "name": "건설사",
+        "changeRate": "0.0214",
+        "tradingAmount": "268223073237",
+        "marketCapitalization": "161342360503179",
+        "currency": "KRW"
+      },
+      {
+        "rank": 27,
+        "sectorId": "681",
+        "name": "배터리부품",
+        "changeRate": "0.0208",
+        "tradingAmount": "85271034508",
+        "marketCapitalization": "5838819259610",
+        "currency": "KRW"
+      },
+      {
+        "rank": 28,
+        "sectorId": "925",
+        "name": "의료서비스",
+        "changeRate": "0.02",
+        "tradingAmount": "6910957706",
+        "marketCapitalization": "2013137587586",
+        "currency": "KRW"
+      },
+      {
+        "rank": 29,
+        "sectorId": "59",
+        "name": "전기차부품",
+        "changeRate": "0.0197",
+        "tradingAmount": "131196159766",
+        "marketCapitalization": "46929405401953",
+        "currency": "KRW"
+      },
+      {
+        "rank": 30,
+        "sectorId": "197",
+        "name": "돼지고기",
+        "changeRate": "0.0196",
+        "tradingAmount": "767524977",
+        "marketCapitalization": "1337279312253",
+        "currency": "KRW"
+      },
+      {
+        "rank": 31,
+        "sectorId": "55",
+        "name": "자동차부품",
+        "changeRate": "0.0191",
+        "tradingAmount": "588920852880",
+        "marketCapitalization": "115930328589537",
+        "currency": "KRW"
+      },
+      {
+        "rank": 32,
+        "sectorId": "157",
+        "name": "산업용 가스",
+        "changeRate": "0.018",
+        "tradingAmount": "4483952745",
+        "marketCapitalization": "1177519298540",
+        "currency": "KRW"
+      },
+      {
+        "rank": 33,
+        "sectorId": "143",
+        "name": "건설",
+        "changeRate": "0.018",
+        "tradingAmount": "323335277896",
+        "marketCapitalization": "202196639582384",
+        "currency": "KRW"
+      },
+      {
+        "rank": 34,
+        "sectorId": "177",
+        "name": "반도체패키징",
+        "changeRate": "0.0175",
+        "tradingAmount": "86391568096",
+        "marketCapitalization": "6364363083739",
+        "currency": "KRW"
+      },
+      {
+        "rank": 35,
+        "sectorId": "91",
+        "name": "전력에너지",
+        "changeRate": "0.0167",
+        "tradingAmount": "593654677543",
+        "marketCapitalization": "204683178973815",
+        "currency": "KRW"
+      },
+      {
+        "rank": 36,
+        "sectorId": "257",
+        "name": "가스판매",
+        "changeRate": "0.0159",
+        "tradingAmount": "18383658438",
+        "marketCapitalization": "13607443108565",
+        "currency": "KRW"
+      },
+      {
+        "rank": 37,
+        "sectorId": "37",
+        "name": "바이오신약",
+        "changeRate": "0.0159",
+        "tradingAmount": "294622171433",
+        "marketCapitalization": "56456778359562",
+        "currency": "KRW"
+      },
+      {
+        "rank": 38,
+        "sectorId": "183",
+        "name": "지주사",
+        "changeRate": "0.0158",
+        "tradingAmount": "557087647374",
+        "marketCapitalization": "312148424606092",
+        "currency": "KRW"
+      },
+      {
+        "rank": 39,
+        "sectorId": "281",
+        "name": "사료",
+        "changeRate": "0.0157",
+        "tradingAmount": "16158274786",
+        "marketCapitalization": "9070811216544",
+        "currency": "KRW"
+      },
+      {
+        "rank": 40,
+        "sectorId": "97",
+        "name": "금융",
+        "changeRate": "0.0154",
+        "tradingAmount": "913622647703",
+        "marketCapitalization": "474730407676705",
+        "currency": "KRW"
+      },
+      {
+        "rank": 41,
+        "sectorId": "417",
+        "name": "구리",
+        "changeRate": "0.0151",
+        "tradingAmount": "115070693752",
+        "marketCapitalization": "32448115003719",
+        "currency": "KRW"
+      },
+      {
+        "rank": 42,
+        "sectorId": "235",
+        "name": "면세점",
+        "changeRate": "0.015",
+        "tradingAmount": "24507433625",
+        "marketCapitalization": "6445194054700",
+        "currency": "KRW"
+      },
+      {
+        "rank": 43,
+        "sectorId": "83",
+        "name": "통신장비",
+        "changeRate": "0.015",
+        "tradingAmount": "192572737362",
+        "marketCapitalization": "31587604246344",
+        "currency": "KRW"
+      },
+      {
+        "rank": 44,
+        "sectorId": "205",
+        "name": "반도체파운드리",
+        "changeRate": "0.0149",
+        "tradingAmount": "18836695070",
+        "marketCapitalization": "5135221119600",
+        "currency": "KRW"
+      },
+      {
+        "rank": 45,
+        "sectorId": "179",
+        "name": "반도체팹리스",
+        "changeRate": "0.0148",
+        "tradingAmount": "80387596739",
+        "marketCapitalization": "7338060224169",
+        "currency": "KRW"
+      },
+      {
+        "rank": 46,
+        "sectorId": "25",
+        "name": "화장품제조",
+        "changeRate": "0.0147",
+        "tradingAmount": "43145336813",
+        "marketCapitalization": "15759055707828",
+        "currency": "KRW"
+      },
+      {
+        "rank": 47,
+        "sectorId": "213",
+        "name": "백화점",
+        "changeRate": "0.0145",
+        "tradingAmount": "25121448775",
+        "marketCapitalization": "7097579272330",
+        "currency": "KRW"
+      },
+      {
+        "rank": 48,
+        "sectorId": "87",
+        "name": "IT",
+        "changeRate": "0.0143",
+        "tradingAmount": "1724917511053",
+        "marketCapitalization": "307796118151759",
+        "currency": "KRW"
+      },
+      {
+        "rank": 49,
+        "sectorId": "825",
+        "name": "전문점",
+        "changeRate": "0.0141",
+        "tradingAmount": "11180438449",
+        "marketCapitalization": "4306964114320",
+        "currency": "KRW"
+      },
+      {
+        "rank": 50,
+        "sectorId": "473",
+        "name": "저축은행",
+        "changeRate": "0.014",
+        "tradingAmount": "445077805",
+        "marketCapitalization": "861574288833",
+        "currency": "KRW"
+      },
+      {
+        "rank": 51,
+        "sectorId": "255",
+        "name": "가스에너지",
+        "changeRate": "0.0139",
+        "tradingAmount": "19734477753",
+        "marketCapitalization": "16995699901805",
+        "currency": "KRW"
+      },
+      {
+        "rank": 52,
+        "sectorId": "105",
+        "name": "디스플레이부품소재",
+        "changeRate": "0.0127",
+        "tradingAmount": "133666693399",
+        "marketCapitalization": "21031352782507",
+        "currency": "KRW"
+      },
+      {
+        "rank": 53,
+        "sectorId": "207",
+        "name": "디스플레이패널",
+        "changeRate": "0.0127",
+        "tradingAmount": "3316406896",
+        "marketCapitalization": "4608861062500",
+        "currency": "KRW"
+      },
+      {
+        "rank": 54,
+        "sectorId": "813",
+        "name": "바이오서비스",
+        "changeRate": "0.0109",
+        "tradingAmount": "44258669448",
+        "marketCapitalization": "78349581144564",
+        "currency": "KRW"
+      },
+      {
+        "rank": 55,
+        "sectorId": "145",
+        "name": "건설자재",
+        "changeRate": "0.0102",
+        "tradingAmount": "13324718631",
+        "marketCapitalization": "13607019011015",
+        "currency": "KRW"
+      },
+      {
+        "rank": 56,
+        "sectorId": "99",
+        "name": "벤처캐피탈",
+        "changeRate": "0.0098",
+        "tradingAmount": "120449754830",
+        "marketCapitalization": "3364928731298",
+        "currency": "KRW"
+      },
+      {
+        "rank": 57,
+        "sectorId": "753",
+        "name": "가전부품",
+        "changeRate": "0.0094",
+        "tradingAmount": "26046599952",
+        "marketCapitalization": "3493838810876",
+        "currency": "KRW"
+      },
+      {
+        "rank": 58,
+        "sectorId": "35",
+        "name": "바이오",
+        "changeRate": "0.0093",
+        "tradingAmount": "381374196878",
+        "marketCapitalization": "196304114274357",
+        "currency": "KRW"
+      },
+      {
+        "rank": 59,
+        "sectorId": "419",
+        "name": "알루미늄",
+        "changeRate": "0.0089",
+        "tradingAmount": "11693287491",
+        "marketCapitalization": "2395453002492",
+        "currency": "KRW"
+      },
+      {
+        "rank": 60,
+        "sectorId": "317",
+        "name": "비료와 농약",
+        "changeRate": "0.0082",
+        "tradingAmount": "333132758",
+        "marketCapitalization": "951147469969",
+        "currency": "KRW"
+      },
+      {
+        "rank": 61,
+        "sectorId": "689",
+        "name": "배터리장비",
+        "changeRate": "0.0082",
+        "tradingAmount": "57735166956",
+        "marketCapitalization": "6634708425901",
+        "currency": "KRW"
+      },
+      {
+        "rank": 62,
+        "sectorId": "261",
+        "name": "화력발전",
+        "changeRate": "0.0082",
+        "tradingAmount": "121565555730",
+        "marketCapitalization": "73137885873530",
+        "currency": "KRW"
+      },
+      {
+        "rank": 63,
+        "sectorId": "107",
+        "name": "신재생에너지",
+        "changeRate": "0.0082",
+        "tradingAmount": "108261196278",
+        "marketCapitalization": "26039767331742",
+        "currency": "KRW"
+      },
+      {
+        "rank": 64,
+        "sectorId": "425",
+        "name": "윤활유",
+        "changeRate": "0.0081",
+        "tradingAmount": "250756250",
+        "marketCapitalization": "832768883300",
+        "currency": "KRW"
+      },
+      {
+        "rank": 65,
+        "sectorId": "333",
+        "name": "원자력발전",
+        "changeRate": "0.0081",
+        "tradingAmount": "92898593845",
+        "marketCapitalization": "57683354175253",
+        "currency": "KRW"
+      },
+      {
+        "rank": 66,
+        "sectorId": "69",
+        "name": "산업용 기계",
+        "changeRate": "0.0074",
+        "tradingAmount": "153802437718",
+        "marketCapitalization": "53131446589334",
+        "currency": "KRW"
+      },
+      {
+        "rank": 67,
+        "sectorId": "385",
+        "name": "가스수입",
+        "changeRate": "0.0072",
+        "tradingAmount": "914536300",
+        "marketCapitalization": "2334644765600",
+        "currency": "KRW"
+      },
+      {
+        "rank": 68,
+        "sectorId": "609",
+        "name": "드론",
+        "changeRate": "0.0068",
+        "tradingAmount": "248696939",
+        "marketCapitalization": "182824892984",
+        "currency": "KRW"
+      },
+      {
+        "rank": 69,
+        "sectorId": "561",
+        "name": "자동차유통",
+        "changeRate": "0.0066",
+        "tradingAmount": "9124454757",
+        "marketCapitalization": "16775631415767",
+        "currency": "KRW"
+      },
+      {
+        "rank": 70,
+        "sectorId": "949",
+        "name": "구인구직",
+        "changeRate": "0.0066",
+        "tradingAmount": "87950950",
+        "marketCapitalization": "217325935510",
+        "currency": "KRW"
+      },
+      {
+        "rank": 71,
+        "sectorId": "245",
+        "name": "철강",
+        "changeRate": "0.0065",
+        "tradingAmount": "187427904036",
+        "marketCapitalization": "82984656855108",
+        "currency": "KRW"
+      },
+      {
+        "rank": 72,
+        "sectorId": "53",
+        "name": "자동차",
+        "changeRate": "0.0065",
+        "tradingAmount": "695351912579",
+        "marketCapitalization": "243259202949779",
+        "currency": "KRW"
+      },
+      {
+        "rank": 73,
+        "sectorId": "265",
+        "name": "해상운송",
+        "changeRate": "0.0062",
+        "tradingAmount": "28771005364",
+        "marketCapitalization": "44443184870685",
+        "currency": "KRW"
+      },
+      {
+        "rank": 74,
+        "sectorId": "191",
+        "name": "건설장비",
+        "changeRate": "0.006",
+        "tradingAmount": "27099048993",
+        "marketCapitalization": "13797167375985",
+        "currency": "KRW"
+      },
+      {
+        "rank": 75,
+        "sectorId": "147",
+        "name": "금속",
+        "changeRate": "0.0056",
+        "tradingAmount": "232733532193",
+        "marketCapitalization": "122871762945839",
+        "currency": "KRW"
+      },
+      {
+        "rank": 76,
+        "sectorId": "351",
+        "name": "수산물",
+        "changeRate": "0.0052",
+        "tradingAmount": "1055911404",
+        "marketCapitalization": "2499153258495",
+        "currency": "KRW"
+      },
+      {
+        "rank": 77,
+        "sectorId": "41",
+        "name": "교육서비스",
+        "changeRate": "0.0051",
+        "tradingAmount": "3753142936",
+        "marketCapitalization": "2016496795765",
+        "currency": "KRW"
+      },
+      {
+        "rank": 78,
+        "sectorId": "607",
+        "name": "오토바이",
+        "changeRate": "0.005",
+        "tradingAmount": "133386339",
+        "marketCapitalization": "182928334996",
+        "currency": "KRW"
+      },
+      {
+        "rank": 79,
+        "sectorId": "211",
+        "name": "대형마트",
+        "changeRate": "0.005",
+        "tradingAmount": "5759457736",
+        "marketCapitalization": "4161637659418",
+        "currency": "KRW"
+      },
+      {
+        "rank": 80,
+        "sectorId": "683",
+        "name": "배터리소재",
+        "changeRate": "0.0046",
+        "tradingAmount": "178452773027",
+        "marketCapitalization": "68584110907376",
+        "currency": "KRW"
+      },
+      {
+        "rank": 81,
+        "sectorId": "227",
+        "name": "음식점브랜드",
+        "changeRate": "0.0046",
+        "tradingAmount": "115058475",
+        "marketCapitalization": "646627937010",
+        "currency": "KRW"
+      },
+      {
+        "rank": 82,
+        "sectorId": "81",
+        "name": "통신",
+        "changeRate": "0.0042",
+        "tradingAmount": "226379281697",
+        "marketCapitalization": "65736779708193",
+        "currency": "KRW"
+      },
+      {
+        "rank": 83,
+        "sectorId": "67",
+        "name": "기계",
+        "changeRate": "0.004",
+        "tradingAmount": "494999672618",
+        "marketCapitalization": "86310247586063",
+        "currency": "KRW"
+      },
+      {
+        "rank": 84,
+        "sectorId": "39",
+        "name": "교육",
+        "changeRate": "0.0039",
+        "tradingAmount": "4454928712",
+        "marketCapitalization": "2281742693684",
+        "currency": "KRW"
+      },
+      {
+        "rank": 85,
+        "sectorId": "779",
+        "name": "제약",
+        "changeRate": "0.0036",
+        "tradingAmount": "189493341679",
+        "marketCapitalization": "125282964705323",
+        "currency": "KRW"
+      },
+      {
+        "rank": 86,
+        "sectorId": "463",
+        "name": "금융그룹",
+        "changeRate": "0.0033",
+        "tradingAmount": "180690431765",
+        "marketCapitalization": "175269080779273",
+        "currency": "KRW"
+      },
+      {
+        "rank": 87,
+        "sectorId": "401",
+        "name": "보안",
+        "changeRate": "0.0032",
+        "tradingAmount": "832840125802",
+        "marketCapitalization": "51945932909065",
+        "currency": "KRW"
+      },
+      {
+        "rank": 88,
+        "sectorId": "165",
+        "name": "골프",
+        "changeRate": "0.0029",
+        "tradingAmount": "200351268",
+        "marketCapitalization": "762277678986",
+        "currency": "KRW"
+      },
+      {
+        "rank": 89,
+        "sectorId": "469",
+        "name": "부동산신탁",
+        "changeRate": "0.0027",
+        "tradingAmount": "219719221",
+        "marketCapitalization": "505978332270",
+        "currency": "KRW"
+      },
+      {
+        "rank": 90,
+        "sectorId": "45",
+        "name": "렌터카",
+        "changeRate": "0.0026",
+        "tradingAmount": "1285415015",
+        "marketCapitalization": "4004802773290",
+        "currency": "KRW"
+      },
+      {
+        "rank": 91,
+        "sectorId": "65",
+        "name": "LED",
+        "changeRate": "0.0026",
+        "tradingAmount": "17337497681",
+        "marketCapitalization": "3500148536200",
+        "currency": "KRW"
+      },
+      {
+        "rank": 92,
+        "sectorId": "423",
+        "name": "화학원료",
+        "changeRate": "0.0022",
+        "tradingAmount": "92737302104",
+        "marketCapitalization": "68739720394258",
+        "currency": "KRW"
+      },
+      {
+        "rank": 93,
+        "sectorId": "243",
+        "name": "출판",
+        "changeRate": "0.0021",
+        "tradingAmount": "116632768",
+        "marketCapitalization": "278037614250",
+        "currency": "KRW"
+      },
+      {
+        "rank": 94,
+        "sectorId": "51",
+        "name": "식품포장재",
+        "changeRate": "0.0015",
+        "tradingAmount": "1084625156",
+        "marketCapitalization": "3921568285507",
+        "currency": "KRW"
+      },
+      {
+        "rank": 95,
+        "sectorId": "619",
+        "name": "지역난방",
+        "changeRate": "-0.0004",
+        "tradingAmount": "371510910",
+        "marketCapitalization": "794329030740",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

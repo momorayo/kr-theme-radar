@@ -1,0 +1,11 @@
+{
+  "run_id": "20261215_143558",
+  "collected_at": "2026-12-15T14:35:58+09:00",
+  "provider": "Toss Invest",
+  "endpoint": "GET /api/v1/prices",
+  "requested_count": 97,
+  "request_count": 1,
+  "success_count": 97,
+  "failure_count": 0,
+  "errors": []
+}

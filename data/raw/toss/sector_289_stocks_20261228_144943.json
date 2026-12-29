@@ -1,0 +1,46 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "111770",
+        "name": "영원무역",
+        "volume": "26132",
+        "tradingAmount": "1866977150",
+        "marketCapitalization": "3129474361600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "000680",
+        "name": "LS네트웍스",
+        "volume": "59446",
+        "tradingAmount": "145956740",
+        "marketCapitalization": "193855419360",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "061090",
+        "name": "세나테크놀로지",
+        "volume": "8142",
+        "tradingAmount": "237203625",
+        "marketCapitalization": "164356500000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "024950",
+        "name": "삼천리자전거",
+        "volume": "2363",
+        "tradingAmount": "10001344",
+        "marketCapitalization": "50481374920",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "123750",
+        "name": "알톤",
+        "volume": "5422",
+        "tradingAmount": "7273348",
+        "marketCapitalization": "18780372981",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "344820",
+        "name": "KCC글라스",
+        "volume": "6359",
+        "tradingAmount": "133260025",
+        "marketCapitalization": "339373380000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "025900",
+        "name": "동화기업",
+        "volume": "61223",
+        "tradingAmount": "265972385",
+        "marketCapitalization": "220176976175",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "109610",
+        "name": "에스와이",
+        "volume": "305768",
+        "tradingAmount": "614073673",
+        "marketCapitalization": "100993781000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "058730",
+        "name": "다스코",
+        "volume": "91005",
+        "tradingAmount": "260484067",
+        "marketCapitalization": "58222346625",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "038010",
+        "name": "제일테크노스",
+        "volume": "4624",
+        "tradingAmount": "27091180",
+        "marketCapitalization": "52470000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "008250",
+        "name": "이건산업",
+        "volume": "18894",
+        "tradingAmount": "49865717",
+        "marketCapitalization": "29462588150",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "090410",
+        "name": "덕신이피씨",
+        "volume": "2880",
+        "tradingAmount": "8717925",
+        "marketCapitalization": "28710391185",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "192390",
+        "name": "윈하이텍",
+        "volume": "1300",
+        "tradingAmount": "2169335",
+        "marketCapitalization": "20619564858",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "025750",
+        "name": "한솔홈데코",
+        "volume": "24966",
+        "tradingAmount": "21509747",
+        "marketCapitalization": "14034448259",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

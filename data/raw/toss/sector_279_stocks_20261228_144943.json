@@ -1,0 +1,22 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "000650",
+        "name": "천일고속",
+        "volume": "11635",
+        "tradingAmount": "2681487500",
+        "marketCapitalization": "347300460000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "084670",
+        "name": "동양고속",
+        "volume": "35124",
+        "tradingAmount": "1206659375",
+        "marketCapitalization": "103082256400",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

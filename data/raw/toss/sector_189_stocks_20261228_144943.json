@@ -1,0 +1,198 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "028260",
+        "name": "삼성물산",
+        "volume": "204286",
+        "tradingAmount": "64365423500",
+        "marketCapitalization": "52436265651500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "047040",
+        "name": "대우건설",
+        "volume": "1461345",
+        "tradingAmount": "16792685045",
+        "marketCapitalization": "4901866639600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "375500",
+        "name": "DL이앤씨",
+        "volume": "64136",
+        "tradingAmount": "3224185725",
+        "marketCapitalization": "2113061156650",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "097230",
+        "name": "HJ중공업",
+        "volume": "179709",
+        "tradingAmount": "2222870795",
+        "marketCapitalization": "1127788846560",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "009410",
+        "name": "태영건설",
+        "volume": "138053",
+        "tradingAmount": "164185627",
+        "marketCapitalization": "430461426760",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "002990",
+        "name": "금호건설",
+        "volume": "449276",
+        "tradingAmount": "4526970195",
+        "marketCapitalization": "376630166960",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "013580",
+        "name": "계룡건설",
+        "volume": "77581",
+        "tradingAmount": "2191854200",
+        "marketCapitalization": "255504911550",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "005950",
+        "name": "이수화학",
+        "volume": "83991",
+        "tradingAmount": "740926300",
+        "marketCapitalization": "231914570580",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "003070",
+        "name": "코오롱글로벌",
+        "volume": "4768",
+        "tradingAmount": "39704960",
+        "marketCapitalization": "223664187260",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "028100",
+        "name": "동아지질",
+        "volume": "8371",
+        "tradingAmount": "164284220",
+        "marketCapitalization": "218784543600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "005960",
+        "name": "동부건설",
+        "volume": "87579",
+        "tradingAmount": "614207360",
+        "marketCapitalization": "166989695240",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "004960",
+        "name": "한신공영",
+        "volume": "24172",
+        "tradingAmount": "306351115",
+        "marketCapitalization": "144046450200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "255220",
+        "name": "SG",
+        "volume": "1197664",
+        "tradingAmount": "1069597850",
+        "marketCapitalization": "137915984632",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "021320",
+        "name": "KCC건설",
+        "volume": "8350",
+        "tradingAmount": "46936680",
+        "marketCapitalization": "124120000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "053080",
+        "name": "케이엔솔",
+        "volume": "37544",
+        "tradingAmount": "299518720",
+        "marketCapitalization": "105688430910",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "032560",
+        "name": "황금에스티",
+        "volume": "22493",
+        "tradingAmount": "130943155",
+        "marketCapitalization": "98430000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "014790",
+        "name": "HL D&I",
+        "volume": "22195",
+        "tradingAmount": "55661555",
+        "marketCapitalization": "97675190580",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "002780",
+        "name": "진흥기업",
+        "volume": "192919",
+        "tradingAmount": "1159871375",
+        "marketCapitalization": "92226338750",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "010960",
+        "name": "삼호개발",
+        "volume": "57084",
+        "tradingAmount": "178437379",
+        "marketCapitalization": "76219200000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001260",
+        "name": "남광토건",
+        "volume": "10995",
+        "tradingAmount": "84220580",
+        "marketCapitalization": "75446123520",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "026150",
+        "name": "특수건설",
+        "volume": "11278",
+        "tradingAmount": "40943420",
+        "marketCapitalization": "65447814630",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "007680",
+        "name": "대원",
+        "volume": "17541",
+        "tradingAmount": "71794025",
+        "marketCapitalization": "53155406760",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "016250",
+        "name": "SGC E&C",
+        "volume": "738",
+        "tradingAmount": "7385560",
+        "marketCapitalization": "51276517480",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "046940",
+        "name": "우원개발",
+        "volume": "41788",
+        "tradingAmount": "102362570",
+        "marketCapitalization": "44462901000",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

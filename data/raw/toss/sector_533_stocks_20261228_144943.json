@@ -1,0 +1,86 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "012450",
+        "name": "한화에어로스페이스",
+        "volume": "56184",
+        "tradingAmount": "41388242500",
+        "marketCapitalization": "37899099735000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "489790",
+        "name": "한화비전",
+        "volume": "128236",
+        "tradingAmount": "5609393850",
+        "marketCapitalization": "2241684516000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "143160",
+        "name": "아이디스",
+        "volume": "15610",
+        "tradingAmount": "225372910",
+        "marketCapitalization": "159888538800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "420610",
+        "name": "인텔리빅스",
+        "volume": "193789",
+        "tradingAmount": "2042038315",
+        "marketCapitalization": "119588554400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "331380",
+        "name": "포커스에이아이",
+        "volume": "26492",
+        "tradingAmount": "59799820",
+        "marketCapitalization": "85091342600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "417790",
+        "name": "트루엔",
+        "volume": "11422",
+        "tradingAmount": "68583850",
+        "marketCapitalization": "63752501190",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "099520",
+        "name": "DGI",
+        "volume": "55948",
+        "tradingAmount": "45492123",
+        "marketCapitalization": "36995250208",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "140430",
+        "name": "카티스",
+        "volume": "101832",
+        "tradingAmount": "244968790",
+        "marketCapitalization": "26082397080",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "303530",
+        "name": "이노뎁",
+        "volume": "12308",
+        "tradingAmount": "35374324",
+        "marketCapitalization": "21283967100",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "083640",
+        "name": "인콘",
+        "volume": "10315",
+        "tradingAmount": "38906150",
+        "marketCapitalization": "17310588360",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "026960",
+        "name": "동서",
+        "volume": "67784",
+        "tradingAmount": "1686337050",
+        "marketCapitalization": "2492500000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "014820",
+        "name": "동원시스템즈",
+        "volume": "61015",
+        "tradingAmount": "1329393875",
+        "marketCapitalization": "628385730020",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "008730",
+        "name": "율촌화학",
+        "volume": "18611",
+        "tradingAmount": "173914670",
+        "marketCapitalization": "233120000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "272550",
+        "name": "삼양패키징",
+        "volume": "8831",
+        "tradingAmount": "85753935",
+        "marketCapitalization": "148273115040",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "003720",
+        "name": "삼영",
+        "volume": "114919",
+        "tradingAmount": "394190222",
+        "marketCapitalization": "117300000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "004450",
+        "name": "삼화왕관",
+        "volume": "263",
+        "tradingAmount": "7000875",
+        "marketCapitalization": "59353141450",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "014970",
+        "name": "삼륭물산",
+        "volume": "6676",
+        "tradingAmount": "22579220",
+        "marketCapitalization": "50849750000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "053980",
+        "name": "오상자이엘",
+        "volume": "24375",
+        "tradingAmount": "54920718",
+        "marketCapitalization": "42806175665",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "049830",
+        "name": "승일",
+        "volume": "1373",
+        "tradingAmount": "9083650",
+        "marketCapitalization": "40349296960",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "008870",
+        "name": "금비",
+        "volume": "928",
+        "tradingAmount": "35950250",
+        "marketCapitalization": "38100000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "037230",
+        "name": "한국팩키지",
+        "volume": "43934",
+        "tradingAmount": "50884657",
+        "marketCapitalization": "34866382590",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

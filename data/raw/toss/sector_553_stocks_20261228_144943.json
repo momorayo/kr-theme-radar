@@ -1,0 +1,46 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "005930",
+        "name": "삼성전자",
+        "volume": "11793608",
+        "tradingAmount": "2129957648000",
+        "marketCapitalization": "1200758998382300",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "000660",
+        "name": "SK하이닉스",
+        "volume": "1758089",
+        "tradingAmount": "2011807336000",
+        "marketCapitalization": "829782135182000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "092220",
+        "name": "KEC",
+        "volume": "146428",
+        "tradingAmount": "367532196",
+        "marketCapitalization": "104798359080",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "289930",
+        "name": "웨이비스",
+        "volume": "31813",
+        "tradingAmount": "207522520",
+        "marketCapitalization": "85994525400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "429270",
+        "name": "시지트로닉스",
+        "volume": "47370",
+        "tradingAmount": "106842635",
+        "marketCapitalization": "17733686980",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

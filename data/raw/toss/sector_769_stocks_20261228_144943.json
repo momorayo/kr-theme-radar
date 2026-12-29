@@ -1,0 +1,78 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "306200",
+        "name": "세아제강",
+        "volume": "2872",
+        "tradingAmount": "341795400",
+        "marketCapitalization": "341206890000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "005010",
+        "name": "휴스틸",
+        "volume": "119637",
+        "tradingAmount": "357679515",
+        "marketCapitalization": "168845165375",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "000970",
+        "name": "한국주철관",
+        "volume": "30950",
+        "tradingAmount": "203612965",
+        "marketCapitalization": "150255295000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "008970",
+        "name": "KBI동양철관",
+        "volume": "1790776",
+        "tradingAmount": "2304896576",
+        "marketCapitalization": "131450021010",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "071090",
+        "name": "하이스틸",
+        "volume": "105269",
+        "tradingAmount": "302030860",
+        "marketCapitalization": "58252393835",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "263770",
+        "name": "유에스티",
+        "volume": "6130",
+        "tradingAmount": "9824428",
+        "marketCapitalization": "38346878296",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "026940",
+        "name": "부국철강",
+        "volume": "31614",
+        "tradingAmount": "56832933",
+        "marketCapitalization": "36060000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "023790",
+        "name": "동일스틸럭스",
+        "volume": "31193",
+        "tradingAmount": "39852263",
+        "marketCapitalization": "17056099440",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "009730",
+        "name": "이렘",
+        "volume": "291834",
+        "tradingAmount": "220488869",
+        "marketCapitalization": "9955470888",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

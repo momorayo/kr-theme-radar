@@ -1,0 +1,50 @@
+{
+  "source": "Kiwoom REST API ka90001/ka90002 user-provided collection",
+  "run_id": "20261209_121812",
+  "collected_at": "2026-12-09T12:19:01+09:00",
+  "raw_rows": 897,
+  "unique_theme_groups": 142,
+  "unique_stocks": 639,
+  "unique_theme_stock_pairs": 896,
+  "exact_duplicate_pairs_removed": 1,
+  "missing_values_by_column": {
+    "thema_grp_cd": 0,
+    "thema_nm": 0,
+    "stk_cd": 0,
+    "stk_nm": 0,
+    "cur_prc": 0,
+    "flu_sig": 0,
+    "pred_pre": 0,
+    "flu_rt": 0,
+    "acc_trde_qty": 0,
+    "sel_bid": 0,
+    "sel_req": 0,
+    "buy_bid": 0,
+    "buy_req": 0,
+    "dt_prft_rt_n": 0
+  },
+  "negative_value_counts": {
+    "cur_prc": 404,
+    "pred_pre": 404,
+    "sel_bid": 369,
+    "buy_bid": 448,
+    "flu_rt": 404,
+    "dt_prft_rt_n": 205
+  },
+  "membership_distribution": {
+    "1": 465,
+    "2": 114,
+    "3": 43,
+    "4": 12,
+    "5": 4,
+    "6": 1
+  },
+  "multi_theme_stocks": 174,
+  "max_themes_per_stock": 6,
+  "price_sign_handling": "Raw signed values retained. *_abs_candidate columns are diagnostic candidates only; do not use as canonical prices until Kiwoom sign convention is verified.",
+  "limitations": [
+    "CSV is a point-in-time snapshot; not a historical time series.",
+    "No security master validation was performed against KRX.",
+    "No external official schema validation of flu_sig or signed price fields was performed."
+  ]
+}

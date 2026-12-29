@@ -1,0 +1,73 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-14T14:13:04+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "455",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "455",
+    "thema_nm": "전자결제_B2B",
+    "stk_num": "3",
+    "flu_sig": "5",
+    "flu_rt": "-0.06",
+    "rising_stk_num": "2",
+    "fall_stk_num": "1",
+    "dt_prft_rt": "-3.38",
+    "main_stk": "아이마켓코리아, 이크레더블"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 3,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 3,
+  "rows": [
+    {
+      "stk_cd": "092130",
+      "stk_nm": "이크레더블",
+      "cur_prc": "+13740",
+      "flu_sig": "2",
+      "pred_pre": "+60",
+      "flu_rt": "+0.44",
+      "acc_trde_qty": "1144",
+      "sel_bid": "+13740",
+      "sel_req": "2440",
+      "buy_bid": "+13730",
+      "buy_req": "2",
+      "dt_prft_rt_n": "+0.51"
+    },
+    {
+      "stk_cd": "122900",
+      "stk_nm": "아이마켓코리아",
+      "cur_prc": "+8370",
+      "flu_sig": "2",
+      "pred_pre": "+30",
+      "flu_rt": "+0.36",
+      "acc_trde_qty": "29959",
+      "sel_bid": "+8380",
+      "sel_req": "52",
+      "buy_bid": "+8370",
+      "buy_req": "98",
+      "dt_prft_rt_n": "-0.36"
+    },
+    {
+      "stk_cd": "080010",
+      "stk_nm": "이상네트웍스",
+      "cur_prc": "-6360",
+      "flu_sig": "5",
+      "pred_pre": "-70",
+      "flu_rt": "-1.09",
+      "acc_trde_qty": "6317",
+      "sel_bid": "-6390",
+      "sel_req": "256",
+      "buy_bid": "-6370",
+      "buy_req": "530",
+      "dt_prft_rt_n": "-1.85"
+    }
+  ]
+}

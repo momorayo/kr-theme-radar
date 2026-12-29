@@ -1,0 +1,143 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:32+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "213",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "213",
+    "thema_nm": "로봇_지능형",
+    "stk_num": "8",
+    "flu_sig": "2",
+    "flu_rt": "+1.44",
+    "rising_stk_num": "6",
+    "fall_stk_num": "2",
+    "dt_prft_rt": "+13.68",
+    "main_stk": "미래컴퍼니, 유진로봇"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 8,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 8,
+  "rows": [
+    {
+      "stk_cd": "049950",
+      "stk_nm": "미래컴퍼니",
+      "cur_prc": "+13090",
+      "flu_sig": "2",
+      "pred_pre": "+640",
+      "flu_rt": "+5.14",
+      "acc_trde_qty": "31981",
+      "sel_bid": "+13090",
+      "sel_req": "221",
+      "buy_bid": "+13000",
+      "buy_req": "16",
+      "dt_prft_rt_n": "+6.16"
+    },
+    {
+      "stk_cd": "056080",
+      "stk_nm": "유진로봇",
+      "cur_prc": "+9900",
+      "flu_sig": "2",
+      "pred_pre": "+350",
+      "flu_rt": "+3.66",
+      "acc_trde_qty": "518413",
+      "sel_bid": "+9920",
+      "sel_req": "364",
+      "buy_bid": "+9900",
+      "buy_req": "375",
+      "dt_prft_rt_n": "+6.57"
+    },
+    {
+      "stk_cd": "090360",
+      "stk_nm": "로보스타",
+      "cur_prc": "+67800",
+      "flu_sig": "2",
+      "pred_pre": "+1500",
+      "flu_rt": "+2.26",
+      "acc_trde_qty": "54579",
+      "sel_bid": "+68000",
+      "sel_req": "27",
+      "buy_bid": "+67700",
+      "buy_req": "64",
+      "dt_prft_rt_n": "+4.63"
+    },
+    {
+      "stk_cd": "099440",
+      "stk_nm": "스맥",
+      "cur_prc": "+3340",
+      "flu_sig": "2",
+      "pred_pre": "+25",
+      "flu_rt": "+0.75",
+      "acc_trde_qty": "59951",
+      "sel_bid": "+3340",
+      "sel_req": "276",
+      "buy_bid": "+3320",
+      "buy_req": "887",
+      "dt_prft_rt_n": "+7.74"
+    },
+    {
+      "stk_cd": "090710",
+      "stk_nm": "휴림로봇",
+      "cur_prc": "+7730",
+      "flu_sig": "2",
+      "pred_pre": "+30",
+      "flu_rt": "+0.39",
+      "acc_trde_qty": "3119904",
+      "sel_bid": "+7740",
+      "sel_req": "1264",
+      "buy_bid": "+7730",
+      "buy_req": "663",
+      "dt_prft_rt_n": "+5.89"
+    },
+    {
+      "stk_cd": "004380",
+      "stk_nm": "삼익THK",
+      "cur_prc": "+8220",
+      "flu_sig": "2",
+      "pred_pre": "+20",
+      "flu_rt": "+0.24",
+      "acc_trde_qty": "20928",
+      "sel_bid": "+8220",
+      "sel_req": "10",
+      "buy_bid": "+8210",
+      "buy_req": "41",
+      "dt_prft_rt_n": "+1.48"
+    },
+    {
+      "stk_cd": "010820",
+      "stk_nm": "퍼스텍",
+      "cur_prc": "-4370",
+      "flu_sig": "5",
+      "pred_pre": "-20",
+      "flu_rt": "-0.46",
+      "acc_trde_qty": "92898",
+      "sel_bid": "-4375",
+      "sel_req": "1638",
+      "buy_bid": "-4365",
+      "buy_req": "905",
+      "dt_prft_rt_n": "+0.46"
+    },
+    {
+      "stk_cd": "095190",
+      "stk_nm": "신화프리텍",
+      "cur_prc": "-1573",
+      "flu_sig": "5",
+      "pred_pre": "-12",
+      "flu_rt": "-0.76",
+      "acc_trde_qty": "52449",
+      "sel_bid": "-1573",
+      "sel_req": "161",
+      "buy_bid": "-1570",
+      "buy_req": "2561",
+      "dt_prft_rt_n": "-0.51"
+    }
+  ]
+}

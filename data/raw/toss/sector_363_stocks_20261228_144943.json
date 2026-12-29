@@ -1,0 +1,222 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "032830",
+        "name": "삼성생명",
+        "volume": "139829",
+        "tradingAmount": "38171451250",
+        "marketCapitalization": "55700000000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "138040",
+        "name": "메리츠금융지주",
+        "volume": "84084",
+        "tradingAmount": "11286865000",
+        "marketCapitalization": "22324126218200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "006800",
+        "name": "미래에셋증권",
+        "volume": "816188",
+        "tradingAmount": "20991218025",
+        "marketCapitalization": "15610096315330",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "005940",
+        "name": "NH투자증권",
+        "volume": "160354",
+        "tradingAmount": "4033872275",
+        "marketCapitalization": "9821425037900",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "071050",
+        "name": "한국금융지주",
+        "volume": "129600",
+        "tradingAmount": "19051859950",
+        "marketCapitalization": "9087122963800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "016360",
+        "name": "삼성증권",
+        "volume": "237143",
+        "tradingAmount": "19096481100",
+        "marketCapitalization": "7304740000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "039490",
+        "name": "키움증권",
+        "volume": "161629",
+        "tradingAmount": "40308083750",
+        "marketCapitalization": "6727563054000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "377300",
+        "name": "카카오페이",
+        "volume": "294180",
+        "tradingAmount": "9639534075",
+        "marketCapitalization": "4452580193600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "138930",
+        "name": "BNK금융지주",
+        "volume": "447615",
+        "tradingAmount": "6145935945",
+        "marketCapitalization": "4277346128940",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001720",
+        "name": "신영증권",
+        "volume": "3337",
+        "tradingAmount": "443795800",
+        "marketCapitalization": "2252280000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "003540",
+        "name": "대신증권",
+        "volume": "23679",
+        "tradingAmount": "549770175",
+        "marketCapitalization": "1716501643350",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "003530",
+        "name": "한화투자증권",
+        "volume": "365652",
+        "tradingAmount": "1365873658",
+        "marketCapitalization": "1031345545000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "030610",
+        "name": "교보증권",
+        "volume": "36701",
+        "tradingAmount": "290690190",
+        "marketCapitalization": "915122576830",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "003470",
+        "name": "유안타증권",
+        "volume": "181422",
+        "tradingAmount": "769444173",
+        "marketCapitalization": "884005313980",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001270",
+        "name": "부국증권",
+        "volume": "1803",
+        "tradingAmount": "91491800",
+        "marketCapitalization": "635032026400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001500",
+        "name": "현대차증권",
+        "volume": "65802",
+        "tradingAmount": "499157285",
+        "marketCapitalization": "474877777920",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001510",
+        "name": "SK증권",
+        "volume": "1380091",
+        "tradingAmount": "2431815063",
+        "marketCapitalization": "427038730175",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "016610",
+        "name": "DB증권",
+        "volume": "50476",
+        "tradingAmount": "454687190",
+        "marketCapitalization": "382866428780",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001200",
+        "name": "유진투자증권",
+        "volume": "200754",
+        "tradingAmount": "755599426",
+        "marketCapitalization": "368092388400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "078020",
+        "name": "LS증권",
+        "volume": "46726",
+        "tradingAmount": "264641450",
+        "marketCapitalization": "316797594900",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001750",
+        "name": "한양증권",
+        "volume": "4904",
+        "tradingAmount": "96127205",
+        "marketCapitalization": "307713924940",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "030210",
+        "name": "다올투자증권",
+        "volume": "144107",
+        "tradingAmount": "591072379",
+        "marketCapitalization": "250649201190",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "003460",
+        "name": "유화증권",
+        "volume": "21187",
+        "tradingAmount": "64241145",
+        "marketCapitalization": "222511315650",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "064820",
+        "name": "케이프",
+        "volume": "30157",
+        "tradingAmount": "187816860",
+        "marketCapitalization": "193802150200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001290",
+        "name": "상상인증권",
+        "volume": "33940",
+        "tradingAmount": "135446265",
+        "marketCapitalization": "87319718720",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "190650",
+        "name": "코리아에셋투자증권",
+        "volume": "933",
+        "tradingAmount": "5540290",
+        "marketCapitalization": "37625320000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "239340",
+        "name": "이스트에이드",
+        "volume": "15503",
+        "tradingAmount": "42739400",
+        "marketCapitalization": "14676918720",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

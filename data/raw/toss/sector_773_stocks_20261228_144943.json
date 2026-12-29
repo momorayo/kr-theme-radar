@@ -1,0 +1,54 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "002240",
+        "name": "고려제강",
+        "volume": "23443",
+        "tradingAmount": "390393970",
+        "marketCapitalization": "452250000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "001080",
+        "name": "MH머트리얼즈",
+        "volume": "265162",
+        "tradingAmount": "1576152950",
+        "marketCapitalization": "209987460800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "069730",
+        "name": "DSR제강",
+        "volume": "51710",
+        "tradingAmount": "261582340",
+        "marketCapitalization": "73152000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "025550",
+        "name": "한국선재",
+        "volume": "61340",
+        "tradingAmount": "146980390",
+        "marketCapitalization": "61616319660",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "012160",
+        "name": "영흥",
+        "volume": "96827",
+        "tradingAmount": "184481126",
+        "marketCapitalization": "28179748212",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "002690",
+        "name": "동일제강",
+        "volume": "6250",
+        "tradingAmount": "6318256",
+        "marketCapitalization": "20604865400",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "047050",
+        "name": "포스코인터내셔널",
+        "volume": "320436",
+        "tradingAmount": "17188339150",
+        "marketCapitalization": "9376684600400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "036460",
+        "name": "한국가스공사",
+        "volume": "193382",
+        "tradingAmount": "7208122450",
+        "marketCapitalization": "3480200100000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "004690",
+        "name": "삼천리",
+        "volume": "7480",
+        "tradingAmount": "1133493200",
+        "marketCapitalization": "553083492500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "015360",
+        "name": "INVENI",
+        "volume": "11310",
+        "tradingAmount": "154709080",
+        "marketCapitalization": "361200000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "017390",
+        "name": "서울가스",
+        "volume": "8212",
+        "tradingAmount": "492723100",
+        "marketCapitalization": "298485000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "117580",
+        "name": "대성에너지",
+        "volume": "49139",
+        "tradingAmount": "338912485",
+        "marketCapitalization": "188925000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "003480",
+        "name": "한진중공업홀딩스",
+        "volume": "9635",
+        "tradingAmount": "46108765",
+        "marketCapitalization": "141890746660",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "267290",
+        "name": "경동도시가스",
+        "volume": "9644",
+        "tradingAmount": "217269050",
+        "marketCapitalization": "133530945900",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "034590",
+        "name": "인천도시가스",
+        "volume": "1074",
+        "tradingAmount": "28691150",
+        "marketCapitalization": "116149718700",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "053050",
+        "name": "지에스이",
+        "volume": "17529",
+        "tradingAmount": "28609201",
+        "marketCapitalization": "49059708692",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

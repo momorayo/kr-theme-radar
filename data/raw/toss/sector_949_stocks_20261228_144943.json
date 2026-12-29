@@ -1,0 +1,22 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "143240",
+        "name": "사람인",
+        "volume": "7104",
+        "tradingAmount": "124453065",
+        "marketCapitalization": "186642192090",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "376980",
+        "name": "원티드랩",
+        "volume": "6796",
+        "tradingAmount": "22025739",
+        "marketCapitalization": "31545452620",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

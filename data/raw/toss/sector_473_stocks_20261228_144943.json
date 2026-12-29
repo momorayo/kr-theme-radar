@@ -1,0 +1,38 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "016610",
+        "name": "DB증권",
+        "volume": "51079",
+        "tradingAmount": "460114190",
+        "marketCapitalization": "382866428780",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "023760",
+        "name": "한국캐피탈",
+        "volume": "124721",
+        "tradingAmount": "188401022",
+        "marketCapitalization": "237022791576",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "007330",
+        "name": "푸른저축은행",
+        "volume": "9350",
+        "tradingAmount": "94785160",
+        "marketCapitalization": "153090420000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "038540",
+        "name": "상상인",
+        "volume": "13636",
+        "tradingAmount": "25500819",
+        "marketCapitalization": "104127885066",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

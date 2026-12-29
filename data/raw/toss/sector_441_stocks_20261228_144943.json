@@ -1,0 +1,22 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "097950",
+        "name": "CJ제일제당",
+        "volume": "17326",
+        "tradingAmount": "3206574250",
+        "marketCapitalization": "2936137494900",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "007310",
+        "name": "오뚜기",
+        "volume": "2156",
+        "tradingAmount": "687017500",
+        "marketCapitalization": "1247483443000",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

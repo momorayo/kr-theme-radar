@@ -1,0 +1,46 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "161390",
+        "name": "한국타이어앤테크놀로지",
+        "volume": "107511",
+        "tradingAmount": "6997186450",
+        "marketCapitalization": "8064266991900",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "073240",
+        "name": "금호타이어",
+        "volume": "217870",
+        "tradingAmount": "1141568610",
+        "marketCapitalization": "1499498698140",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "120110",
+        "name": "코오롱인더",
+        "volume": "58511",
+        "tradingAmount": "2162237425",
+        "marketCapitalization": "1186913766000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "298050",
+        "name": "HS효성첨단소재",
+        "volume": "8323",
+        "tradingAmount": "1593346800",
+        "marketCapitalization": "862837984800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "002350",
+        "name": "넥센타이어",
+        "volume": "30820",
+        "tradingAmount": "168582655",
+        "marketCapitalization": "563698359810",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

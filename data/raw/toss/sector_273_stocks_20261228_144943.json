@@ -1,0 +1,94 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "105560",
+        "name": "KB금융",
+        "volume": "331500",
+        "tradingAmount": "47860933650",
+        "marketCapitalization": "50897689829000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "055550",
+        "name": "신한지주",
+        "volume": "359491",
+        "tradingAmount": "31148742100",
+        "marketCapitalization": "39764117005700",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "086790",
+        "name": "하나금융지주",
+        "volume": "293269",
+        "tradingAmount": "33357841650",
+        "marketCapitalization": "30648690835600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "316140",
+        "name": "우리금융지주",
+        "volume": "640566",
+        "tradingAmount": "19360656500",
+        "marketCapitalization": "22175548558800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "024110",
+        "name": "기업은행",
+        "volume": "440870",
+        "tradingAmount": "8245224490",
+        "marketCapitalization": "15039451851620",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "323410",
+        "name": "카카오뱅크",
+        "volume": "221148",
+        "tradingAmount": "4845575775",
+        "marketCapitalization": "10395339526600",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "175330",
+        "name": "JB금융지주",
+        "volume": "147387",
+        "tradingAmount": "3524505600",
+        "marketCapitalization": "4523154232000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "138930",
+        "name": "BNK금융지주",
+        "volume": "448673",
+        "tradingAmount": "6160405325",
+        "marketCapitalization": "4277346128940",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "139130",
+        "name": "iM금융지주",
+        "volume": "148383",
+        "tradingAmount": "2403867375",
+        "marketCapitalization": "2561534847300",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "279570",
+        "name": "케이뱅크",
+        "volume": "376802",
+        "tradingAmount": "1766879018",
+        "marketCapitalization": "1914881112720",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "006220",
+        "name": "제주은행",
+        "volume": "24672",
+        "tradingAmount": "214725060",
+        "marketCapitalization": "331493344890",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

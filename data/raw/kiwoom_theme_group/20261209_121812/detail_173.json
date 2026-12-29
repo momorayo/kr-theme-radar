@@ -1,0 +1,101 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:28+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "173",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "173",
+    "thema_nm": "희소금속",
+    "stk_num": "5",
+    "flu_sig": "5",
+    "flu_rt": "-0.59",
+    "rising_stk_num": "0",
+    "fall_stk_num": "5",
+    "dt_prft_rt": "+14.80",
+    "main_stk": "포스코퓨처엠, 대원화성"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 5,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 5,
+  "rows": [
+    {
+      "stk_cd": "024890",
+      "stk_nm": "대원화성",
+      "cur_prc": "-1312",
+      "flu_sig": "5",
+      "pred_pre": "-5",
+      "flu_rt": "-0.38",
+      "acc_trde_qty": "21922",
+      "sel_bid": "-1312",
+      "sel_req": "9",
+      "buy_bid": "-1308",
+      "buy_req": "102",
+      "dt_prft_rt_n": "+0.31"
+    },
+    {
+      "stk_cd": "037370",
+      "stk_nm": "EG",
+      "cur_prc": "-3635",
+      "flu_sig": "5",
+      "pred_pre": "-15",
+      "flu_rt": "-0.41",
+      "acc_trde_qty": "534",
+      "sel_bid": "-3640",
+      "sel_req": "73",
+      "buy_bid": "-3635",
+      "buy_req": "11",
+      "dt_prft_rt_n": "-1.76"
+    },
+    {
+      "stk_cd": "003670",
+      "stk_nm": "포스코퓨처엠",
+      "cur_prc": "-187200",
+      "flu_sig": "5",
+      "pred_pre": "-800",
+      "flu_rt": "-0.43",
+      "acc_trde_qty": "164627",
+      "sel_bid": "-187200",
+      "sel_req": "35",
+      "buy_bid": "-187100",
+      "buy_req": "58",
+      "dt_prft_rt_n": "+7.28"
+    },
+    {
+      "stk_cd": "047050",
+      "stk_nm": "포스코인터내셔널",
+      "cur_prc": "-55500",
+      "flu_sig": "5",
+      "pred_pre": "-300",
+      "flu_rt": "-0.54",
+      "acc_trde_qty": "101686",
+      "sel_bid": "-55500",
+      "sel_req": "8",
+      "buy_bid": "-55400",
+      "buy_req": "1468",
+      "dt_prft_rt_n": "+3.54"
+    },
+    {
+      "stk_cd": "000910",
+      "stk_nm": "유니온",
+      "cur_prc": "-2405",
+      "flu_sig": "5",
+      "pred_pre": "-25",
+      "flu_rt": "-1.03",
+      "acc_trde_qty": "26086",
+      "sel_bid": "-2410",
+      "sel_req": "14",
+      "buy_bid": "-2400",
+      "buy_req": "159",
+      "dt_prft_rt_n": "+1.26"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "006570",
+        "name": "대림통상",
+        "volume": "3350",
+        "tradingAmount": "5800061",
+        "marketCapitalization": "26430600000",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

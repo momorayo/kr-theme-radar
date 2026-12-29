@@ -1,0 +1,14 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "066980",
+        "name": "한성크린텍",
+        "volume": "117085",
+        "tradingAmount": "120870943",
+        "marketCapitalization": "55922051120",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "035420",
+        "name": "NAVER",
+        "volume": "356487",
+        "tradingAmount": "55649386500",
+        "marketCapitalization": "25199595485200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "035720",
+        "name": "카카오",
+        "volume": "926519",
+        "tradingAmount": "28799611125",
+        "marketCapitalization": "13666565733500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "473980",
+        "name": "노머스",
+        "volume": "37679",
+        "tradingAmount": "415202540",
+        "marketCapitalization": "121886822400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "090370",
+        "name": "메타랩스",
+        "volume": "28470",
+        "tradingAmount": "28319373",
+        "marketCapitalization": "27413907756",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "239340",
+        "name": "이스트에이드",
+        "volume": "15504",
+        "tradingAmount": "42742120",
+        "marketCapitalization": "14676918720",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

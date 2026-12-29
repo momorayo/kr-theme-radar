@@ -1,0 +1,14 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "448280",
+        "name": "에코아이",
+        "volume": "5517",
+        "tradingAmount": "47504140",
+        "marketCapitalization": "256309265850",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

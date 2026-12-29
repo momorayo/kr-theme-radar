@@ -1,0 +1,94 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "005930",
+        "name": "삼성전자",
+        "volume": "11799192",
+        "tradingAmount": "2130960553100",
+        "marketCapitalization": "1200758998382300",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "066570",
+        "name": "LG전자",
+        "volume": "553198",
+        "tradingAmount": "95156391650",
+        "marketCapitalization": "29897264219400",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "021240",
+        "name": "코웨이",
+        "volume": "45651",
+        "tradingAmount": "4357713350",
+        "marketCapitalization": "6697311191500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "284740",
+        "name": "쿠쿠홈시스",
+        "volume": "16673",
+        "tradingAmount": "377428675",
+        "marketCapitalization": "512692990500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "095570",
+        "name": "AJ네트웍스",
+        "volume": "40062",
+        "tradingAmount": "172125557",
+        "marketCapitalization": "198207084420",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "270660",
+        "name": "에브리봇",
+        "volume": "28044",
+        "tradingAmount": "320341510",
+        "marketCapitalization": "144418834540",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "084730",
+        "name": "팅크웨어",
+        "volume": "22456",
+        "tradingAmount": "133461340",
+        "marketCapitalization": "63879188000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "044340",
+        "name": "위닉스",
+        "volume": "17168",
+        "tradingAmount": "49832688",
+        "marketCapitalization": "52726603750",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "352700",
+        "name": "씨앤투스",
+        "volume": "6613",
+        "tradingAmount": "8618906",
+        "marketCapitalization": "34790614276",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "068100",
+        "name": "케이웨더",
+        "volume": "2431",
+        "tradingAmount": "5078445",
+        "marketCapitalization": "25107463280",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "045520",
+        "name": "크린앤사이언스",
+        "volume": "3593",
+        "tradingAmount": "6337049",
+        "marketCapitalization": "11485500000",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T16:24:39+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "181",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "181",
+    "thema_nm": "제지_기타",
+    "stk_num": "6",
+    "flu_sig": "2",
+    "flu_rt": "+5.97",
+    "rising_stk_num": "4",
+    "fall_stk_num": "2",
+    "dt_prft_rt": "+9.53",
+    "main_stk": "깨끗한나라, 한솔홀딩스"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 6,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 6,
+  "rows": [
+    {
+      "stk_cd": "004540",
+      "stk_nm": "깨끗한나라",
+      "cur_prc": "+1693",
+      "flu_sig": "2",
+      "pred_pre": "+372",
+      "flu_rt": "+28.16",
+      "acc_trde_qty": "6992291",
+      "sel_bid": "+1694",
+      "sel_req": "326",
+      "buy_bid": "+1693",
+      "buy_req": "2",
+      "dt_prft_rt_n": "+24.58"
+    },
+    {
+      "stk_cd": "004150",
+      "stk_nm": "한솔홀딩스",
+      "cur_prc": "+3515",
+      "flu_sig": "2",
+      "pred_pre": "+165",
+      "flu_rt": "+4.93",
+      "acc_trde_qty": "757466",
+      "sel_bid": "+3515",
+      "sel_req": "1072",
+      "buy_bid": "+3505",
+      "buy_req": "1",
+      "dt_prft_rt_n": "+8.82"
+    },
+    {
+      "stk_cd": "001020",
+      "stk_nm": "페이퍼코리아",
+      "cur_prc": "+1661",
+      "flu_sig": "2",
+      "pred_pre": "+39",
+      "flu_rt": "+2.40",
+      "acc_trde_qty": "15328",
+      "sel_bid": "+1662",
+      "sel_req": "1",
+      "buy_bid": "+1648",
+      "buy_req": "1",
+      "dt_prft_rt_n": "-2.52"
+    },
+    {
+      "stk_cd": "009200",
+      "stk_nm": "무림페이퍼",
+      "cur_prc": "+1413",
+      "flu_sig": "2",
+      "pred_pre": "+14",
+      "flu_rt": "+1.00",
+      "acc_trde_qty": "10119",
+      "sel_bid": "+1413",
+      "sel_req": "99",
+      "buy_bid": "-1388",
+      "buy_req": "1",
+      "dt_prft_rt_n": "+2.54"
+    },
+    {
+      "stk_cd": "078130",
+      "stk_nm": "에스엠국일",
+      "cur_prc": "-3230",
+      "flu_sig": "5",
+      "pred_pre": "-5",
+      "flu_rt": "-0.15",
+      "acc_trde_qty": "12367",
+      "sel_bid": "+3240",
+      "sel_req": "500",
+      "buy_bid": "-3230",
+      "buy_req": "223",
+      "dt_prft_rt_n": "+1.25"
+    },
+    {
+      "stk_cd": "002870",
+      "stk_nm": "신풍",
+      "cur_prc": "-964",
+      "flu_sig": "5",
+      "pred_pre": "-5",
+      "flu_rt": "-0.52",
+      "acc_trde_qty": "17830",
+      "sel_bid": "969",
+      "sel_req": "12",
+      "buy_bid": "-964",
+      "buy_req": "18",
+      "dt_prft_rt_n": "+1.47"
+    }
+  ]
+}

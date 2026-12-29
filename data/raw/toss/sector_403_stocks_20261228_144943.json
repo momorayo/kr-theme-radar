@@ -1,0 +1,54 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "017670",
+        "name": "SK텔레콤",
+        "volume": "366633",
+        "tradingAmount": "27194988600",
+        "marketCapitalization": "16302565022700",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "030200",
+        "name": "KT",
+        "volume": "173190",
+        "tradingAmount": "8201561125",
+        "marketCapitalization": "11996232206000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "032640",
+        "name": "LG유플러스",
+        "volume": "203454",
+        "tradingAmount": "3043028360",
+        "marketCapitalization": "6366415980000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "036630",
+        "name": "세종텔레콤",
+        "volume": "1185",
+        "tradingAmount": "11575300",
+        "marketCapitalization": "137760000000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "031310",
+        "name": "아이즈비전",
+        "volume": "20982",
+        "tradingAmount": "20793502",
+        "marketCapitalization": "29925130906",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "006490",
+        "name": "프리티",
+        "volume": "7227",
+        "tradingAmount": "17397530",
+        "marketCapitalization": "14402667055",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

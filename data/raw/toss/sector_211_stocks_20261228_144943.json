@@ -1,0 +1,46 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "023530",
+        "name": "롯데쇼핑",
+        "volume": "44821",
+        "tradingAmount": "3333707350",
+        "marketCapitalization": "2118827749500",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "139480",
+        "name": "이마트",
+        "volume": "72367",
+        "tradingAmount": "5248599950",
+        "marketCapitalization": "1948048414200",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "071840",
+        "name": "롯데하이마트",
+        "volume": "11433",
+        "tradingAmount": "59805900",
+        "marketCapitalization": "124176565120",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "067830",
+        "name": "세이브존I&C",
+        "volume": "5235",
+        "tradingAmount": "11643920",
+        "marketCapitalization": "92342013750",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "014470",
+        "name": "부방",
+        "volume": "67207",
+        "tradingAmount": "72560139",
+        "marketCapitalization": "59194128543",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

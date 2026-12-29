@@ -1,0 +1,143 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T16:24:32+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "310",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "310",
+    "thema_nm": "수산물/수산가공품",
+    "stk_num": "8",
+    "flu_sig": "2",
+    "flu_rt": "+0.97",
+    "rising_stk_num": "7",
+    "fall_stk_num": "1",
+    "dt_prft_rt": "+12.67",
+    "main_stk": "사조산업, 사조대림"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 8,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 8,
+  "rows": [
+    {
+      "stk_cd": "007160",
+      "stk_nm": "사조산업",
+      "cur_prc": "+42550",
+      "flu_sig": "2",
+      "pred_pre": "+1500",
+      "flu_rt": "+3.65",
+      "acc_trde_qty": "7478",
+      "sel_bid": "+43800",
+      "sel_req": "2",
+      "buy_bid": "+42350",
+      "buy_req": "4",
+      "dt_prft_rt_n": "+7.86"
+    },
+    {
+      "stk_cd": "003960",
+      "stk_nm": "사조대림",
+      "cur_prc": "+23600",
+      "flu_sig": "2",
+      "pred_pre": "+350",
+      "flu_rt": "+1.51",
+      "acc_trde_qty": "1127",
+      "sel_bid": "+23750",
+      "sel_req": "2",
+      "buy_bid": "-23150",
+      "buy_req": "11",
+      "dt_prft_rt_n": "+6.55"
+    },
+    {
+      "stk_cd": "003680",
+      "stk_nm": "한성기업",
+      "cur_prc": "+3785",
+      "flu_sig": "2",
+      "pred_pre": "+35",
+      "flu_rt": "+0.93",
+      "acc_trde_qty": "31664",
+      "sel_bid": "+3785",
+      "sel_req": "295",
+      "buy_bid": "+3780",
+      "buy_req": "15",
+      "dt_prft_rt_n": "+2.16"
+    },
+    {
+      "stk_cd": "006040",
+      "stk_nm": "동원산업",
+      "cur_prc": "+35200",
+      "flu_sig": "2",
+      "pred_pre": "+300",
+      "flu_rt": "+0.86",
+      "acc_trde_qty": "26273",
+      "sel_bid": "+35200",
+      "sel_req": "400",
+      "buy_bid": "+35000",
+      "buy_req": "1",
+      "dt_prft_rt_n": "+2.77"
+    },
+    {
+      "stk_cd": "011150",
+      "stk_nm": "CJ씨푸드",
+      "cur_prc": "+1769",
+      "flu_sig": "2",
+      "pred_pre": "+14",
+      "flu_rt": "+0.80",
+      "acc_trde_qty": "14189",
+      "sel_bid": "+1769",
+      "sel_req": "1",
+      "buy_bid": "-1740",
+      "buy_req": "104",
+      "dt_prft_rt_n": "+0.68"
+    },
+    {
+      "stk_cd": "030720",
+      "stk_nm": "동원수산",
+      "cur_prc": "+5500",
+      "flu_sig": "2",
+      "pred_pre": "+30",
+      "flu_rt": "+0.55",
+      "acc_trde_qty": "6053",
+      "sel_bid": "+5540",
+      "sel_req": "60",
+      "buy_bid": "+5500",
+      "buy_req": "662",
+      "dt_prft_rt_n": "+0.36"
+    },
+    {
+      "stk_cd": "006090",
+      "stk_nm": "사조오양",
+      "cur_prc": "+8120",
+      "flu_sig": "2",
+      "pred_pre": "+30",
+      "flu_rt": "+0.37",
+      "acc_trde_qty": "5334",
+      "sel_bid": "+8110",
+      "sel_req": "266",
+      "buy_bid": "-8030",
+      "buy_req": "1",
+      "dt_prft_rt_n": "+0.62"
+    },
+    {
+      "stk_cd": "004970",
+      "stk_nm": "신라교역",
+      "cur_prc": "-8550",
+      "flu_sig": "5",
+      "pred_pre": "-80",
+      "flu_rt": "-0.93",
+      "acc_trde_qty": "11915",
+      "sel_bid": "-8600",
+      "sel_req": "234",
+      "buy_bid": "-8550",
+      "buy_req": "80",
+      "dt_prft_rt_n": "+0.71"
+    }
+  ]
+}

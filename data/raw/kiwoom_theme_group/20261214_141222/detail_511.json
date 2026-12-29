@@ -1,0 +1,143 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-14T14:12:28+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "511",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "511",
+    "thema_nm": "휴대폰_RF부품",
+    "stk_num": "8",
+    "flu_sig": "2",
+    "flu_rt": "+1.98",
+    "rising_stk_num": "6",
+    "fall_stk_num": "0",
+    "dt_prft_rt": "+8.42",
+    "main_stk": "알에프텍, 에이스테크"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 8,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 8,
+  "rows": [
+    {
+      "stk_cd": "061040",
+      "stk_nm": "알에프텍",
+      "cur_prc": "+6640",
+      "flu_sig": "2",
+      "pred_pre": "+390",
+      "flu_rt": "+6.24",
+      "acc_trde_qty": "11983",
+      "sel_bid": "+6640",
+      "sel_req": "31",
+      "buy_bid": "+6630",
+      "buy_req": "34",
+      "dt_prft_rt_n": "+3.43"
+    },
+    {
+      "stk_cd": "088800",
+      "stk_nm": "에이스테크",
+      "cur_prc": "+2035",
+      "flu_sig": "2",
+      "pred_pre": "+62",
+      "flu_rt": "+3.14",
+      "acc_trde_qty": "97283",
+      "sel_bid": "+2030",
+      "sel_req": "181",
+      "buy_bid": "+2015",
+      "buy_req": "155",
+      "dt_prft_rt_n": "+2.16"
+    },
+    {
+      "stk_cd": "091700",
+      "stk_nm": "파트론",
+      "cur_prc": "+3865",
+      "flu_sig": "2",
+      "pred_pre": "+75",
+      "flu_rt": "+1.98",
+      "acc_trde_qty": "154881",
+      "sel_bid": "+3865",
+      "sel_req": "1580",
+      "buy_bid": "+3855",
+      "buy_req": "3642",
+      "dt_prft_rt_n": "+2.79"
+    },
+    {
+      "stk_cd": "036010",
+      "stk_nm": "아비코전자",
+      "cur_prc": "+5850",
+      "flu_sig": "2",
+      "pred_pre": "+110",
+      "flu_rt": "+1.92",
+      "acc_trde_qty": "14100",
+      "sel_bid": "+5880",
+      "sel_req": "396",
+      "buy_bid": "+5850",
+      "buy_req": "570",
+      "dt_prft_rt_n": "-1.18"
+    },
+    {
+      "stk_cd": "122990",
+      "stk_nm": "와이솔",
+      "cur_prc": "+6700",
+      "flu_sig": "2",
+      "pred_pre": "+90",
+      "flu_rt": "+1.36",
+      "acc_trde_qty": "17387",
+      "sel_bid": "+6710",
+      "sel_req": "445",
+      "buy_bid": "+6700",
+      "buy_req": "2680",
+      "dt_prft_rt_n": "+3.72"
+    },
+    {
+      "stk_cd": "079190",
+      "stk_nm": "케스피온",
+      "cur_prc": "+1697",
+      "flu_sig": "2",
+      "pred_pre": "+20",
+      "flu_rt": "+1.19",
+      "acc_trde_qty": "16711",
+      "sel_bid": "+1698",
+      "sel_req": "5",
+      "buy_bid": "+1694",
+      "buy_req": "59",
+      "dt_prft_rt_n": "-3.52"
+    },
+    {
+      "stk_cd": "038880",
+      "stk_nm": "아이에이",
+      "cur_prc": "2755",
+      "flu_sig": "3",
+      "pred_pre": "0",
+      "flu_rt": "0.00",
+      "acc_trde_qty": "3470",
+      "sel_bid": "2755",
+      "sel_req": "72",
+      "buy_bid": "-2750",
+      "buy_req": "137",
+      "dt_prft_rt_n": "+1.66"
+    },
+    {
+      "stk_cd": "080420",
+      "stk_nm": "모다이노칩",
+      "cur_prc": "1376",
+      "flu_sig": "3",
+      "pred_pre": "0",
+      "flu_rt": "0.00",
+      "acc_trde_qty": "0",
+      "sel_bid": "0",
+      "sel_req": "0",
+      "buy_bid": "0",
+      "buy_req": "0",
+      "dt_prft_rt_n": "0.00"
+    }
+  ]
+}

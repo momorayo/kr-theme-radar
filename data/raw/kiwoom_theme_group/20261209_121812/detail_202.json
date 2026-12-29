@@ -1,0 +1,59 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:52+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "202",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "202",
+    "thema_nm": "거푸집",
+    "stk_num": "2",
+    "flu_sig": "5",
+    "flu_rt": "-0.18",
+    "rising_stk_num": "1",
+    "fall_stk_num": "1",
+    "dt_prft_rt": "+5.04",
+    "main_stk": "삼목에스폼, 금강공업"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 2,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 2,
+  "rows": [
+    {
+      "stk_cd": "018310",
+      "stk_nm": "삼목에스폼",
+      "cur_prc": "+14490",
+      "flu_sig": "2",
+      "pred_pre": "+20",
+      "flu_rt": "+0.14",
+      "acc_trde_qty": "3181",
+      "sel_bid": "+14490",
+      "sel_req": "11",
+      "buy_bid": "+14480",
+      "buy_req": "482",
+      "dt_prft_rt_n": "+0.63"
+    },
+    {
+      "stk_cd": "014280",
+      "stk_nm": "금강공업",
+      "cur_prc": "-4020",
+      "flu_sig": "5",
+      "pred_pre": "-20",
+      "flu_rt": "-0.50",
+      "acc_trde_qty": "19698",
+      "sel_bid": "-4020",
+      "sel_req": "797",
+      "buy_bid": "-4015",
+      "buy_req": "11",
+      "dt_prft_rt_n": "+1.64"
+    }
+  ]
+}

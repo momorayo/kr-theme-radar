@@ -1,0 +1,46 @@
+# Local credentials and Python environment
+.env
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local runtime state
+data/runtime/
+data/cache/
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+
+# API credential files
+*_appkey.txt
+*_secretkey.txt
+
+# Local Kiwoom WebSocket benchmark outputs
+data/processed/websocket_test/
+data/processed/provider_benchmarks/
+
+# All local databases and cache
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+**/cache/
+**/runtime/
+
+
+# Additional local files
+.env.*
+!.env.example
+*.log
+project1.zip
+
+# Local backups and archive bundles
+.gitignore.backup
+*.zip
+
+# Runtime cache
+data/cache/
+
+# Archive moved outside project
+/archive/

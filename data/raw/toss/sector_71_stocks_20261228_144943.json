@@ -1,0 +1,78 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "018880",
+        "name": "한온시스템",
+        "volume": "4258843",
+        "tradingAmount": "16650698590",
+        "marketCapitalization": "3961330180120",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "065350",
+        "name": "신성델타테크",
+        "volume": "110632",
+        "tradingAmount": "3981291075",
+        "marketCapitalization": "985299535800",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "006660",
+        "name": "삼성공조",
+        "volume": "30802",
+        "tradingAmount": "327275930",
+        "marketCapitalization": "86301454680",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "215360",
+        "name": "우리산업",
+        "volume": "3036",
+        "tradingAmount": "16138150",
+        "marketCapitalization": "48583107160",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "234100",
+        "name": "폴라리스세원",
+        "volume": "10616",
+        "tradingAmount": "26292300",
+        "marketCapitalization": "36504090000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "072470",
+        "name": "우리산업홀딩스",
+        "volume": "4854",
+        "tradingAmount": "9017850",
+        "marketCapitalization": "35961497264",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "090150",
+        "name": "아이윈",
+        "volume": "7825",
+        "tradingAmount": "43227120",
+        "marketCapitalization": "23575788270",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "080470",
+        "name": "성창오토텍",
+        "volume": "3159",
+        "tradingAmount": "7300135",
+        "marketCapitalization": "17118500000",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "045520",
+        "name": "크린앤사이언스",
+        "volume": "3593",
+        "tradingAmount": "6337049",
+        "marketCapitalization": "11485500000",
+        "currency": "KRW"
+      }
+    ]
+  }
+}

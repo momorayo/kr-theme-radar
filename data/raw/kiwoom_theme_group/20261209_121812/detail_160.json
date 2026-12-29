@@ -1,0 +1,87 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-09T12:18:54+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "160",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "160",
+    "thema_nm": "금형/몰드베이스",
+    "stk_num": "4",
+    "flu_sig": "2",
+    "flu_rt": "+2.13",
+    "rising_stk_num": "2",
+    "fall_stk_num": "1",
+    "dt_prft_rt": "+3.48",
+    "main_stk": "우진플라임, 에이테크솔루션"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 4,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 4,
+  "rows": [
+    {
+      "stk_cd": "049800",
+      "stk_nm": "우진플라임",
+      "cur_prc": "+1882",
+      "flu_sig": "2",
+      "pred_pre": "+107",
+      "flu_rt": "+6.03",
+      "acc_trde_qty": "128961",
+      "sel_bid": "+1875",
+      "sel_req": "570",
+      "buy_bid": "+1822",
+      "buy_req": "153",
+      "dt_prft_rt_n": "+5.49"
+    },
+    {
+      "stk_cd": "071670",
+      "stk_nm": "에이테크솔루션",
+      "cur_prc": "+4190",
+      "flu_sig": "2",
+      "pred_pre": "+110",
+      "flu_rt": "+2.70",
+      "acc_trde_qty": "3171",
+      "sel_bid": "+4190",
+      "sel_req": "20",
+      "buy_bid": "+4165",
+      "buy_req": "18",
+      "dt_prft_rt_n": "+5.28"
+    },
+    {
+      "stk_cd": "044180",
+      "stk_nm": "KD",
+      "cur_prc": "205",
+      "flu_sig": "3",
+      "pred_pre": "0",
+      "flu_rt": "0.00",
+      "acc_trde_qty": "0",
+      "sel_bid": "0",
+      "sel_req": "0",
+      "buy_bid": "0",
+      "buy_req": "0",
+      "dt_prft_rt_n": "0.00"
+    },
+    {
+      "stk_cd": "092440",
+      "stk_nm": "기신정기",
+      "cur_prc": "-1789",
+      "flu_sig": "5",
+      "pred_pre": "-4",
+      "flu_rt": "-0.22",
+      "acc_trde_qty": "3733",
+      "sel_bid": "-1788",
+      "sel_req": "848",
+      "buy_bid": "-1787",
+      "buy_req": "71",
+      "dt_prft_rt_n": "+0.73"
+    }
+  ]
+}

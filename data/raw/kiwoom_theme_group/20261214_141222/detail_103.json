@@ -1,0 +1,73 @@
+{
+  "api_id": "ka90002",
+  "collected_at": "2026-12-14T14:12:34+09:00",
+  "request_body": {
+    "date_tp": "2",
+    "thema_grp_cd": "103",
+    "stex_tp": "1"
+  },
+  "group": {
+    "thema_grp_cd": "103",
+    "thema_nm": "태양광_발전/설치/운영",
+    "stk_num": "3",
+    "flu_sig": "2",
+    "flu_rt": "+1.51",
+    "rising_stk_num": "2",
+    "fall_stk_num": "1",
+    "dt_prft_rt": "+5.45",
+    "main_stk": "한화솔루션, 에스에너지"
+  },
+  "page_log": [
+    {
+      "page": 1,
+      "row_count": 3,
+      "cont_yn": "N",
+      "has_next_key": false
+    }
+  ],
+  "count": 3,
+  "rows": [
+    {
+      "stk_cd": "009830",
+      "stk_nm": "한화솔루션",
+      "cur_prc": "+22900",
+      "flu_sig": "2",
+      "pred_pre": "+950",
+      "flu_rt": "+4.33",
+      "acc_trde_qty": "902530",
+      "sel_bid": "+22900",
+      "sel_req": "2737",
+      "buy_bid": "+22850",
+      "buy_req": "435",
+      "dt_prft_rt_n": "-2.14"
+    },
+    {
+      "stk_cd": "095910",
+      "stk_nm": "에스에너지",
+      "cur_prc": "+4710",
+      "flu_sig": "2",
+      "pred_pre": "+85",
+      "flu_rt": "+1.84",
+      "acc_trde_qty": "7222",
+      "sel_bid": "+4710",
+      "sel_req": "85",
+      "buy_bid": "+4690",
+      "buy_req": "6",
+      "dt_prft_rt_n": "+1.73"
+    },
+    {
+      "stk_cd": "099220",
+      "stk_nm": "SDN",
+      "cur_prc": "-4175",
+      "flu_sig": "5",
+      "pred_pre": "-60",
+      "flu_rt": "-1.42",
+      "acc_trde_qty": "6711",
+      "sel_bid": "-4205",
+      "sel_req": "1",
+      "buy_bid": "-4170",
+      "buy_req": "72",
+      "dt_prft_rt_n": "-4.02"
+    }
+  ]
+}

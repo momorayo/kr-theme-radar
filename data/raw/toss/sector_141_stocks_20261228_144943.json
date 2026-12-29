@@ -1,0 +1,70 @@
+{
+  "result": {
+    "stocks": [
+      {
+        "symbol": "134580",
+        "name": "엔키AX",
+        "volume": "682108",
+        "tradingAmount": "1753692821",
+        "marketCapitalization": "129397141125",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "078890",
+        "name": "가온그룹",
+        "volume": "31516",
+        "tradingAmount": "114566700",
+        "marketCapitalization": "67711665525",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "064240",
+        "name": "홈캐스트",
+        "volume": "21001",
+        "tradingAmount": "38200825",
+        "marketCapitalization": "62623123055",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "197140",
+        "name": "디지캡",
+        "volume": "991",
+        "tradingAmount": "2278006",
+        "marketCapitalization": "30190517280",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "115160",
+        "name": "휴맥스",
+        "volume": "7684",
+        "tradingAmount": "35380045",
+        "marketCapitalization": "26106422680",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "297570",
+        "name": "아틀라스링크",
+        "volume": "1172",
+        "tradingAmount": "4263660",
+        "marketCapitalization": "25135002090",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "017250",
+        "name": "인터엠",
+        "volume": "3088",
+        "tradingAmount": "3071034",
+        "marketCapitalization": "19948680375",
+        "currency": "KRW"
+      },
+      {
+        "symbol": "085810",
+        "name": "알티캐스트",
+        "volume": "10996",
+        "tradingAmount": "12958380",
+        "marketCapitalization": "19040107470",
+        "currency": "KRW"
+      }
+    ]
+  }
+}
